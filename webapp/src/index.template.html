@@ -162,6 +162,28 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; }
 
 footer { margin-top: 36px; font-size: .85rem; color: var(--text-muted); max-width: 75ch; }
 footer h3 { color: var(--text-secondary); font-size: .95rem; margin: 18px 0 4px; }
+/* Phones: tighter spacing, single-column lists, no hover tooltips (a tap opens the card). */
+@media (max-width: 600px) {
+  .wrap { padding: 16px 12px 48px; }
+  .brand svg { width: 36px; height: 36px; }
+  header p { font-size: .95rem; }
+  .summary { font-size: .8rem; }
+  .summary th, .summary td { padding: 4px 8px 4px 0; }
+  .summary .who { max-width: 16ch; }
+  .search { margin: 16px 0 12px; }
+  .layout { gap: 14px; }
+  .map-panel { padding: 4px; }
+  .map-tools { top: 8px; right: 8px; }
+  .legend { gap: 10px; padding: 6px 6px 8px; font-size: .78rem; }
+  .legend .ramp i { width: 72px; }
+  .card { padding: 16px 14px 14px; }
+  .headline .big { font-size: 2.3rem; }
+  .hist-panel, .list-panel { margin-top: 14px; padding: 12px; }
+  .list-panel ul { columns: 1; }
+  .list-panel li { padding: 6px 0; }
+  .actions a.primary, button.chip { padding: 9px 14px; }
+}
+@media (hover: none) { .tooltip { display: none; } }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 </style>
 </head>
@@ -344,7 +366,7 @@ const STATES = /*__STATES__*/;
   const dots = g.append('g').selectAll('circle').data(placed).join('circle')
     .attr('class', (d) => 'dot' + (d.s.s === 'found' && !d.s.cmp ? ' hollow' : ''))
     .attr('cx', (d) => d.xy[0]).attr('cy', (d) => d.xy[1])
-    .attr('r', R).attr('stroke-width', 1)
+    .attr('stroke-width', 1)
     .attr('tabindex', 0).attr('role', 'button')
     .attr('aria-label', (d) => `${d.s.n}: ${d.s.s === 'found' ? fmtPct(d.s.rate) : 'no rate'}`)
     .on('click', (ev, d) => { ev.stopPropagation(); select(d.s.id); })
@@ -352,15 +374,20 @@ const STATES = /*__STATES__*/;
     .on('mousemove', (ev, d) => showTip(ev, d.s))
     .on('mouseleave', hideTip);
 
+  // Dot radius in map units, so a dot stays at least ~3px (tappable) on a phone.
+  const dotR = () => {
+    const px = svg.node().getBoundingClientRect().width || W;
+    return Math.max(R, 3 * W / px) / Math.sqrt(k);
+  };
   function paintDots() {
-    dots.attr('fill', (d) => dotFill(d.s))
+    dots.attr('r', dotR()).attr('fill', (d) => dotFill(d.s))
       .attr('stroke', (d) => (d.s.s === 'found' && !d.s.cmp ? color(d.s.rate) : null));
   }
 
   const zoom = d3.zoom().scaleExtent([1, 12]).on('zoom', (ev) => {
     k = ev.transform.k;
     g.attr('transform', ev.transform);
-    dots.attr('r', R / Math.sqrt(k)).attr('stroke-width', 1 / k);
+    dots.attr('r', dotR()).attr('stroke-width', 1 / k);
     g.selectAll('.state').attr('stroke-width', 0.8 / k);
   });
   svg.call(zoom).on('wheel.zoom', null).on('dblclick.zoom', null);
@@ -473,7 +500,10 @@ const STATES = /*__STATES__*/;
     wireCopy();
   }
   function wireCopy() {
-    $('#close').addEventListener('click', clearSelection);
+    $('#close').addEventListener('click', () => {
+      clearSelection();
+      if (innerWidth <= 900) $('.map-panel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
     const b = $('#copy');
     b.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(location.href); b.textContent = 'Copied'; }
@@ -498,7 +528,10 @@ const STATES = /*__STATES__*/;
   const hsvg = d3.select('#hist');
   function drawHist() {
     hsvg.selectAll('*').remove();
-    const M = { t: 12, r: 12, b: 30, l: 34 }, HW = 760, HH = 220;
+    // Draw in on-screen pixels so axis labels stay readable on a phone.
+    const HW = Math.round(hsvg.node().getBoundingClientRect().width) || 760;
+    const M = { t: 12, r: 12, b: 30, l: 34 }, HH = HW < 500 ? 190 : 220;
+    hsvg.attr('viewBox', `0 0 ${HW} ${HH}`);
     if (!rates.length) {
       hsvg.append('text').attr('x', HW / 2).attr('y', HH / 2).attr('text-anchor', 'middle')
         .attr('fill', css('--text-muted')).text('The histogram appears once rates have been collected.');
@@ -509,7 +542,7 @@ const STATES = /*__STATES__*/;
     const bins = d3.bin().domain([lo, hi]).thresholds(d3.range(lo, hi + 0.001, 2.5))(rates);
     const y = d3.scaleLinear().domain([0, d3.max(bins, (b) => b.length)]).nice().range([HH - M.b, M.t]);
     hsvg.append('g').attr('class', 'axis').attr('transform', `translate(0,${HH - M.b})`)
-      .call(d3.axisBottom(x).ticks(8).tickFormat((d) => d + '%'));
+      .call(d3.axisBottom(x).ticks(HW < 500 ? 5 : 8).tickFormat((d) => d + '%'));
     hsvg.append('g').attr('class', 'axis').attr('transform', `translate(${M.l},0)`)
       .call(d3.axisLeft(y).ticks(4).tickSize(-(HW - M.l - M.r))).call((a) => a.select('.domain').remove())
       .call((a) => a.selectAll('.tick line').attr('stroke', css('--grid')));
@@ -595,6 +628,11 @@ const STATES = /*__STATES__*/;
   function paint() { setColor(); paintDots(); paintLegend(); drawHist(); if (selected) renderCard(byId.get(selected)); }
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paint);
   paint();
+  let resizeTimer;
+  addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => { dots.attr('r', dotR()); drawHist(); }, 150);
+  });
   const fromHash = () => {
     const id = location.hash.slice(1);
     if (byId.has(id)) focusSchool(id, { fromHash: true });
