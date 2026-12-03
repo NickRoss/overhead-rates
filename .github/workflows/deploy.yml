@@ -3,6 +3,9 @@ name: Deploy
 on:
   push:
     branches: [main]
+    # beads auto-commits its issue backups; those don't change the site.
+    paths-ignore:
+      - ".beads/**"
   workflow_dispatch:
 
 concurrency:
