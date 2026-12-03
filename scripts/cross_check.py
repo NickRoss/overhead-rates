@@ -30,7 +30,7 @@ from common import AS_OF, DATA, WORK, read_csv, schools, write_csv
 COMPARE = ["rate_pct", "rate_basis", "rate_type", "rate_effective_start", "rate_effective_end", "carry_forward",
            "agreement_date", "superseded_agreement_date", "off_campus_rate_pct", "instruction_rate_pct",
            "other_sponsored_rate_pct"]
-OUT = ["unitid", "status", "rate_pct", "rate_basis", "rate_type", "rate_effective_start", "rate_effective_end",
+OUT = ["unitid", "status", "public_note", "rate_pct", "rate_basis", "rate_type", "rate_effective_start", "rate_effective_end",
        "carry_forward", "agreement_date", "superseded_agreement_date", "off_campus_rate_pct",
        "instruction_rate_pct", "other_sponsored_rate_pct", "comparable", "comparability_note", "source_url",
        "source_type", "extraction_method", "retrieved_date", "notes",
@@ -153,6 +153,15 @@ def main():
         row["comparable"] = ov.get("comparable") or "no"
         row["status"] = "found"
         row["review_reason"] = ""
+    # Decided statuses (e.g. a school that merged away, or a rate whose only
+    # source we don't accept): publish no rate, just the explanation.
+    st_path = DATA / "manual" / "status_overrides.csv"
+    for so in (read_csv(st_path) if st_path.exists() else []):
+        for row in rows:
+            if row["unitid"] == so["unitid"]:
+                for k in COMPARE:
+                    row[k] = ""
+                row.update(status=so["status"], public_note=so["public_note"], review_reason="")
     write_csv(DATA / "rates.csv", rows, OUT)
     write_csv(DATA / "review" / "disagreements.csv", dis,
               ["unitid", "name", "field", "kind", "pass_a", "pass_b", "source_url", "page"])

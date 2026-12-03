@@ -67,6 +67,7 @@ const records = schools.map((s) => {
     ctl: s.control,
     web: s.website,
     s: status,
+    pn: str(r.public_note),
   };
   if (status === 'found') {
     Object.assign(rec, {

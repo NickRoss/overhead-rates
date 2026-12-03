@@ -429,7 +429,7 @@ const STATES = /*__STATES__*/;
         pending: 'This school\'s rate agreement is still being collected.',
       }[s.s];
       $('#card').innerHTML = `${head}
-        <div class="dates"><span class="badge unk">${statusText(s)}</span><div style="font-size:.9rem;color:var(--text-secondary)">${msg}</div></div>
+        <div class="dates"><span class="badge unk">${statusText(s)}</span><div style="font-size:.9rem;color:var(--text-secondary)">${s.pn ? esc(s.pn) : msg}</div></div>
         <div class="actions">${s.web ? `<a href="https://${esc(s.web.replace(/^https?:\/\//, ''))}" target="_blank" rel="noopener">School website ↗</a>` : ''}
         <button class="chip" id="copy">Copy link</button></div>`;
       wireCopy();
