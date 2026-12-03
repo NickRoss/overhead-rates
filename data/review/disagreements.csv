@@ -80,6 +80,9 @@ unitid,name,field,kind,pass_a,pass_b,source_url,page
 221999,Vanderbilt University,off_campus_rate_pct,single_pass,,26,https://finance.vanderbilt.edu/2024/12/18/fa-rate-07-01-18-06-30-26/,
 229115,Texas Tech University,agreement_date,single_pass,,2022-08-24,https://www.depts.ttu.edu/research/ors/downloads/preaward/Provisional_IndirectCostRateAgreement_FY23.pdf,1
 229115,Texas Tech University,superseded_agreement_date,single_pass,,2019-05-20,https://www.depts.ttu.edu/research/ors/downloads/preaward/Provisional_IndirectCostRateAgreement_FY23.pdf,1
+232186,George Mason University,rate_effective_start,mismatch,2026-07-01,2023-07-01,https://fdpclearinghouse.org/file/get?id=3408,1
+232186,George Mason University,rate_effective_end,mismatch,2028-06-30,2026-06-30,https://fdpclearinghouse.org/file/get?id=3408,1
+232186,George Mason University,agreement_date,mismatch,2025-08-27,2023-06-28,https://fdpclearinghouse.org/file/get?id=3408,1
 232982,Old Dominion University,off_campus_rate_pct,single_pass,,26,https://ww1.odu.edu/facultystaff/research/continued-faculty-research/faculty-funding-awards,
 232982,Old Dominion University,instruction_rate_pct,single_pass,,46.7,https://ww1.odu.edu/facultystaff/research/continued-faculty-research/faculty-funding-awards,
 233921,Virginia Polytechnic Institute and State University,off_campus_rate_pct,mismatch,27,26,https://www.research.vt.edu/content/dam/osp_vt_edu/rates/vapi-fy25-27-predetermined-fa-agreement.pdf,1

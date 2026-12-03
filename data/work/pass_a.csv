@@ -304,9 +304,9 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 228635,found,66.00,MTDC,predetermined,2024-09-01,2028-08-31,no,2025-05-21,2019-07-29,26.00,44.00,43.00,1,vision,second independent reading; MTDC $50k subaward threshold for awards on/after 09/01/2025. Off Campus All Programs 26.00.
 230038,found,51.50,MTDC,predetermined,2024-01-01,2028-12-31,no,2025-09-15,2024-10-16,26.00,47.10,,1,vision,second independent reading; Row labelled 'On-Campus Research'. Off-campus Research 26.00. No OSA rate. Agreement 09/15/2025 is a fringe reissue.
 230764,found,54.00,MTDC,predetermined,2023-07-01,2024-06-30,yes,2021-12-16,2016-02-04,26.00,41.50,35.00,1,text,second independent reading; Agreement 12/16/2021; last PRED 07/01/2023-06/30/2024 54.00; PROV 07/01/2024 Until Amended. Off-campus OR 26.00. Agreement is from 2021; a newer one may exist.
-230728,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
+230728,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 231970,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
-232186,found,59.1,MTDC,predetermined,2023-07-01,2026-06-30,no,2023-06-28,,26,55.5,41.8,1,text,
+232186,found,59.1,MTDC,predetermined,2026-07-01,2028-06-30,no,2025-08-27,,26,55.5,41.8,1,text,
 232265,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 232423,found,52.00,MTDC,predetermined,2025-07-01,2027-06-30,no,2024-09-30,2019-02-04,26.00,55.00,33.00,1,vision,second independent reading; Off-campus OR 26.00. OSA on-campus 33.00 for 07/01/2025-06/30/2027.
 232982,found,60,,,,,,,,,,,,text,single on-campus research % on page
