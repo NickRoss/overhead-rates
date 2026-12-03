@@ -127,6 +127,22 @@ def main():
         row["status"] = "needs_review" if review else "found"
         row["review_reason"] = "; ".join(dict.fromkeys(reasons))
         rows.append(row)
+    # Schools with several research rates and no institution-wide figure: the
+    # user's rule (2026-12-03) is to headline the main campus, mark the school
+    # not comparable, and name the other rates in the note. Values come from the
+    # agreement, read by pass B and re-checked (see the checked_by column).
+    ov_path = DATA / "manual" / "headline_overrides.csv"
+    overrides = {r["unitid"]: r for r in read_csv(ov_path)} if ov_path.exists() else {}
+    for row in rows:
+        ov = overrides.get(row["unitid"])
+        if not ov:
+            continue
+        for k, v in ov.items():
+            if k in row and k != "unitid" and v != "":
+                row[k] = v
+        row["comparable"] = "no"
+        row["status"] = "found"
+        row["review_reason"] = ""
     write_csv(DATA / "rates.csv", rows, OUT)
     write_csv(DATA / "review" / "disagreements.csv", dis,
               ["unitid", "name", "field", "kind", "pass_a", "pass_b", "source_url", "page"])

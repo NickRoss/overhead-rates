@@ -24,6 +24,8 @@ unitid,name,field,kind,pass_a,pass_b,source_url,page
 138947,Clark Atlanta University,instruction_rate_pct,single_pass,,73,https://www.cau.edu/research-innovation/research-sponsored-programs,
 139658,Emory University,off_campus_rate_pct,single_pass,28.2,,https://osp.emory.edu/_includes/documents/emory_fy26_federal_fringe_benefit_rate_agreement.pdf,3
 139755,Georgia Institute of Technology-Main Campus,agreement_date,single_pass,,2024-04-02,https://grants.gatech.edu/sites/default/files/inline-files/GTRC%20FY26-27%20Predetermined%20FA%20Rate%20Agrmt.pdf,1
+140447,Mercer University,carry_forward,single_pass,,no,https://policies.mercer.edu/facilities-and-administrative-cost-for-grants/,
+153603,Iowa State University,other_sponsored_rate_pct,single_pass,,35,https://iastate.box.com/s/9kv6m4b5dh2b0qj9zyeb2ivjx5e6b7i9,1
 153658,University of Iowa,rate_basis,single_pass,,MTDC,https://fa.fo.uiowa.edu/sites/fa.fo.uiowa.edu/files/2025-06/FY26FringeRateAgreement.pdf,3
 153658,University of Iowa,agreement_date,single_pass,,2025-06-10,https://fa.fo.uiowa.edu/sites/fa.fo.uiowa.edu/files/2025-06/FY26FringeRateAgreement.pdf,3
 153658,University of Iowa,off_campus_rate_pct,single_pass,,26,https://fa.fo.uiowa.edu/sites/fa.fo.uiowa.edu/files/2025-06/FY26FringeRateAgreement.pdf,3
@@ -56,10 +58,12 @@ unitid,name,field,kind,pass_a,pass_b,source_url,page
 168148,Tufts University,instruction_rate_pct,mismatch,64,60,https://access.tufts.edu/sites/default/files/Rate%20Agreement%20FY2025.pdf,1
 168148,Tufts University,other_sponsored_rate_pct,single_pass,,37,https://access.tufts.edu/sites/default/files/Rate%20Agreement%20FY2025.pdf,1
 163268,University of Maryland-Baltimore County,off_campus_rate_pct,single_pass,,26,https://umbc.app.box.com/embed/s/hluuuv4m61hhr592a0unaij4h9dahzq6,1
+163286,University of Maryland-College Park,off_campus_rate_pct,single_pass,26.00,,https://umd-research.files.svdcdn.com/production/files/ora/Director-Signed-RA-Rate-Agreement-_djc_signed-2-1.pdf?dm=1773239587,1
 171128,Michigan Technological University,superseded_agreement_date,single_pass,,2025-06-23,https://www.mtu.edu/fso/reports/rates/pdfs/fanda-fy26-fy28-predetermined.pdf,1
 170976,University of Michigan-Ann Arbor,rate_basis,single_pass,,MTDC,https://finance.umich.edu/sites/default/files/2025-06/F%26A%20Rate%20Agreement_Executed%20May%202025.pdf,1
 198464,East Carolina University,rate_basis,single_pass,,MTDC,https://rede.ecu.edu/ora/330-03-fa-rate-agreement/,3
 199218,University of North Carolina Wilmington,off_campus_rate_pct,single_pass,,26,https://fdpclearinghouse.org/file/get?id=4865,1
+200332,North Dakota State University-Main Campus,carry_forward,single_pass,,no,https://kb.ndsu.edu/146928,
 200280,University of North Dakota,other_sponsored_rate_pct,single_pass,,35,https://fdpclearinghouse.org/file/get?id=3884,1
 187985,University of New Mexico-Main Campus,agreement_date,single_pass,,2025-12-19,https://osp.unm.edu/resources/unmrateagreement.pdf,6
 187985,University of New Mexico-Main Campus,superseded_agreement_date,single_pass,,2024-05-09,https://osp.unm.edu/resources/unmrateagreement.pdf,6
@@ -69,6 +73,7 @@ unitid,name,field,kind,pass_a,pass_b,source_url,page
 194824,Rensselaer Polytechnic Institute,other_sponsored_rate_pct,single_pass,,42,https://raf.rpi.edu/resources-forms,
 196413,Syracuse University,instruction_rate_pct,single_pass,,34,https://fdpclearinghouse.org/file/get?id=3821,1
 193654,The New School,superseded_agreement_date,single_pass,,2019-10-16,https://fdpclearinghouse.org/file/get?id=4757,1
+201441,Bowling Green State University-Main Campus,carry_forward,single_pass,,no,https://www.bgsu.edu/research/faculty-resources/proposal-preparation-and-submission/prepare-proposal/university-information/institutional-proposal-info.html,
 204857,Ohio University-Main Campus,other_sponsored_rate_pct,single_pass,,41,https://fdpclearinghouse.org/file/get?id=4125,1
 221999,Vanderbilt University,rate_effective_start,single_pass,,2021-07-01,https://finance.vanderbilt.edu/2024/12/18/fa-rate-07-01-18-06-30-26/,
 221999,Vanderbilt University,off_campus_rate_pct,single_pass,,26,https://finance.vanderbilt.edu/2024/12/18/fa-rate-07-01-18-06-30-26/,
