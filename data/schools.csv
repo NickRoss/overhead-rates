@@ -1,0 +1,327 @@
+unitid,name,city,state,lat,lon,carnegie,control,medical,ein,uei,website,system
+102614,University of Alaska Fairbanks,Fairbanks,AK,64.857560,-147.823146,R2,public,no,926000147,FDLEQSJ8FF63,www.uaf.edu/,University of Alaska System of Higher Education
+100858,Auburn University,Auburn,AL,32.599378,-85.488258,R1,public,yes,636000724,DMQNDJDHTDG4,www.auburn.edu/,Auburn University
+100751,The University of Alabama,Tuscaloosa,AL,33.211875,-87.545978,R1,public,no,636001138,RCNJEHZ83EV6,www.ua.edu/,The University of Alabama System
+100663,University of Alabama at Birmingham,Birmingham,AL,33.505697,-86.799345,R1,public,yes,636005396,YND4PLMC9AN7,https://www.uab.edu/,The University of Alabama System
+100706,University of Alabama in Huntsville,Huntsville,AL,34.724557,-86.640449,R2,public,no,630520830,HB6KNGVNJRU1,www.uah.edu/,The University of Alabama System
+102094,University of South Alabama,Mobile,AL,30.696033,-88.178711,R2,public,yes,630477348,QB12VPNQQFE8,www.southalabama.edu/,
+106458,Arkansas State University,Jonesboro,AR,35.842388,-90.679988,R2,public,no,716000556,TRMDNABWE872,www.astate.edu/,Arkansas State University System
+106397,University of Arkansas,Fayetteville,AR,36.070009,-94.176981,R1,public,no,716003252,MECEHTM8DB17,https://www.uark.edu/,University of Arkansas System
+106245,University of Arkansas at Little Rock,Little Rock,AR,34.723254,-92.339778,R2,public,no,710236904,DBP4N9GHCA14,ualr.edu/www/,University of Arkansas System
+106263,University of Arkansas for Medical Sciences,Little Rock,AR,34.750152,-92.322348,R2,public,yes,716046242,VDFYLZPJEAV6,https://www.uams.edu/,University of Arkansas System
+104151,Arizona State University Campus Immersion,Tempe,AZ,33.417721,-111.934383,R1,public,no,860196696,NTLHJXM55KZ6,www.asu.edu/,Arizona Board of Regents
+105330,Northern Arizona University,Flagstaff,AZ,35.188449,-111.653724,R1,public,no,742579628,MXHAS3AKPRN1,https://nau.edu/,Arizona Board of Regents
+104179,University of Arizona,Tucson,AZ,32.232672,-110.950815,R1,public,yes,742652689,ED44Y3W6P7B9,https://www.arizona.edu/,Arizona Board of Regents
+109785,Azusa Pacific University,Azusa,CA,34.130047,-117.888375,R2,private nonprofit,no,951744369,TNQMP46NDSL1,www.apu.edu/,
+110404,California Institute of Technology,Pasadena,CA,34.137349,-118.125878,R1,private nonprofit,no,951643307,U2JMKHNS5TG4,www.caltech.edu/,
+110529,California State Polytechnic University-Pomona,Pomona,CA,34.057912,-117.821476,R2,public,no,954255659,JMGMMM7BMBT6,www.cpp.edu/,California State University
+110556,California State University-Fresno,Fresno,CA,36.811154,-119.744569,R2,public,no,946001347,GBATCBNV1SH8,www.fresnostate.edu/,California State University
+110565,California State University-Fullerton,Fullerton,CA,33.881506,-117.885446,R2,public,no,330632102,VQ5WK498QDC6,www.fullerton.edu/,California State University
+110583,California State University-Long Beach,Long Beach,CA,33.782818,-118.112040,R2,public,no,931150363,P2TDH1JCJD31,www.csulb.edu/,California State University
+110592,California State University-Los Angeles,Los Angeles,CA,34.066927,-118.168965,R2,public,no,946001347,C1ABLRAQTB48,https://www.calstatela.edu/,California State University
+110617,California State University-Sacramento,Sacramento,CA,38.559415,-121.423549,R2,public,no,680365325,K8JLGZSDVS89,https://www.csus.edu/,California State University
+111948,Chapman University,Orange,CA,33.793020,-117.852518,R2,private nonprofit,no,951643992,EN9DMTETW3N1,https://www.chapman.edu/,
+112251,Claremont Graduate University,Claremont,CA,34.103585,-117.713703,R2,private nonprofit,no,951664100,N34CXJCDNDU1,www.cgu.edu/,
+117636,Loma Linda University,Loma Linda,CA,34.051241,-117.260605,R2,private nonprofit,yes,931221825,SZAKFNU35ZX5,www.llu.edu/index.html,
+117946,Loyola Marymount University,Los Angeles,CA,33.970850,-118.415744,R2,private nonprofit,no,951643334,MQSXELH2KMB6,https://www.lmu.edu/,
+121150,Pepperdine University,Malibu,CA,34.037786,-118.707077,R2,private nonprofit,no,951644037,NHBMUW819YE7,www.pepperdine.edu/,
+122409,San Diego State University,San Diego,CA,32.775250,-117.071228,R1,public,no,330373293,RN4HGABGRWV7,https://www.sdsu.edu/,California State University
+122597,San Francisco State University,San Francisco,CA,37.721224,-122.476799,R2,public,no,931137247,,www.sfsu.edu/,California State University
+122755,San Jose State University,San Jose,CA,37.336569,-121.880621,R2,public,no,770414438,ZM6PVFEKEHK1,www.sjsu.edu/,California State University
+243744,Stanford University,Stanford,CA,37.429434,-122.167359,R1,private nonprofit,yes,941156365,HJD6G4D6TJY5,www.stanford.edu/,
+110635,University of California-Berkeley,Berkeley,CA,37.871918,-122.260463,R1,public,no,946002123,GS3YEVSS12N6,www.berkeley.edu/,University of California
+110644,University of California-Davis,Davis,CA,38.539667,-121.749567,R1,public,yes,946036494,TX2DAGQPENZ5,ucdavis.edu/,University of California
+110653,University of California-Irvine,Irvine,CA,33.648434,-117.841248,R1,public,yes,952226406,MJC5FCYQTPE6,www.uci.edu/,University of California
+110662,University of California-Los Angeles,Los Angeles,CA,34.071780,-118.442179,R1,public,yes,956006143,RN64EPNH8JC6,www.ucla.edu/,University of California
+445188,University of California-Merced,Merced,CA,37.366237,-120.424944,R1,public,no,270093858,FFM7VPAG8P92,ucmerced.edu/,University of California
+110671,University of California-Riverside,Riverside,CA,33.972460,-117.327410,R1,public,yes,956006142,MR5QC5FCAVH5,www.ucr.edu/,University of California
+110680,University of California-San Diego,La Jolla,CA,32.877749,-117.235866,R1,public,yes,956006144,UYTTZT6G9DT1,www.ucsd.edu/,University of California
+110699,University of California-San Francisco,San Francisco,CA,37.763737,-122.458489,R1,public,yes,946036493,KMH5K9V7S518,ucsf.edu/,University of California
+110705,University of California-Santa Barbara,Santa Barbara,CA,34.416297,-119.846426,R1,public,no,956006145,G9QBQDH39DF4,www.ucsb.edu/,University of California
+110714,University of California-Santa Cruz,Santa Cruz,CA,36.995584,-122.058801,R1,public,no,941539563,VXUFPE4MCZH5,www.ucsc.edu/,University of California
+122436,University of San Diego,San Diego,CA,32.770816,-117.192073,R2,private nonprofit,no,952544535,V6S1GT51XD56,www.sandiego.edu/,
+122612,University of San Francisco,San Francisco,CA,37.776618,-122.450477,R2,private nonprofit,no,941156628,EA2TGNNYQZ36,https://www.usfca.edu/,
+123961,University of Southern California,Los Angeles,CA,34.021281,-118.284169,R1,private nonprofit,yes,951642394,G88KLJR3KYT5,www.usc.edu/,
+126775,Colorado School of Mines,Golden,CO,39.751443,-105.223364,R1,public,no,846000551,JW2NGMP4NMA3,www.mines.edu/,
+126818,Colorado State University-Fort Collins,Fort Collins,CO,40.574805,-105.080732,R1,public,yes,846000545,CZ9GSGBGGNJ6|LT9CXX8L19G1|JT72JJR5F5S7|TA9JJL4AN666|GFHUZQ7HRGZ7|CF4JCNKUD3M6,colostate.edu/,Colorado State University System
+126614,University of Colorado Boulder,Boulder,CO,40.008781,-105.270823,R1,public,no,846000555,SPVKK1RC2MZ3,https://www.colorado.edu/,University of Colorado
+126580,University of Colorado Colorado Springs,Colorado Springs,CO,38.892735,-104.800296,R2,public,no,846000555,RH87YDXC1AY5,https://www.uccs.edu/,University of Colorado
+126562,University of Colorado Denver/Anschutz Medical Campus,Denver,CO,39.745149,-104.837722,R1,public,yes,846000555,M6CXZ6GSJW84| MW8JHK6ZYEX8,www.ucdenver.edu/,University of Colorado
+127060,University of Denver,Denver,CO,39.678005,-104.963259,R1,private nonprofit,no,840404231,EPXGANRPMNX4| WCUGNQQ8DZU1,www.du.edu/,
+127741,University of Northern Colorado,Greeley,CO,40.410855,-104.692777,R2,public,no,846000546,TYJEPW6N1W98,https://www.unco.edu/,
+130493,Southern Connecticut State University,New Haven,CT,41.333225,-72.947897,R2,public,no,061363115,HJL7S6MUNL85,www.southernct.edu/,Connecticut State Colleges and Universities
+129020,University of Connecticut,Storrs,CT,41.809098,-72.249948,R1,public,yes,060772160,WNTPS995QBM7,https://uconn.edu/,
+130794,Yale University,New Haven,CT,41.311158,-72.926688,R1,private nonprofit,yes,060646973,FL6GV84CKN57,https://www.yale.edu/,
+131159,American University,Washington,DC,38.936005,-77.088875,R1,private nonprofit,no,530196549,H4VNDUN2VWU5,www.american.edu/,
+131469,George Washington University,Washington,DC,38.899230,-77.048363,R1,private nonprofit,yes,530196584,Y3J2CXGCMXZ8,https://www.gwu.edu/,
+131496,Georgetown University,Washington,DC,38.908809,-77.073463,R1,private nonprofit,yes,530196603,TF2CMKY1HMX9,https://www.georgetown.edu/,
+131520,Howard University,Washington,DC,38.922392,-77.018966,R1,private nonprofit,yes,530204707,DYZNJGLTHMR9,www.howard.edu/,
+131283,The Catholic University of America,Washington,DC,38.933651,-76.997909,R1,private nonprofit,no,530196583,C31ES3WEAVQ5,https://www.catholic.edu/,
+130934,Delaware State University,Dover,DE,39.187173,-75.540530,R2,public,no,510305893,,www.desu.edu/,
+130943,University of Delaware,Newark,DE,39.679577,-75.752822,R1,public,no,516000297,T72NHKM259N3,www.udel.edu/,
+133553,Embry-Riddle Aeronautical University-Daytona Beach,Daytona Beach,FL,29.189903,-81.048367,R2,private nonprofit,no,590936101,U5MMBAC9XAM5,daytonabeach.erau.edu/,Embry-Riddle Aeronautical University Inc.
+133650,Florida Agricultural and Mechanical University,Tallahassee,FL,30.428504,-84.290226,R2,public,no,623751831,W8LKB16HV1K5,www.famu.edu/,State University System of Florida
+133669,Florida Atlantic University,Boca Raton,FL,26.372421,-80.102978,R1,public,yes,650385507,Q266L2NDAVP1,www.fau.edu/,State University System of Florida
+133881,Florida Institute of Technology,Melbourne,FL,28.065773,-80.623123,R2,private nonprofit,no,596046500,WNN6VH618X58,https://www.fit.edu/,
+133951,Florida International University,Miami,FL,25.757320,-80.373928,R1,public,yes,650177616,Q3KCVK5S9CP1,www.fiu.edu/,State University System of Florida
+134097,Florida State University,Tallahassee,FL,30.443147,-84.295064,R1,public,yes,591961248,JF2BLNN4PJC3|EXTRKMMCVKS7,https://www.fsu.edu/,State University System of Florida
+136215,Nova Southeastern University,Fort Lauderdale,FL,26.082288,-80.249891,R1,private nonprofit,yes,591083502,Z1L7BKGEAGC7,www.nova.edu/,
+132903,University of Central Florida,Orlando,FL,28.602159,-81.200889,R1,public,yes,592924021,RD7MXJV7DKT9,https://www.ucf.edu/,State University System of Florida
+134130,University of Florida,Gainesville,FL,29.646290,-82.347911,R1,public,yes,596002052,NNFQH1JAPEP3,https://www.ufl.edu/,State University System of Florida
+135726,University of Miami,Coral Gables,FL,25.721260,-80.278662,R1,private nonprofit,yes,590624458,F8THLJQSAF93,www.miami.edu/,
+136172,University of North Florida,Jacksonville,FL,30.271940,-81.509144,R2,public,no,592976169,MHM6MGJFANE7,https://www.unf.edu/,State University System of Florida
+137351,University of South Florida,Tampa,FL,28.061458,-82.413232,R1,public,yes,593102112,NKAZLXLL7Z91,www.usf.edu/,State University System of Florida
+138354,University of West Florida,Pensacola,FL,30.549076,-87.218511,R2,public,no,596001874,WHXVFCB1F1E3,uwf.edu/,State University System of Florida
+482149,Augusta University,Augusta,GA,33.470370,-81.989071,R2,public,yes,586002053,N4WWJC8T2593,www.augusta.edu/,University System of Georgia
+138947,Clark Atlanta University,Atlanta,GA,33.747628,-84.412584,R2,private nonprofit,no,581825259,JGA3E25MFDV9,www.cau.edu/,
+139658,Emory University,Atlanta,GA,33.790183,-84.325512,R1,private nonprofit,yes,580566256,S352L5PJLMP8,www.emory.edu/,
+139755,Georgia Institute of Technology-Main Campus,Atlanta,GA,33.772420,-84.394832,R1,public,no,586002023,NLYTWDL1RBS7,www.gatech.edu/,University System of Georgia
+139931,Georgia Southern University,Statesboro,GA,32.426153,-81.784045,R2,public,no,586002059,,www.georgiasouthern.edu/,University System of Georgia
+139940,Georgia State University,Atlanta,GA,33.752700,-84.386670,R1,public,no,586002050,SNQ6M7S6TK89| MNS7B9CVKDN7,www.gsu.edu/,University System of Georgia
+486840,Kennesaw State University,Kennesaw,GA,34.038807,-84.583052,R2,public,no,580965786,V1WUYJCYJVJ4,www.kennesaw.edu/,University System of Georgia
+140447,Mercer University,Macon,GA,32.829134,-83.649392,R2,private nonprofit,yes,580566167,FKLCLQFBA463,https://www.mercer.edu/,
+139959,University of Georgia,Athens,GA,33.956262,-83.374039,R1,public,yes,586001998,Q2LKTLYJM4P8,www.uga.edu/,University System of Georgia
+141574,University of Hawaii at Manoa,Honolulu,HI,21.298598,-157.818979,R1,public,yes,996000354,NSCKLFSSABF2,https://manoa.hawaii.edu/,University of Hawaii Board of Regents
+153603,Iowa State University,Ames,IA,42.026212,-93.648504,R1,public,yes,426004224,DQDBM7FGJPC5|VXJ7DB7NFML3,https://www.iastate.edu/,
+153658,University of Iowa,Iowa City,IA,41.661935,-91.536425,R1,public,yes,426004813,Z1H9VJS8NG16,https://uiowa.edu/,
+142115,Boise State University,Boise,ID,43.604284,-116.203301,R2,public,no,820290701,HYWTVM5HNFM3,https://www.boisestate.edu/,Idaho State Board of Education
+142276,Idaho State University,Pocatello,ID,42.863832,-112.432312,R2,public,no,826000924,JJC9GJJJL4M7,www.isu.edu/,
+142285,University of Idaho,Moscow,ID,46.727406,-117.014167,R1,public,yes,826000945,QWYKRJH5NNJ3,www.uidaho.edu/,
+144740,DePaul University,Chicago,IL,41.877618,-87.627240,R2,private nonprofit,no,362167048,MNZ8KMRWTDB6,https://www.depaul.edu/,
+145725,Illinois Institute of Technology,Chicago,IL,41.831300,-87.627321,R2,private nonprofit,no,362170136,E2NDENMDUEG8|WPMJAEJPLR15,https://www.iit.edu/,
+145813,Illinois State University,Normal,IL,40.509403,-88.990058,R2,public,no,376014070,V6WTL4T5FFJ3,illinoisstate.edu/,
+146719,Loyola University Chicago,Chicago,IL,42.000765,-87.656872,R1,private nonprofit,yes,361408475,RFRPFMNR8LA5| CVNBL4GDUKF3,https://www.luc.edu/,
+147703,Northern Illinois University,Dekalb,IL,41.933869,-88.766428,R2,public,no,366008480,M2EEE68GGCY9,www.niu.edu/,
+147767,Northwestern University,Evanston,IL,42.050356,-87.679858,R1,private nonprofit,yes,362167817,KG76WYENL5K1|EXZVPWZBLUE8,www.northwestern.edu/,
+148511,Rush University,Chicago,IL,41.874742,-87.668581,R2,private nonprofit,yes,362174823,C155UU2TXCP3,www.rushu.rush.edu/,
+149222,Southern Illinois University-Carbondale,Carbondale,IL,37.714193,-89.217273,R1,public,yes,376005961,Y28BEBJ4MNU7,https://siu.edu/,Southern Illinois University
+144050,University of Chicago,Chicago,IL,41.787994,-87.599539,R1,private nonprofit,yes,362177139,ZUE9HKT2CLC9,www.uchicago.edu/,
+145600,University of Illinois Chicago,Chicago,IL,41.871837,-87.650503,R1,public,yes,376000511,W8XEAJDKMXH3,www.uic.edu/,University of Illinois Board of Trustees
+145637,University of Illinois Urbana-Champaign,Champaign,IL,40.104718,-88.229114,R1,public,yes,376000511,Y8CWNJRCNN91,www.illinois.edu/,University of Illinois Board of Trustees
+150136,Ball State University,Muncie,IN,40.203431,-85.409043,R2,public,no,356000221,YUH3RS7NC4L4,https://www.bsu.edu/,
+151351,Indiana University-Bloomington,Bloomington,IN,39.166090,-86.526559,R1,public,no,356001673,YW8WNKKANDR9,https://bloomington.iu.edu/,Indiana University
+151111,Indiana University-Indianapolis,Indianapolis,IN,39.772948,-86.172217,R1,public,yes,356001673,TA1NYNZ27LQ7,https://indianapolis.iu.edu/,Indiana University-Purdue University
+243780,Purdue University-Main Campus,West Lafayette,IN,40.428206,-86.914435,R1,public,yes,356002041,YRXVL4JYCEF5,https://www.purdue.edu/,Purdue University
+152080,University of Notre Dame,Notre Dame,IN,41.703058,-86.238959,R1,private nonprofit,no,350868188,FPU6XGFXMBE9,www.nd.edu/,
+155399,Kansas State University,Manhattan,KS,39.188648,-96.581077,R1,public,yes,480771751,CFMMM5JM7HJ9| JBBJF1KT9JK3| NJN6EFNKVKT4,www.k-state.edu/,Kansas State University System
+155317,University of Kansas,Lawrence,KS,38.958549,-95.247567,R1,public,yes,481124839,WGK8J9FEKW65,https://ku.edu/,Kansas State University System
+156125,Wichita State University,Wichita,KS,37.718882,-97.292361,R2,public,no,486029925,JKKNZLNYLJ19,www.wichita.edu/,Kansas State University System
+157085,University of Kentucky,Lexington,KY,38.038911,-84.504747,R1,public,yes,616001218,QUKNKLZ4N889|H1HYA8Z1NTM5,www.uky.edu/,
+157289,University of Louisville,Louisville,KY,38.216862,-85.760412,R1,public,yes,611014882,E1KJM4T54MK6,www.louisville.edu/,
+159373,Louisiana State University Health Sciences Center-New Orleans,New Orleans,LA,29.957272,-90.083145,R2,public,yes,726087770,,www.lsuhsc.edu/,Louisiana State University System
+159391,Louisiana State University and Agricultural & Mechanical College,Baton Rouge,LA,30.414986,-91.178921,R1,public,yes,726000848,ECQEYCHRNKJ4,www.lsu.edu/,Louisiana State University System
+159647,Louisiana Tech University,Ruston,LA,32.528297,-92.649963,R2,public,no,726000792,PAMDY6DMVVE7,https://www.latech.edu/,The University of Louisiana System
+160621,Southern University and A & M College,Baton Rouge,LA,30.524558,-91.190105,R2,public,no,726000817,H7CJA7NX9WN3,www.subr.edu/,Southern University System
+160755,Tulane University of Louisiana,New Orleans,LA,29.940069,-90.122144,R1,private nonprofit,yes,720423889,XNY5ULPU8EN6,https://tulane.edu/,
+160658,University of Louisiana at Lafayette,Lafayette,LA,30.212191,-92.020165,R1,public,no,726000820,DDVFCRNDMPA8| WCGVJ7KFL1L9| C169K7T4QZ96| FENMGK5JH2W1,www.louisiana.edu/,The University of Louisiana System
+159939,University of New Orleans,New Orleans,LA,30.027704,-90.067142,R2,public,no,720702000,CL8JHK1LN291,new.uno.edu/,The University of Louisiana System
+164924,Boston College,Chestnut Hill,MA,42.336213,-71.169242,R1,private nonprofit,no,042103545,MJ3JH8CRJBZ7,www.bc.edu/,
+164988,Boston University,Boston,MA,42.351118,-71.107942,R1,private nonprofit,yes,042103547,THL6A6JLE1S7|FBYMGMHW4X95,www.bu.edu/,
+165015,Brandeis University,Waltham,MA,42.365727,-71.260155,R1,private nonprofit,no,042103552,JLC9RHNT9479,https://www.brandeis.edu/,
+165334,Clark University,Worcester,MA,42.249987,-71.823356,R2,private nonprofit,no,042111203,LD3WUVEUK2N5,www.clarku.edu/,
+166027,Harvard University,Cambridge,MA,42.374471,-71.118313,R1,private nonprofit,yes,042103580,LN53LCFJFL45|UNVDZNFA8R29|JDLVAVGYJQ21,www.harvard.edu/,
+166683,Massachusetts Institute of Technology,Cambridge,MA,42.359243,-71.093226,R1,private nonprofit,no,042103594,E2NYLCDML6V1,web.mit.edu/,
+167358,Northeastern University,Boston,MA,42.339992,-71.088782,R1,private nonprofit,no,041679980,HLTMVS2JZBS6,www.northeastern.edu/,
+168148,Tufts University,Medford,MA,42.408550,-71.118293,R1,private nonprofit,yes,042103634,WL9FLBRVPJJ7|C1F5LNUF7W86,https://www.tufts.edu/,
+166708,University of Massachusetts Chan Medical School,Worcester,MA,42.278002,-71.762144,R2,public,yes,043167352,MQE2JHHJW9Q8,www.umassmed.edu/,University of Massachusetts
+166629,University of Massachusetts-Amherst,Amherst,MA,42.385999,-72.526728,R1,public,no,043167352,VGJHK59NMPK9,www.umass.edu/,University of Massachusetts
+166638,University of Massachusetts-Boston,Boston,MA,42.312881,-71.036865,R1,public,no,043167352,CGCDJ24JJLZ1,www.umb.edu/,University of Massachusetts
+167987,University of Massachusetts-Dartmouth,North Dartmouth,MA,41.628690,-71.004552,R2,public,no,043167352,PMMKPCKNN9R2,www.umassd.edu/,University of Massachusetts
+166513,University of Massachusetts-Lowell,Lowell,MA,42.652864,-71.326809,R1,public,no,043167352,LTNVSTJ3R6D5,www.uml.edu/,University of Massachusetts
+168421,Worcester Polytechnic Institute,Worcester,MA,42.274853,-71.808339,R1,private nonprofit,no,042121659,HJNQME41NBU4,https://www.wpi.edu/,
+162928,Johns Hopkins University,Baltimore,MD,39.328977,-76.621595,R1,private nonprofit,yes,520595110,FTMTDMBR29C7,www.jhu.edu/,
+163453,Morgan State University,Baltimore,MD,39.344161,-76.585565,R2,public,no,526002033,KULSKCCZJT27,https://www.morgan.edu/,
+163259,"University of Maryland, Baltimore",Baltimore,MD,39.286864,-76.623983,R1,public,yes,526002033,Z9CRZKD42ZT1,www.umaryland.edu/,University System of Maryland
+163268,University of Maryland-Baltimore County,Baltimore,MD,39.256686,-76.711607,R1,public,no,526002033,RNKYWXURFRL5,umbc.edu/,University System of Maryland
+163286,University of Maryland-College Park,College Park,MD,38.988178,-76.944721,R1,public,yes,526002033,EX6HSTUA2KN8,www.umd.edu/,University System of Maryland
+161253,University of Maine,Orono,ME,44.899257,-68.669332,R1,public,no,016000769,PB3AJE5ZEJ59,www.umaine.edu/,University of Maine System
+161457,University of New England,Biddeford,ME,43.458591,-70.385350,R2,private nonprofit,yes,010211810,HVE6K4YS3B51,https://www.une.edu/,
+169248,Central Michigan University,Mount Pleasant,MI,43.591203,-84.775250,R2,public,yes,386004447,JJDYK36PRTL5| QYNUMJ2T1E13,https://www.cmich.edu/,
+169798,Eastern Michigan University,Ypsilanti,MI,42.251675,-83.627443,R2,public,no,386005986,DZULG7BL99K4| DHMTKFMRJ3X3| STFNT4KCCDU3,www.emich.edu/,
+171100,Michigan State University,East Lansing,MI,42.732120,-84.476111,R1,public,yes,386005984,R28EKN92ZTZ9,https://www.msu.edu/,
+171128,Michigan Technological University,Houghton,MI,47.118660,-88.548092,R1,public,no,386005955,GKMSN3DA6P91,https://www.mtu.edu/,
+171571,Oakland University,Rochester Hills,MI,42.674573,-83.216418,R2,public,yes,381714400,HJTLACN81NK1,www.oakland.edu/,
+170976,University of Michigan-Ann Arbor,Ann Arbor,MI,42.278374,-83.734810,R1,public,yes,386006309,GNJ7BBP73WE9,https://umich.edu/,
+171137,University of Michigan-Dearborn,Dearborn,MI,42.317287,-83.231417,R2,public,no,386006309,RY78VSF6P4G3,https://umdearborn.edu/,University of Michigan
+172644,Wayne State University,Detroit,MI,42.358994,-83.068998,R1,public,yes,386028429,M6K6NTJ2MNE5,https://wayne.edu/,
+172699,Western Michigan University,Kalamazoo,MI,42.282194,-85.613759,R2,public,no,386007327,J7WULLYGFRH1,https://wmich.edu/,
+174066,University of Minnesota-Twin Cities,Minneapolis,MN,44.972851,-93.235464,R1,public,yes,416007513,KABJZBBJ4B54,https://twin-cities.umn.edu/,University of Minnesota
+178411,Missouri University of Science and Technology,Rolla,MO,37.954444,-91.773110,R1,public,no,436003859,Y6MGH342N169|JK84T5LCFUA6,https://www.mst.edu/,University of Missouri System
+179159,Saint Louis University,Saint Louis,MO,38.636801,-90.235100,R1,private nonprofit,yes,430654872,JNBLLTBTLLD8,www.slu.edu/,
+178396,University of Missouri-Columbia,Columbia,MO,38.945310,-92.328843,R1,public,yes,436003859,RF84GNMDYBH8|NHC2GALHATR9,https://missouri.edu/,University of Missouri System
+178402,University of Missouri-Kansas City,Kansas City,MO,39.034179,-94.582141,R1,public,yes,436003859,RF2MBYDK7WZ2,https://www.umkc.edu/,University of Missouri System
+178420,University of Missouri-St Louis,Saint Louis,MO,38.710312,-90.311091,R2,public,no,436003859,EB8BUHSGKTS8|GWCTP4CQ1E65,https://www.umsl.edu/,University of Missouri System
+179867,Washington University in St Louis,St. Louis,MO,38.647929,-90.310604,R1,private nonprofit,yes,430653611,L6NFUM28LQM5,https://washu.edu/,
+175856,Jackson State University,Jackson,MS,32.296105,-90.207405,R2,public,no,646000507,WFVHMSF6BU45,https://www.jsums.edu/,Mississippi Institutions of Higher Learning
+176080,Mississippi State University,Mississippi State,MS,33.454852,-88.790139,R1,public,yes,646000819,NTXJM52SHKS7,https://www.msstate.edu/,Mississippi Institutions of Higher Learning
+176017,University of Mississippi,University,MS,34.365529,-89.537434,R1,public,yes,646001159,G1THVER8BNL4,www.olemiss.edu/,Mississippi Institutions of Higher Learning
+176372,University of Southern Mississippi,Hattiesburg,MS,31.326610,-89.331236,R1,public,no,646000818,,https://www.usm.edu/,Mississippi Institutions of Higher Learning
+180461,Montana State University,Bozeman,MT,45.666726,-111.048812,R1,public,no,816010045,EJ3UF7TK8RT5,https://www.montana.edu/,Montana University System
+180489,The University of Montana,Missoula,MT,46.859312,-113.982912,R1,public,no,816001713,DAY7Z8ZD48Q3,www.umt.edu/,Montana University System
+197869,Appalachian State University,Boone,NC,36.215536,-81.680583,R2,public,no,561176030,F1NAKY5L1425,https://www.appstate.edu/,University of North Carolina
+198419,Duke University,Durham,NC,36.001135,-78.937624,R1,private nonprofit,yes,560532129,TP7EK8DZV6N5,www.duke.edu/,
+198464,East Carolina University,Greenville,NC,35.607186,-77.368291,R1,public,yes,566000403,HWPEKM8VFTJ9,https://www.ecu.edu/,University of North Carolina
+199102,North Carolina A & T State University,Greensboro,NC,36.072820,-79.773375,R2,public,no,566000007,SKH5GMBR9GL3,www.ncat.edu/,University of North Carolina
+199193,North Carolina State University at Raleigh,Raleigh,NC,35.785111,-78.674517,R1,public,yes,566000756,U3NVH931QJJ3,www.ncsu.edu/,University of North Carolina
+199218,University of North Carolina Wilmington,Wilmington,NC,34.225223,-77.875527,R2,public,no,561258660,L1GPHS96MUE1,www.uncw.edu/,University of North Carolina
+199120,University of North Carolina at Chapel Hill,Chapel Hill,NC,35.911769,-79.050969,R1,public,yes,566001393,D3LHU66KBLD5,https://www.unc.edu/,University of North Carolina
+199139,University of North Carolina at Charlotte,Charlotte,NC,35.306022,-80.730919,R1,public,no,560791228,JB33DT84JNA5,https://www.charlotte.edu/,University of North Carolina
+199148,University of North Carolina at Greensboro,Greensboro,NC,36.068236,-79.809414,R2,public,no,566001468,,www.uncg.edu/,University of North Carolina
+199847,Wake Forest University,Winston-Salem,NC,36.133609,-80.277446,R2,private nonprofit,yes,560532138,MBU6HCLNZ431,www.wfu.edu/,
+200332,North Dakota State University-Main Campus,Fargo,ND,46.893127,-96.800838,R1,public,no,456002439,EZ4WPGRE1RD5,https://www.ndsu.edu/,North Dakota University System
+200280,University of North Dakota,Grand Forks,ND,47.921654,-97.071738,R1,public,yes,456002491,RSWNKK6J8CF3,https://und.edu/,North Dakota University System
+181002,Creighton University,Omaha,NE,41.265361,-95.947811,R2,private nonprofit,yes,470376583,NH64NT271S93,https://www.creighton.edu/,
+181428,University of Nebraska Medical Center,Omaha,NE,41.256312,-95.973966,R1,public,yes,470049123,G15AG3BLLMH4,www.unmc.edu/,University of Nebraska
+181394,University of Nebraska at Omaha,Omaha,NE,41.258769,-96.008516,R2,public,no,470049123,FZRNFQTKADH1,https://www.unomaha.edu/,University of Nebraska
+181464,University of Nebraska-Lincoln,Lincoln,NE,40.817598,-96.700508,R1,public,no,470049123,HTQ6K6NJFHA6,www.unl.edu/,University of Nebraska
+182670,Dartmouth College,Hanover,NH,43.704115,-72.289949,R1,private nonprofit,yes,020222111,EB8ASJBCFER9,https://dartmouth.edu/,
+183044,University of New Hampshire-Main Campus,Durham,NH,43.135934,-70.932465,R1,public,no,026000937,JFGHAVYHRK44,https://www.unh.edu/,University System of New Hampshire
+185262,Kean University,Union,NJ,40.677981,-74.233503,R2,public,no,222960726,SQ62WM5KNSV8,https://www.kean.edu/,
+185590,Montclair State University,Montclair,NJ,40.860414,-74.198141,R2,public,no,222912682,CM4TTRKFCLF9,www.montclair.edu/,
+185828,New Jersey Institute of Technology,Newark,NJ,40.741997,-74.177113,R1,public,no,226000910,SGBMHQ7VXNH5,https://www.njit.edu/,
+186131,Princeton University,Princeton,NJ,40.348732,-74.659365,R1,private nonprofit,no,210634501,NJ1YPQXQG7U5,www.princeton.edu/,
+184782,Rowan University,Glassboro,NJ,39.709108,-75.119119,R2,public,yes,222764819,DMDEQP66JL85| CQZJLF6Y8M73| R7VKMAJ32JD3| CUHJKHNT3CF1,https://www.rowan.edu/,
+186371,Rutgers University-Camden,Camden,NJ,39.948064,-75.122240,R2,public,no,226001086,MPJFHQ7SMNH1,https://camden.rutgers.edu/,
+186380,Rutgers University-New Brunswick,New Brunswick,NJ,40.498769,-74.446251,R1,public,yes,226001086,M1LVPE5GLSD9|YVVTQD8CJC79,https://newbrunswick.rutgers.edu/,
+186399,Rutgers University-Newark,Newark,NJ,40.739122,-74.175809,R2,public,no,226001086,T3NGNR66YK89,https://www.newark.rutgers.edu/,
+186584,Seton Hall University,South Orange,NJ,40.742336,-74.246027,R2,private nonprofit,no,221500645,HHVJKY3ULQV6| FTHBX1N7LTG9,https://www.shu.edu/,
+186867,Stevens Institute of Technology,Hoboken,NJ,40.744776,-74.025334,R2,private nonprofit,no,022148735,,www.stevens.edu/,
+188030,New Mexico State University-Main Campus,Las Cruces,NM,32.281568,-106.752069,R1,public,no,856000401,J3M5GZAT8N85,www.nmsu.edu/,New Mexico State University System
+187985,University of New Mexico-Main Campus,Albuquerque,NM,35.083868,-106.620155,R1,public,yes,856000642,F6XLTRUQJEN4,www.unm.edu/,University of New Mexico
+182281,University of Nevada-Las Vegas,Las Vegas,NV,36.106047,-115.138462,R1,public,yes,886000024,DLUTVJJ15U66,www.unlv.edu/,Nevada System of Higher Education
+182290,University of Nevada-Reno,Reno,NV,39.543642,-119.815377,R1,public,yes,886000024,,www.unr.edu/,Nevada System of Higher Education
+385415,Albert Einstein College of Medicine,Bronx,NY,40.852847,-73.846327,R2,private nonprofit,yes,830621846,H6N1ZF5HJ2G3,www.einsteinmed.edu/,
+196079,Binghamton University,Vestal,NY,42.087868,-75.966889,R1,public,no,146013200,NQMVAAQUFU53,www.binghamton.edu/,State University of New York System
+190567,CUNY City College,New York,NY,40.819846,-73.948542,R2,public,yes,136400434,L952KGDMSLV5,www.ccny.cuny.edu/,City University of New York
+190576,CUNY Graduate School and University Center,New York,NY,40.748612,-73.983822,R1,public,no,132505695,EEMBXBF1K5M8| QVW9TFAZJFE7,www.gc.cuny.edu/,City University of New York
+190594,CUNY Hunter College,New York,NY,40.768669,-73.964795,R2,public,no,136001027,EK93EZLLBSC4,www.hunter.cuny.edu/,City University of New York
+190044,Clarkson University,Potsdam,NY,44.662716,-74.999359,R2,private nonprofit,no,150543659,SL2PF6R7MRN1,https://www.clarkson.edu/,
+190150,Columbia University in the City of New York,New York,NY,40.808286,-73.961885,R1,private nonprofit,yes,603800000,F4N1QNPB95M4| QHF5ZZ114M72,www.columbia.edu/,
+190415,Cornell University,Ithaca,NY,42.447200,-76.483084,R1,private nonprofit,yes,150532082,G56PUALJ3KT5,www.cornell.edu/,Cornell University
+191241,Fordham University,Bronx,NY,40.859354,-73.882705,R2,private nonprofit,no,131740451,ECESTN2SSVH1,https://www.fordham.edu/,
+191649,Hofstra University,Hempstead,NY,40.715959,-73.600780,R2,private nonprofit,yes,111630906,SR22RUJJ11H2,www.hofstra.edu/,
+193405,Icahn School of Medicine at Mount Sinai,New York,NY,40.790359,-73.952414,R2,private nonprofit,yes,136171197,C8H9CNG1VBD9,icahn.mssm.edu/,
+192448,Long Island University,Brookville,NY,40.820714,-73.593678,R2,private nonprofit,yes,111633516,QNAVQDR2HN55|NQF1RQMMQAN7,www.liu.edu/,
+193900,New York University,New York,NY,40.729452,-73.997264,R1,private nonprofit,yes,135562308,NX9PXMKW5KW8,https://www.nyu.edu/,
+194824,Rensselaer Polytechnic Institute,Troy,NY,42.729978,-73.676646,R1,private nonprofit,no,141340095,U5WBFKEBLMX3,www.rpi.edu/,
+195003,Rochester Institute of Technology,Rochester,NY,43.084188,-77.673860,R2,private nonprofit,no,160743140,J6TWTRKC1X14,www.rit.edu/,
+196103,SUNY College of Environmental Science and Forestry,Syracuse,NY,43.034765,-76.138724,R2,public,no,146013200,LVVEB3CF8MB8,www.esf.edu/,State University of New York System
+196097,Stony Brook University,Stony Brook,NY,40.914760,-73.120460,R1,public,yes,146013200,MXLDJ7JKMBE1,https://www.stonybrook.edu/,State University of New York System
+196413,Syracuse University,Syracuse,NY,43.036644,-76.133989,R1,private nonprofit,no,150532081,C4BXLBC11LC6,https://www.syracuse.edu/,
+196468,Teachers College at Columbia University,New York,NY,40.810216,-73.960194,R2,private nonprofit,no,131624202,DBM1C8MDJ5L3,www.tc.columbia.edu/,
+193654,The New School,New York,NY,40.735508,-73.997114,R2,private nonprofit,no,133297197,YNL2H7YNMFP9,https://www.newschool.edu/,
+195049,The Rockefeller University,New York,NY,40.762489,-73.955198,R2,private nonprofit,no,131624158,LHGDNJMZ64Y1,www.rockefeller.edu/,
+196060,University at Albany,Albany,NY,42.685489,-73.824662,R1,public,no,146013200,G27VCK35DJB3,www.albany.edu/,State University of New York System
+196088,University at Buffalo,Buffalo,NY,43.000942,-78.789458,R1,public,yes,146013200,Y7TWDJ4ESMB8,https://www.buffalo.edu/,State University of New York System
+195030,University of Rochester,Rochester,NY,43.126397,-77.631202,R1,private nonprofit,yes,263800000,F27KDXZMF9Y8,https://www.rochester.edu/,
+196307,Upstate Medical University,Syracuse,NY,43.041819,-76.140009,R2,public,yes,146013200,UJFCQA7JJNL4,www.upstate.edu/,State University of New York System
+190424,Weill Medical College of Cornell University,New York,NY,40.764738,-73.954839,R1,private nonprofit,yes,131623978,YNT8TCJH8FQ8,https://weill.cornell.edu/,Cornell University
+197708,Yeshiva University,New York,NY,40.850605,-73.929873,R2,private nonprofit,no,131624225,CSSJGCRUZ9F3,www.yu.edu/,
+200697,Air Force Institute of Technology-Graduate School of Engineering & Management,Wright-Patterson AFB,OH,39.782221,-84.082618,R2,public,no,311575142,,www.afit.edu/,
+201441,Bowling Green State University-Main Campus,Bowling Green,OH,41.375513,-83.640896,R2,public,no,346402018,SLT3EB6G3FA9,www.bgsu.edu/,
+201645,Case Western Reserve University,Cleveland,OH,41.507419,-81.609596,R1,private nonprofit,yes,341018992,HJMKEF7EJW69,www.case.edu/,
+202134,Cleveland State University,Cleveland,OH,41.502281,-81.674355,R2,public,no,340966056,YKGMTXA2NVL6,www.csuohio.edu/,
+203517,Kent State University at Kent,Kent,OH,41.146653,-81.342533,R1,public,no,316402079,KXNVA7JCC5K6,www.kent.edu/,The University System of Ohio
+204024,Miami University-Oxford,Oxford,OH,39.507757,-84.732954,R2,public,no,316402089,T6J6AF3AM8M8,miamioh.edu/,
+204796,Ohio State University-Main Campus,Columbus,OH,39.999803,-83.007525,R1,public,yes,316025986,DLWBSLWAJWR1,www.osu.edu/,The Ohio State University-Main Campus
+204857,Ohio University-Main Campus,Athens,OH,39.326798,-82.100985,R1,public,yes,316402113,LXHMMWRKN5N8,https://www.ohio.edu/,
+200800,University of Akron Main Campus,Akron,OH,41.075923,-81.511167,R2,public,no,346002924,DFNLDECWM8J8,www.uakron.edu/,
+201885,University of Cincinnati-Main Campus,Cincinnati,OH,39.131159,-84.514280,R1,public,yes,316000989,DZ4YCZ3QSPR5,www.uc.edu/,The University System of Ohio
+202480,University of Dayton,Dayton,OH,39.739547,-84.176113,R1,private nonprofit,no,310536715,V62NC51F7YV1,https://udayton.edu/,
+206084,University of Toledo,Toledo,OH,41.660572,-83.614714,R1,public,yes,346401483,XA77NAJYELF1| M9ACC5DQCNL6,www.utoledo.edu/,
+206604,Wright State University-Main Campus,Dayton,OH,39.780634,-84.064881,R2,public,yes,310732831,NPT2UNTNHJZ1,https://www.wright.edu/,
+207315,Oklahoma State University Center for Health Sciences,Tulsa,OK,36.137977,-96.005702,R2,public,yes,736017987,T3B4DWYVH7L5,https://medicine.okstate.edu/,Oklahoma State System of Higher Education
+207388,Oklahoma State University-Main Campus,Stillwater,OK,36.123085,-97.069743,R1,public,yes,731383996,NNYDFK5FTSX9,www.okstate.edu/,Oklahoma State System of Higher Education
+207342,University of Oklahoma-Health Sciences Center,Oklahoma City,OK,35.479280,-97.496289,R2,public,yes,736017987,GY8NMUZQXVS7,ouhsc.edu/,
+207500,University of Oklahoma-Norman Campus,Norman,OK,35.209407,-97.444211,R1,public,no,731377584,EVTSTTLCEWS5,https://www.ou.edu/,
+207971,University of Tulsa,Tulsa,OK,36.152324,-95.945941,R2,private nonprofit,no,730579298,P23YK1EKPS51,https://utulsa.edu/,
+209490,Oregon Health & Science University,Portland,OR,45.498772,-122.686096,R2,public,yes,931176109,NPSNT86JKN51,www.ohsu.edu/,
+209542,Oregon State University,Corvallis,OR,44.563950,-123.274723,R1,public,yes,611730890,MZ4DYXE1SL98,https://oregonstate.edu/,
+209807,Portland State University,Portland,OR,45.511601,-122.686289,R2,public,no,936001786,WTY9DKTBXZF1|H4CAHK2RD945,www.pdx.edu/,
+209551,University of Oregon,Eugene,OR,44.045146,-123.075792,R1,public,no,464727800,Z3FGN9MF92U2,https://www.uoregon.edu/,
+211440,Carnegie Mellon University,Pittsburgh,PA,40.443570,-79.941993,R1,private nonprofit,no,250969449,U3NKNFLNQ613,www.cmu.edu/,
+212054,Drexel University,Philadelphia,PA,39.955217,-75.190051,R1,private nonprofit,yes,231352630,XF3XM9642N96,https://drexel.edu/,
+212106,Duquesne University,Pittsburgh,PA,40.435890,-79.993123,R2,private nonprofit,no,251035663,NGYSJ2L1LZX3,www.duq.edu/,
+213020,Indiana University of Pennsylvania-Main Campus,Indiana,PA,40.617531,-79.159332,R2,public,no,251470695,NB96G3N8CLP4,www.iup.edu/,Pennsylvania State System of Higher Education
+213543,Lehigh University,Bethlehem,PA,40.606822,-75.380236,R1,private nonprofit,no,240795445,EXS6JMRJHJ38|E13MDBKHLDB5,www.lehigh.edu/,
+214777,Pennsylvania State University-Main Campus,University Park,PA,40.796500,-77.862848,R1,public,yes,246000376,NPM2J7MSCF61,https://www.psu.edu/,The Pennsylvania State University
+215770,Saint Joseph's University - Philadelphia,Philadelphia,PA,39.994442,-75.238343,R2,private nonprofit,no,231352674,YGSGAA2XKP71,https://www.sju.edu/,
+216339,Temple University,Philadelphia,PA,39.980546,-75.156859,R1,public,yes,231365971,QD4MGHFDJKU1,www.temple.edu/,
+216366,Thomas Jefferson University,Philadelphia,PA,39.948274,-75.158266,R2,private nonprofit,yes,231352651,R8JEVL4ULGB7,www.jefferson.edu/,
+215062,University of Pennsylvania,Philadelphia,PA,39.950929,-75.193910,R1,private nonprofit,yes,231352685,GM1XX56LEP58,www.upenn.edu/,
+215293,University of Pittsburgh-Pittsburgh Campus,Pittsburgh,PA,40.444388,-79.953254,R1,public,yes,250965591,MKAGLD59JRL1,www.pitt.edu/,University of Pittsburgh
+216597,Villanova University,Villanova,PA,40.036463,-75.340502,R2,private nonprofit,no,231352688,EYNYSU6L8ZX6,www.villanova.edu/,
+216764,West Chester University of Pennsylvania,West Chester,PA,39.953398,-75.598120,R2,public,no,232417773,LJGZZLEEMG63,https://www.wcupa.edu/,Pennsylvania State System of Higher Education
+243197,University of Puerto Rico-Mayaguez,Mayaguez,PR,18.211142,-67.139172,R2,public,no,660433761,GZRNJ1GZDBM1,https://www.uprm.edu/,University of Puerto Rico
+243221,University of Puerto Rico-Rio Piedras,San Juan,PR,18.402826,-66.050009,R2,public,no,660433760,Q3LLLDFHPNL3,https://www.uprrp.edu/,University of Puerto Rico
+217156,Brown University,Providence,RI,41.826170,-71.403850,R1,private nonprofit,yes,050258809,E3FDXZ6TBHW3,www.brown.edu/,
+217484,University of Rhode Island,Kingston,RI,41.484691,-71.527356,R1,public,no,003414000,CJDNG9D14MW7|YN2JWTVV9F85|NFS9RNJVPMC7|C6H8Y96LJR15|L7C8TDLNKZD9,https://web.uri.edu/,
+217882,Clemson University,Clemson,SC,34.679381,-82.835114,R1,public,no,576000254,H2BMNX7DSKU8,www.clemson.edu/,
+218335,Medical University of South Carolina,Charleston,SC,32.784363,-79.947158,R1,public,yes,576000722,NHV3GTWSALA7,https://web.musc.edu/,
+218733,South Carolina State University,Orangeburg,SC,33.497968,-80.848722,R2,public,no,576000950,JHM2PHX82EM7,https://scsu.edu/,
+218663,University of South Carolina-Columbia,Columbia,SC,33.996788,-81.026935,R1,public,yes,576001153,J22LNTMEDP73,www.sc.edu/,University of South Carolina
+219356,South Dakota State University,Brookings,SD,44.317485,-96.782139,R2,public,no,466000364,DNZNC466DGR7,https://www.sdstate.edu/,South Dakota Board of Regents
+219471,University of South Dakota,Vermillion,SD,42.786019,-96.925283,R2,public,yes,466000364,U9EDNSCHTBE7,https://www.usd.edu/,South Dakota Board of Regents
+220075,East Tennessee State University,Johnson City,TN,36.301643,-82.366954,R2,public,yes,626021046,V5LLVC627U34,https://www.etsu.edu/,
+220978,Middle Tennessee State University,Murfreesboro,TN,35.848005,-86.360618,R2,public,no,626005794,VMWUDBTMF4C9,www.mtsu.edu/,
+221838,Tennessee State University,Nashville,TN,36.166321,-86.828275,R2,public,no,620786119,N63ZMY7UETA3,www.tnstate.edu/,
+221847,Tennessee Technological University,Cookeville,TN,36.174754,-85.504039,R2,public,no,620646806,KZNHNMDUTJA5,www.tntech.edu/,
+487010,The University of Tennessee Health Science Center,Memphis,TN,35.138847,-90.033196,R1,public,yes,626001636,X1M1PN3KG3E7,www.uthsc.edu/,The University of Tennessee System
+221759,The University of Tennessee-Knoxville,Knoxville,TN,35.952082,-83.925852,R1,public,yes,626001636,FN2YCS2YAUW3,www.utk.edu/,The University of Tennessee System
+220862,University of Memphis,Memphis,TN,35.118878,-89.938068,R1,public,no,620648618,F2VSMAKDH8Z7,https://www.memphis.edu/,
+221999,Vanderbilt University,Nashville,TN,36.146590,-86.803369,R1,private nonprofit,yes,620476822,GTNBNWXJ12D5,www.vanderbilt.edu/,
+222178,Abilene Christian University,Abilene,TX,32.468943,-99.709797,R2,private nonprofit,no,750851900,,www.acu.edu/,
+223223,Baylor College of Medicine,Houston,TX,29.710600,-95.395743,R1,private nonprofit,yes,741613878,FXKMA43NTV21,www.bcm.edu/,
+223232,Baylor University,Waco,TX,31.546872,-97.121041,R1,private nonprofit,no,741159753,C6T9BYG5EYX5,www.baylor.edu/,
+224554,East Texas A&M University,Commerce,TX,33.242112,-95.904579,R2,public,no,756001353,FRCKHD9EKUY9,www.tamuc.edu/,Texas A&M University System
+226091,Lamar University,Beaumont,TX,30.042738,-94.072244,R2,public,no,746000298,MEYGUN6CCN16,www.lamar.edu/,Texas State University System
+227526,Prairie View A & M University,Prairie View,TX,30.092425,-95.989475,R2,public,no,746001078,FTAAW94S6LC6,www.pvamu.edu/,Texas A&M University System
+227757,Rice University,Houston,TX,29.717897,-95.402035,R1,private nonprofit,no,741109620,K51LECU1G8N3,www.rice.edu/,
+227881,Sam Houston State University,Huntsville,TX,30.714738,-95.546205,R2,public,yes,746001430,DJPXLZAE9931,www.shsu.edu/,Texas State University System
+228246,Southern Methodist University,Dallas,TX,32.843612,-96.783365,R1,private nonprofit,no,750800689,,https://www.smu.edu/,
+228529,Tarleton State University,Stephenville,TX,32.217805,-98.219039,R2,public,no,756001870,CARNQUWDBRP7,www.tarleton.edu/,Texas A&M University System
+224147,Texas A & M University-Corpus Christi,Corpus Christi,TX,27.713723,-97.323950,R2,public,no,741760663,Y3RET2XN41S5,https://www.tamucc.edu/,Texas A&M University System
+228723,Texas A&M University-College Station,College Station,TX,30.618726,-96.336475,R1,public,yes,746000531,ZM3QVJ8ACN11|JF6XLNB4CDJ5|G8Y3L8JV2588|EWBQLSGB8UM7,https://www.tamu.edu/,Texas A&M University System
+228705,Texas A&M University-Kingsville,Kingsville,TX,27.525168,-97.882387,R2,public,no,746001530,SQ6VAWQ7YSZ4,https://www.tamuk.edu/,Texas A&M University System
+228875,Texas Christian University,Fort Worth,TX,32.709610,-97.364758,R2,private nonprofit,yes,750827465,MJCLFGKGULP5,https://www.tcu.edu/,
+229063,Texas Southern University,Houston,TX,29.721046,-95.361113,R2,public,no,746001391,HHYJJ5ZP7CR9,www.tsu.edu/,
+228459,Texas State University,San Marcos,TX,29.888885,-97.943029,R2,public,no,746002248,HS5HWWK1AAU5,https://www.txst.edu/,Texas State University System
+229115,Texas Tech University,Lubbock,TX,33.583448,-101.874783,R1,public,yes,756002622,EGLKRQ5JBCZ7,www.ttu.edu/,Texas Tech University System
+229337,Texas Tech University Health Sciences Center,Lubbock,TX,33.589284,-101.891915,R2,public,yes,752668014,E4Z2NUYUMHF9,https://www.ttuhsc.edu/,Texas Tech University System
+229179,Texas Woman's University,Denton,TX,33.226211,-97.127842,R2,public,no,756002618,DGE6L9T3CW25,www.twu.edu/,
+229300,The University of Texas Health Science Center at Houston,Houston,TX,29.702873,-95.403183,R1,public,yes,741761309,ZUFBNVZ587D4,www.uth.edu/,The University of Texas System
+228644,The University of Texas Health Science Center at San Antonio,San Antonio,TX,29.508107,-98.575655,R1,public,yes,741586031,C3KXNLTAAY98,www.uthscsa.edu/,The University of Texas System
+228653,The University of Texas Medical Branch at Galveston,Galveston,TX,29.310758,-94.775956,R2,public,yes,746000949,,https://www.utmb.edu/,The University of Texas System
+227368,The University of Texas Rio Grande Valley,Edinburg,TX,26.306759,-98.173567,R2,public,yes,746002942,L3ATVUT2KNK7,www.utrgv.edu/,The University of Texas System
+228769,The University of Texas at Arlington,Arlington,TX,32.729718,-97.112960,R1,public,no,756000121,LMLUKUPJJ9N3,https://www.uta.edu/,The University of Texas System
+228778,The University of Texas at Austin,Austin,TX,30.282825,-97.738273,R1,public,yes,746000203,V6AFQPN18437,https://www.utexas.edu/,The University of Texas System
+228787,The University of Texas at Dallas,Richardson,TX,32.984673,-96.749702,R1,public,no,075130556,EJCVPNN1WFS5,www.utdallas.edu/,The University of Texas System
+228796,The University of Texas at El Paso,El Paso,TX,31.770150,-106.504098,R1,public,no,746000813,C1DEGMMKC7W7,https://www.utep.edu/,The University of Texas System
+229027,The University of Texas at San Antonio,San Antonio,TX,29.583709,-98.620657,R1,public,no,417171158,U44ZMVYU52U6,www.utsa.edu/,The University of Texas System
+228802,The University of Texas at Tyler,Tyler,TX,32.315772,-95.254337,R2,public,yes,751396988,L4XJEPDB3QJ9,https://www.uttyler.edu/,The University of Texas System
+225511,University of Houston,Houston,TX,29.720393,-95.343537,R1,public,yes,746001399,PH6HQZLPA687|G1JCVZH116P4|QKWEF8XLMTT3,www.uh.edu/,University of Houston System
+227216,University of North Texas,Denton,TX,33.211178,-97.148422,R1,public,no,756002149,G47WN1XZNWXg,www.unt.edu/,University of North Texas System
+228635,University of Texas Southwestern Medical Center,Dallas,TX,32.812307,-96.841156,R1,public,yes,756002868,YZJ6DKPM4W63,www.utsouthwestern.edu/,The University of Texas System
+230038,Brigham Young University,Provo,UT,40.250851,-111.649281,R1,private nonprofit,no,870217280,JWSYC7RUMJD1,https://byu.edu/,
+230764,University of Utah,Salt Lake City,UT,40.762484,-111.846044,R1,public,yes,876000525,C2FPQ758BZ61,www.utah.edu/,Utah System of Higher Education
+230728,Utah State University,Logan,UT,41.740748,-111.813910,R1,public,no,876000528,SPE2YDWHDYU4,https://www.usu.edu/,Utah System of Higher Education
+231970,Eastern Virginia Medical School,Norfolk,VA,36.860042,-76.302131,R2,public,yes,546000884,ELA9KB9GJCN8,www.evms.edu/,
+232186,George Mason University,Fairfax,VA,38.831950,-77.307063,R1,public,no,540836354,,https://www.gmu.edu/,
+232265,Hampton University,Hampton,VA,37.019944,-76.339161,R2,private nonprofit,no,540505990,,www.hamptonu.edu/,
+232423,James Madison University,Harrisonburg,VA,38.436311,-78.870484,R2,public,no,546001756,MVTKSCN6NMH3,www.jmu.edu/index.shtml,
+232982,Old Dominion University,Norfolk,VA,36.886418,-76.306660,R1,public,no,546000884,ELA9KB9GJCN8,www.odu.edu/,
+234076,University of Virginia-Main Campus,Charlottesville,VA,38.035665,-78.503428,R1,public,yes,546001796,JJG6HU8PA4S5,https://www.virginia.edu/,
+234030,Virginia Commonwealth University,Richmond,VA,37.549620,-77.452697,R1,public,yes,546001758,MLQFL4JSSAA9,https://www.vcu.edu/,
+233921,Virginia Polytechnic Institute and State University,Blacksburg,VA,37.229012,-80.423675,R1,public,yes,546001805,QDE5UHE5XD16,www.vt.edu/,
+234155,Virginia State University,Petersburg,VA,37.234692,-77.419026,R2,public,no,546001811,VKZLFK6M5DD3,www.vsu.edu/,
+231624,William & Mary,Williamsburg,VA,37.269489,-76.708214,R1,public,no,546001718,EVWJPCY6AD97,https://www.wm.edu/,
+231174,University of Vermont,Burlington,VT,44.477325,-73.196646,R1,public,yes,030179440,Z94KLERAG5V9,www.uvm.edu/,
+236948,University of Washington-Seattle Campus,Seattle,WA,47.655380,-122.305140,R1,public,yes,916001537,NFJ3CMQ4B418,https://www.washington.edu/,University of Washington
+236939,Washington State University,Pullman,WA,46.730448,-117.158168,R1,public,yes,916001108,XRJSGX384TD6,https://wsu.edu/,
+239105,Marquette University,Milwaukee,WI,43.039030,-87.927961,R2,private nonprofit,yes,390806251,HKJCKTFJNBM7,www.marquette.edu/,
+239169,Medical College of Wisconsin,Milwaukee,WI,43.044527,-88.022674,R2,private nonprofit,yes,390806261,E8VWJXMMUQ67,www.mcw.edu/,
+240444,University of Wisconsin-Madison,Madison,WI,43.075409,-89.404098,R1,public,yes,391805963,LCLSJAGTNZQ7,www.wisc.edu/,University of Wisconsin System
+240453,University of Wisconsin-Milwaukee,Milwaukee,WI,43.076848,-87.880488,R1,public,no,391805963,JBQ9M3PLFDP5,uwm.edu/,University of Wisconsin System
+237525,Marshall University,Huntington,WV,38.422482,-82.428964,R2,public,yes,556000789,R7MPN6PLCWU8|N5MWHJMNSNU9|HH1NQ1B5MPV3|KNJRECJ6NCN1|GVATHZ6L2AG5,https://www.marshall.edu/,West Virginia Higher Education Policy Commission
+238032,West Virginia University,Morgantown,WV,39.634371,-79.954391,R1,public,yes,556000793,MNL4D3VQUWA5,www.wvu.edu/,West Virginia Higher Education Policy Commission
+240727,University of Wyoming,Laramie,WY,41.311773,-105.579310,R1,public,no,836000331,FDR5YF2K32X5,https://www.uwyo.edu/,

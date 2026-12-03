@@ -1,0 +1,15 @@
+// Cloudflare Workers static-assets site. Deployed by .github/workflows/deploy.yml
+// (cloudflare/wrangler-action) on every push to main; no Worker script, just
+// the files in webapp/out/ built by `node webapp/build.js`.
+{
+  "name": "overhead-rates",
+  "compatibility_date": "2026-07-01",
+  "assets": {
+    "directory": "./webapp/out",
+    "not_found_handling": "single-page-application"
+  },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "indirect-costs-suck.now", "custom_domain": true }
+  ]
+}

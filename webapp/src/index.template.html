@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indirect Cost Rates</title>
+<meta name="description" content="The negotiated federal indirect cost (F&amp;A) rate for every R1 and R2 university, with the date and a link to the source agreement.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root {
+  --bg: #fbfaf7; --surface: #ffffff; --border: #e3e0d8; --grid: #ece9e2;
+  --text-primary: #1d1c1a; --text-secondary: #4d4a44; --text-muted: #7a766d;
+  --land: #ebe8e0; --land-hover: #ddd8cc; --state-line: #ffffff;
+  --seq-lo: #c9dcef; --seq-hi: #0b3a75; --nodata: #b9b4a9;
+  --accent: #0b5cad;
+  --ok: #1f7a3d; --ok-bg: #e3f2e7; --warn: #8a5a00; --warn-bg: #fbeccc;
+  --bad: #a2302a; --bad-bg: #f8dfdc; --unk: #5f5b53; --unk-bg: #ebe8e0;
+  --shadow: 0 1px 2px rgba(0,0,0,.05), 0 4px 16px rgba(0,0,0,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141517; --surface: #1c1e21; --border: #2e3136; --grid: #26292d;
+    --text-primary: #ecebe8; --text-secondary: #bdbab3; --text-muted: #8d8a84;
+    --land: #25282c; --land-hover: #30343a; --state-line: #141517;
+    --seq-lo: #1f3b5c; --seq-hi: #a9d0ff; --nodata: #55585e;
+    --accent: #7fb6ff;
+    --ok: #7fd197; --ok-bg: #1b3324; --warn: #f0c46b; --warn-bg: #3a2e14;
+    --bad: #f2928a; --bad-bg: #3d1f1d; --unk: #b4b1aa; --unk-bg: #2a2c30;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 4px 16px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141517; --surface: #1c1e21; --border: #2e3136; --grid: #26292d;
+  --text-primary: #ecebe8; --text-secondary: #bdbab3; --text-muted: #8d8a84;
+  --land: #25282c; --land-hover: #30343a; --state-line: #141517;
+  --seq-lo: #1f3b5c; --seq-hi: #a9d0ff; --nodata: #55585e;
+  --accent: #7fb6ff;
+  --ok: #7fd197; --ok-bg: #1b3324; --warn: #f0c46b; --warn-bg: #3a2e14;
+  --bad: #f2928a; --bad-bg: #3d1f1d; --unk: #b4b1aa; --unk-bg: #2a2c30;
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 4px 16px rgba(0,0,0,.35);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text-primary); }
+body { font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 24px 16px 64px; }
+header h1 { font-size: clamp(1.6rem, 3.5vw, 2.3rem); line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.01em; }
+header p { margin: 0; color: var(--text-secondary); max-width: 62ch; }
+.coverage { margin-top: 10px; font-size: .9rem; color: var(--text-muted); }
+
+.search { position: relative; margin: 22px 0 16px; max-width: 560px; }
+.search input { width: 100%; font: inherit; padding: 12px 14px; border-radius: 10px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--text-primary); box-shadow: var(--shadow); }
+.search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.results { position: absolute; z-index: 10; left: 0; right: 0; top: calc(100% + 4px); margin: 0; padding: 4px;
+  list-style: none; background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  box-shadow: var(--shadow); max-height: 320px; overflow-y: auto; }
+.results[hidden] { display: none; }
+.results li { padding: 8px 10px; border-radius: 6px; cursor: pointer; display: flex; justify-content: space-between; gap: 12px; }
+.results li[aria-selected="true"], .results li:hover { background: var(--land); }
+.results .meta { color: var(--text-muted); font-size: .85rem; white-space: nowrap; }
+
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 20px; align-items: start; }
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); }
+.map-panel { position: relative; padding: 8px; }
+#map { width: 100%; height: auto; display: block; }
+#map .state { fill: var(--land); stroke: var(--state-line); stroke-width: .8; cursor: pointer; }
+#map .state:hover { fill: var(--land-hover); }
+#map .inset { fill: none; stroke: var(--border); stroke-dasharray: 3 3; }
+#map .dot { stroke: var(--surface); cursor: pointer; transition: opacity .15s; }
+#map .dot.hollow { fill: var(--surface) !important; stroke-width: 1.6; }
+#map .dot.faded { opacity: .12; }
+#map .dot.selected { stroke: var(--text-primary); }
+.map-tools { position: absolute; top: 14px; right: 14px; display: flex; gap: 6px; }
+button.chip { font: inherit; font-size: .85rem; padding: 5px 10px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--surface); color: var(--text-primary); }
+button.chip:hover { background: var(--land); }
+.legend { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 6px 10px 8px; font-size: .82rem; color: var(--text-muted); }
+.legend .ramp { display: inline-flex; align-items: center; gap: 6px; }
+.legend .ramp i { display: inline-block; width: 120px; height: 10px; border-radius: 3px; }
+.legend .sw { display: inline-flex; align-items: center; gap: 6px; }
+.legend .sw svg { overflow: visible; }
+
+.tooltip { position: fixed; z-index: 20; pointer-events: none; background: var(--surface); color: var(--text-primary);
+  border: 1px solid var(--border); border-radius: 8px; padding: 6px 9px; font-size: .85rem; box-shadow: var(--shadow); max-width: 260px; }
+.tooltip[hidden] { display: none; }
+
+/* Card */
+.card { padding: 18px 18px 16px; min-height: 200px; }
+.card .empty { color: var(--text-muted); }
+.card h2 { font-size: 1.2rem; margin: 0; line-height: 1.25; }
+.card .sub { color: var(--text-muted); font-size: .88rem; margin-top: 2px; }
+.tag { display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .02em; padding: 1px 7px; border-radius: 999px;
+  background: var(--land); color: var(--text-secondary); margin-right: 4px; vertical-align: 1px; }
+.headline { display: flex; align-items: baseline; gap: 10px; margin: 16px 0 4px; }
+.headline .big { font-size: 2.8rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1; font-variant-numeric: tabular-nums; }
+.headline .lbl { color: var(--text-secondary); font-size: .9rem; line-height: 1.25; }
+.pct { margin: 8px 0 2px; }
+.pct .bar { position: relative; height: 8px; border-radius: 4px; background: var(--land); }
+.pct .bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; }
+.pct .txt { font-size: .82rem; color: var(--text-muted); margin-top: 4px; }
+.dates { margin: 16px 0 12px; padding: 12px 12px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); }
+.dates .row { display: flex; justify-content: space-between; gap: 10px; font-size: .9rem; }
+.dates .row + .row { margin-top: 4px; }
+.dates .k { color: var(--text-muted); }
+.dates .v { font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+.badge { display: inline-block; font-size: .78rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; margin-bottom: 8px; }
+.badge.ok { color: var(--ok); background: var(--ok-bg); }
+.badge.warn { color: var(--warn); background: var(--warn-bg); }
+.badge.bad { color: var(--bad); background: var(--bad-bg); }
+.badge.unk { color: var(--unk); background: var(--unk-bg); }
+.note { font-size: .85rem; padding: 8px 10px; border-radius: 8px; background: var(--warn-bg); color: var(--warn); margin: 10px 0; }
+.breakdown { font-size: .88rem; color: var(--text-secondary); margin: 8px 0 12px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.actions a.primary { text-decoration: none; font-weight: 600; font-size: .9rem; padding: 7px 12px; border-radius: 8px;
+  background: var(--accent); color: var(--surface); }
+.small { font-size: .78rem; color: var(--text-muted); margin-top: 10px; }
+
+/* Histogram */
+.hist-panel { margin-top: 20px; padding: 16px 16px 8px; }
+.hist-panel h3, .list-panel h3 { margin: 0; font-size: 1.05rem; }
+.hist-panel .hint { font-size: .85rem; color: var(--text-muted); margin: 2px 0 6px; }
+#hist { width: 100%; height: auto; display: block; }
+#hist .bar { cursor: pointer; }
+#hist .bar.faded { opacity: .25; }
+#hist .axis text { fill: var(--text-muted); font-size: 11px; }
+#hist .axis line, #hist .axis path { stroke: var(--border); }
+#hist .median { stroke: var(--text-primary); stroke-dasharray: 3 3; }
+#hist .median-lbl { fill: var(--text-secondary); font-size: 11px; }
+
+.list-panel { margin-top: 20px; padding: 16px; }
+.list-panel ul { list-style: none; padding: 0; margin: 8px 0 0; columns: 2 280px; column-gap: 24px; }
+.list-panel li { break-inside: avoid; padding: 3px 0; font-size: .9rem; }
+.list-panel li button { all: unset; cursor: pointer; color: var(--accent); }
+.list-panel li button:focus-visible { outline: 2px solid var(--accent); }
+.list-panel .r { color: var(--text-muted); font-variant-numeric: tabular-nums; }
+
+details.table { margin-top: 20px; }
+details.table summary { cursor: pointer; font-weight: 600; }
+.tablewrap { overflow-x: auto; margin-top: 8px; }
+table { border-collapse: collapse; font-size: .85rem; width: 100%; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+th { color: var(--text-muted); font-weight: 600; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+footer { margin-top: 36px; font-size: .85rem; color: var(--text-muted); max-width: 75ch; }
+footer h3 { color: var(--text-secondary); font-size: .95rem; margin: 18px 0 4px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>What overhead does your university charge on federal grants?</h1>
+    <p>Each research university negotiates an indirect cost (F&amp;A) rate with the federal government. Search for a school or click the map to see its rate, the dates it covers, and the agreement it comes from.</p>
+    <div class="coverage" id="coverage"></div>
+  </header>
+
+  <div class="search" role="combobox" aria-haspopup="listbox" aria-owns="results">
+    <label class="sr" for="q">Search for a university</label>
+    <input id="q" type="search" placeholder="Search a university, city, or state…" autocomplete="off" aria-autocomplete="list" aria-controls="results">
+    <ul id="results" class="results" role="listbox" hidden></ul>
+  </div>
+
+  <div class="layout">
+    <div>
+      <div class="panel map-panel">
+        <svg id="map" viewBox="0 0 975 610" role="img" aria-label="Map of R1 and R2 universities colored by indirect cost rate"></svg>
+        <div class="map-tools"><button class="chip" id="reset" hidden>Show all states</button></div>
+        <div class="legend" id="legend"></div>
+      </div>
+      <div class="panel hist-panel">
+        <h3>How rates are distributed</h3>
+        <p class="hint">On-campus research rates for schools with a comparable, sourced rate. Click a bar to highlight those schools.</p>
+        <svg id="hist" viewBox="0 0 760 220" role="img" aria-label="Histogram of indirect cost rates"></svg>
+      </div>
+    </div>
+    <aside class="panel card" id="card" aria-live="polite">
+      <p class="empty">Search for a university or click a dot on the map.</p>
+    </aside>
+  </div>
+
+  <div class="panel list-panel" id="listPanel" hidden>
+    <h3 id="listTitle"></h3>
+    <ul id="list"></ul>
+  </div>
+
+  <details class="table">
+    <summary>All schools as a table</summary>
+    <div class="tablewrap"><table id="table"></table></div>
+  </details>
+
+  <footer>
+    <h3>About the data</h3>
+    <p>The list of schools is every R1 and R2 university in the 2025 Carnegie Classifications, as recorded in the federal IPEDS directory (HD2024). Each rate is the on-campus organized research rate from the school's negotiated indirect cost rate agreement with the federal government. Every number links to the document it was read from; a second, independent reading of each document had to agree before a rate was published.</p>
+    <p><b>Dates matter.</b> "In effect" is the period the rate covers. When that period has ended, the old rate usually carries forward as a provisional rate until a new agreement is signed. The agreement date can be later than the rate itself, because agreements are reissued when other rates change.</p>
+    <p>Rates calculated on a different base (for example, salaries and wages instead of modified total direct costs), or covering a different scope (all programs, one lab, a whole system), are shown on the card with a note but left out of the histogram and drawn as hollow dots.</p>
+    <p id="generated"></p>
+  </footer>
+</div>
+<div class="tooltip" id="tip" hidden></div>
+
+<script>/*__D3__*/</script>
+<script>/*__TOPOJSON__*/</script>
+<script>
+const DATA = /*__DATA__*/;
+const STATES = /*__STATES__*/;
+</script>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const schools = DATA.schools;
+  const byId = new Map(schools.map((s) => [s.id, s]));
+  const T = DATA.totals;
+  const today = new Date();
+
+  // ── helpers ──────────────────────────────────────────────────────────────
+  const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const fmtPct = (v) => (v == null ? '—' : (+v).toFixed(v % 1 ? 1 : 0) + '%');
+  const parseDate = (s) => (s ? new Date(s + 'T00:00:00') : null);
+  const fmtDate = (s) => {
+    const d = parseDate(s);
+    return d ? d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : 'Not stated';
+  };
+  const fmtMonth = (s) => {
+    const d = parseDate(s);
+    return d ? d.toLocaleDateString('en-US', { year: 'numeric', month: 'short' }) : '?';
+  };
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const ctlLabel = (c) => (c === 'public' ? 'Public' : 'Private');
+
+  function freshness(s) {
+    if (s.s !== 'found') return null;
+    const end = parseDate(s.to);
+    if (s.cf || (end && end < today)) return { cls: 'bad', label: 'Expired · continuing provisionally' };
+    if (s.type && /provisional/i.test(s.type)) return { cls: 'warn', label: 'Provisional rate' };
+    if (!end) return { cls: 'unk', label: 'End date not stated' };
+    const months = (end - today) / (1000 * 60 * 60 * 24 * 30.44);
+    if (months < 12) return { cls: 'warn', label: 'Expires within a year' };
+    return { cls: 'ok', label: 'Current' };
+  }
+
+  // Comparable, sourced rates drive colour, percentiles and the histogram.
+  const comparable = schools.filter((s) => s.s === 'found' && s.cmp);
+  const rates = comparable.map((s) => s.rate).sort(d3.ascending);
+  const percentile = (v) => (rates.length ? Math.round((d3.bisectLeft(rates, v) / rates.length) * 100) : null);
+  const extent = rates.length ? d3.extent(rates) : [40, 70];
+  let color;
+  const setColor = () => {
+    color = d3.scaleSequential(d3.interpolateLab(css('--seq-lo'), css('--seq-hi'))).domain(extent);
+  };
+  const dotFill = (s) => (s.s === 'found' ? color(s.rate) : css('--nodata'));
+
+  // ── coverage line ───────────────────────────────────────────────────────
+  const parts = [`<b>${T.found}</b> of ${T.all} R1/R2 universities have a sourced rate`];
+  if (T.notFound) parts.push(`${T.notFound} not found`);
+  if (T.review) parts.push(`${T.review} under review`);
+  if (T.pending) parts.push(`${T.pending} still being collected`);
+  $('#coverage').innerHTML = parts.join(' · ');
+  $('#generated').textContent = `Built ${DATA.generated}.`;
+
+  // ── map ─────────────────────────────────────────────────────────────────
+  // Composite projection: Albers USA (lower 48 + AK + HI) plus a Puerto Rico
+  // inset at the lower right. Other territories have no R1/R2 schools.
+  const W = 975, H = 610;
+  const albers = d3.geoAlbersUsa().scale(1300).translate([W / 2, H / 2]);
+  const pr = d3.geoMercator().center([-66.45, 18.2]).scale(2600).translate([880, 562]);
+  const project = (s) => (s.st === 'PR' ? pr([s.lon, s.lat]) : albers([s.lon, s.lat]));
+  const states = topojson.feature(STATES, STATES.objects.states).features
+    .filter((f) => ['Puerto Rico'].includes(f.properties.name) || +f.id <= 56);
+  const pathFor = (f) => d3.geoPath(f.properties.name === 'Puerto Rico' ? pr : albers);
+  const stateAbbr = {};
+  // FIPS -> postal, so a click on a state can find its schools.
+  const FIPS = { '01':'AL','02':'AK','04':'AZ','05':'AR','06':'CA','08':'CO','09':'CT','10':'DE','11':'DC','12':'FL','13':'GA','15':'HI','16':'ID','17':'IL','18':'IN','19':'IA','20':'KS','21':'KY','22':'LA','23':'ME','24':'MD','25':'MA','26':'MI','27':'MN','28':'MS','29':'MO','30':'MT','31':'NE','32':'NV','33':'NH','34':'NJ','35':'NM','36':'NY','37':'NC','38':'ND','39':'OH','40':'OK','41':'OR','42':'PA','44':'RI','45':'SC','46':'SD','47':'TN','48':'TX','49':'UT','50':'VT','51':'VA','53':'WA','54':'WV','55':'WI','56':'WY','72':'PR' };
+  states.forEach((f) => (stateAbbr[f.id] = FIPS[f.id]));
+
+  const svg = d3.select('#map');
+  const g = svg.append('g');
+  g.append('g').selectAll('path').data(states).join('path')
+    .attr('class', 'state').attr('d', (f) => pathFor(f)(f))
+    .on('click', (ev, f) => zoomToState(f))
+    .append('title').text((f) => f.properties.name);
+  g.append('rect').attr('class', 'inset').attr('x', 825).attr('y', 535).attr('width', 110).attr('height', 50).attr('rx', 4);
+  g.append('text').attr('x', 830).attr('y', 548).attr('font-size', 10).attr('fill', 'currentColor').style('color', 'var(--text-muted)').text('Puerto Rico');
+
+  const placed = schools.map((s) => ({ s, xy: project(s) })).filter((d) => d.xy);
+  // Biggest rates last so they sit on top; no-data dots underneath.
+  placed.sort((a, b) => (a.s.rate ?? -1) - (b.s.rate ?? -1));
+  let k = 1;
+  const R = 4.2;
+  const dots = g.append('g').selectAll('circle').data(placed).join('circle')
+    .attr('class', (d) => 'dot' + (d.s.s === 'found' && !d.s.cmp ? ' hollow' : ''))
+    .attr('cx', (d) => d.xy[0]).attr('cy', (d) => d.xy[1])
+    .attr('r', R).attr('stroke-width', 1)
+    .attr('tabindex', 0).attr('role', 'button')
+    .attr('aria-label', (d) => `${d.s.n}: ${d.s.s === 'found' ? fmtPct(d.s.rate) : 'no rate'}`)
+    .on('click', (ev, d) => { ev.stopPropagation(); select(d.s.id); })
+    .on('keydown', (ev, d) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); select(d.s.id); } })
+    .on('mousemove', (ev, d) => showTip(ev, d.s))
+    .on('mouseleave', hideTip);
+
+  function paintDots() {
+    dots.attr('fill', (d) => dotFill(d.s))
+      .attr('stroke', (d) => (d.s.s === 'found' && !d.s.cmp ? color(d.s.rate) : null));
+  }
+
+  const zoom = d3.zoom().scaleExtent([1, 12]).on('zoom', (ev) => {
+    k = ev.transform.k;
+    g.attr('transform', ev.transform);
+    dots.attr('r', R / Math.sqrt(k)).attr('stroke-width', 1 / k);
+    g.selectAll('.state').attr('stroke-width', 0.8 / k);
+  });
+  svg.call(zoom).on('wheel.zoom', null).on('dblclick.zoom', null);
+
+  let currentState = null;
+  function zoomToState(f) {
+    if (currentState === f.id) return resetZoom();
+    currentState = f.id;
+    const [[x0, y0], [x1, y1]] = pathFor(f).bounds(f);
+    const scale = Math.min(10, 0.85 / Math.max((x1 - x0) / W, (y1 - y0) / H));
+    svg.transition().duration(650).call(zoom.transform,
+      d3.zoomIdentity.translate(W / 2, H / 2).scale(scale).translate(-(x0 + x1) / 2, -(y0 + y1) / 2));
+    $('#reset').hidden = false;
+    const abbr = stateAbbr[f.id];
+    showList(`${f.properties.name}`, schools.filter((s) => s.st === abbr));
+  }
+  function resetZoom() {
+    currentState = null;
+    svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity);
+    $('#reset').hidden = true;
+    if (!activeBin) hideList();
+  }
+  $('#reset').addEventListener('click', resetZoom);
+
+  // Legend
+  function paintLegend() {
+    const stops = d3.range(0, 1.01, 0.25).map((t) => color(extent[0] + t * (extent[1] - extent[0])));
+    $('#legend').innerHTML =
+      `<span class="ramp">${fmtPct(extent[0])} <i style="background:linear-gradient(90deg,${stops.join(',')})"></i> ${fmtPct(extent[1])}</span>` +
+      `<span class="sw"><svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="var(--surface)" stroke="${color((extent[0] + extent[1]) / 2)}" stroke-width="1.6"/></svg> not comparable</span>` +
+      `<span class="sw"><svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="var(--nodata)"/></svg> no sourced rate yet</span>`;
+  }
+
+  // Tooltip
+  const tip = $('#tip');
+  function showTip(ev, s) {
+    tip.innerHTML = `<b>${esc(s.n)}</b><br>${s.s === 'found' ? fmtPct(s.rate) + (s.cmp ? '' : ' (not comparable)') : statusText(s)}`;
+    tip.hidden = false;
+    tip.style.left = Math.min(ev.clientX + 12, innerWidth - 270) + 'px';
+    tip.style.top = ev.clientY + 12 + 'px';
+  }
+  function hideTip() { tip.hidden = true; }
+  const statusText = (s) => ({ not_found: 'No public agreement found', needs_review: 'Under review', pending: 'Being collected' }[s.s]);
+
+  // ── card ────────────────────────────────────────────────────────────────
+  let selected = null;
+  function select(id, { fromHash = false } = {}) {
+    const s = byId.get(id);
+    if (!s) return;
+    selected = id;
+    dots.classed('selected', (d) => d.s.id === id).filter((d) => d.s.id === id).raise();
+    renderCard(s);
+    if (!fromHash) history.replaceState(null, '', '#' + id);
+    if (innerWidth <= 900) $('#card').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function renderCard(s) {
+    const head = `<h2>${esc(s.n)}</h2>
+      <div class="sub"><span class="tag">${s.k}</span><span class="tag">${ctlLabel(s.ctl)}</span>${esc(s.c)}, ${esc(s.st)}</div>`;
+    if (s.s !== 'found') {
+      const msg = {
+        not_found: 'We could not find a public copy of this school\'s negotiated rate agreement.',
+        needs_review: 'We found a rate agreement, but two independent readings disagreed, so it is being checked before it is published.',
+        pending: 'This school\'s rate agreement is still being collected.',
+      }[s.s];
+      $('#card').innerHTML = `${head}
+        <div class="dates"><span class="badge unk">${statusText(s)}</span><div style="font-size:.9rem;color:var(--text-secondary)">${msg}</div></div>
+        <div class="actions">${s.web ? `<a href="https://${esc(s.web.replace(/^https?:\/\//, ''))}" target="_blank" rel="noopener">School website ↗</a>` : ''}
+        <button class="chip" id="copy">Copy link</button></div>`;
+      wireCopy();
+      return;
+    }
+    const f = freshness(s);
+    const p = s.cmp ? percentile(s.rate) : null;
+    const extra = [['Off-campus', s.off], ['Instruction', s.ins], ['Other sponsored activities', s.osa]]
+      .filter(([, v]) => v != null).map(([k, v]) => `${k} ${fmtPct(v)}`).join(' · ');
+    const srcLabel = { nicra_pdf: 'Rate agreement (PDF)', fdp_upload: 'Rate agreement via FDP Clearinghouse', web_page: 'School web page' }[s.src] || 'Source';
+    $('#card').innerHTML = `${head}
+      <div class="headline"><span class="big" style="color:${s.cmp ? 'inherit' : 'var(--text-secondary)'}">${fmtPct(s.rate)}</span>
+        <span class="lbl">on-campus research rate${s.basis ? `<br><span style="color:var(--text-muted)">of ${esc(s.basis)}</span>` : ''}</span></div>
+      ${p != null ? `<div class="pct"><div class="bar"><i style="width:${p}%;background:${color(s.rate)}"></i></div>
+        <div class="txt">Higher than ${p}% of ${rates.length} comparable schools</div></div>` : ''}
+      ${!s.cmp ? `<div class="note">Not directly comparable${s.note ? ': ' + esc(s.note) : ''}.</div>` : ''}
+      <div class="dates">
+        <span class="badge ${f.cls}">${f.label}</span>
+        <div class="row"><span class="k">In effect</span><span class="v">${fmtMonth(s.from)} – ${s.to ? fmtMonth(s.to) : 'until amended'}</span></div>
+        <div class="row"><span class="k">Agreement signed</span><span class="v">${fmtDate(s.ad)}</span></div>
+        ${s.type ? `<div class="row"><span class="k">Rate type</span><span class="v">${esc(s.type[0].toUpperCase() + s.type.slice(1))}</span></div>` : ''}
+      </div>
+      ${extra ? `<div class="breakdown">${extra}</div>` : ''}
+      <div class="actions"><a class="primary" href="${esc(s.url)}" target="_blank" rel="noopener">${srcLabel} ↗</a>
+        <button class="chip" id="copy">Copy link</button></div>
+      <div class="small">Retrieved ${fmtDate(s.got)}.</div>`;
+    wireCopy();
+  }
+  function wireCopy() {
+    const b = $('#copy');
+    b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(location.href); b.textContent = 'Copied'; }
+      catch { b.textContent = 'Copy failed'; }
+      setTimeout(() => (b.textContent = 'Copy link'), 1500);
+    });
+  }
+
+  // ── list under the map (state or histogram bin) ─────────────────────────
+  function showList(title, items) {
+    items = items.slice().sort((a, b) => (b.rate ?? -1) - (a.rate ?? -1) || a.n.localeCompare(b.n));
+    $('#listTitle').textContent = `${title} · ${items.length} ${items.length === 1 ? 'school' : 'schools'}`;
+    $('#list').innerHTML = items.map((s) =>
+      `<li><button data-id="${s.id}">${esc(s.n)}</button> <span class="r">${s.s === 'found' ? fmtPct(s.rate) : '—'}</span></li>`).join('');
+    $('#listPanel').hidden = false;
+  }
+  function hideList() { $('#listPanel').hidden = true; }
+  $('#list').addEventListener('click', (e) => { const b = e.target.closest('button[data-id]'); if (b) select(b.dataset.id); });
+
+  // ── histogram ───────────────────────────────────────────────────────────
+  let activeBin = null;
+  const hsvg = d3.select('#hist');
+  function drawHist() {
+    hsvg.selectAll('*').remove();
+    const M = { t: 12, r: 12, b: 30, l: 34 }, HW = 760, HH = 220;
+    if (!rates.length) {
+      hsvg.append('text').attr('x', HW / 2).attr('y', HH / 2).attr('text-anchor', 'middle')
+        .attr('fill', css('--text-muted')).text('The histogram appears once rates have been collected.');
+      return;
+    }
+    const lo = Math.floor(extent[0] / 2.5) * 2.5, hi = Math.ceil((extent[1] + 0.001) / 2.5) * 2.5;
+    const x = d3.scaleLinear().domain([lo, hi]).range([M.l, HW - M.r]);
+    const bins = d3.bin().domain([lo, hi]).thresholds(d3.range(lo, hi + 0.001, 2.5))(rates);
+    const y = d3.scaleLinear().domain([0, d3.max(bins, (b) => b.length)]).nice().range([HH - M.b, M.t]);
+    hsvg.append('g').attr('class', 'axis').attr('transform', `translate(0,${HH - M.b})`)
+      .call(d3.axisBottom(x).ticks(8).tickFormat((d) => d + '%'));
+    hsvg.append('g').attr('class', 'axis').attr('transform', `translate(${M.l},0)`)
+      .call(d3.axisLeft(y).ticks(4).tickSize(-(HW - M.l - M.r))).call((a) => a.select('.domain').remove())
+      .call((a) => a.selectAll('.tick line').attr('stroke', css('--grid')));
+    hsvg.append('g').selectAll('rect').data(bins).join('rect')
+      .attr('class', (b) => 'bar' + (activeBin && activeBin !== b.x0 ? ' faded' : ''))
+      .attr('x', (b) => x(b.x0) + 1).attr('width', (b) => Math.max(0, x(b.x1) - x(b.x0) - 2))
+      .attr('y', (b) => y(b.length)).attr('height', (b) => y(0) - y(b.length)).attr('rx', 2)
+      .attr('fill', (b) => color((b.x0 + b.x1) / 2))
+      .attr('tabindex', 0).attr('role', 'button')
+      .attr('aria-label', (b) => `${b.x0}% to ${b.x1}%: ${b.length} schools`)
+      .on('click', (ev, b) => toggleBin(b))
+      .on('keydown', (ev, b) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); toggleBin(b); } })
+      .on('mousemove', (ev, b) => {
+        tip.innerHTML = `<b>${b.x0}%–${b.x1}%</b><br>${b.length} ${b.length === 1 ? 'school' : 'schools'}`;
+        tip.hidden = false; tip.style.left = ev.clientX + 12 + 'px'; tip.style.top = ev.clientY + 12 + 'px';
+      })
+      .on('mouseleave', hideTip);
+    const med = d3.median(rates);
+    hsvg.append('line').attr('class', 'median').attr('x1', x(med)).attr('x2', x(med)).attr('y1', M.t).attr('y2', HH - M.b);
+    hsvg.append('text').attr('class', 'median-lbl').attr('x', x(med) + 4).attr('y', M.t + 10).text(`median ${fmtPct(med)}`);
+  }
+  function toggleBin(b) {
+    activeBin = activeBin === b.x0 ? null : b.x0;
+    const inBin = (s) => s.s === 'found' && s.cmp && s.rate >= b.x0 && (s.rate < b.x1 || (b.x1 >= extent[1] && s.rate <= b.x1));
+    dots.classed('faded', (d) => activeBin != null && !inBin(d.s));
+    if (activeBin != null) showList(`${b.x0}%–${b.x1}%`, schools.filter(inBin));
+    else if (!currentState) hideList();
+    drawHist();
+  }
+
+  // ── search ──────────────────────────────────────────────────────────────
+  const q = $('#q'), results = $('#results');
+  let hits = [], cursor = -1;
+  const norm = (t) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const index = schools.map((s) => ({ s, key: norm(`${s.n} ${s.c} ${s.st}`) }));
+  function runSearch() {
+    const terms = norm(q.value).split(/\s+/).filter(Boolean);
+    if (!terms.length) { results.hidden = true; return; }
+    hits = index.filter((x) => terms.every((t) => x.key.includes(t))).slice(0, 12).map((x) => x.s);
+    cursor = hits.length ? 0 : -1;
+    results.innerHTML = hits.length
+      ? hits.map((s, i) => `<li role="option" data-id="${s.id}" aria-selected="${i === cursor}"><span>${esc(s.n)}</span>
+          <span class="meta">${esc(s.st)} · ${s.s === 'found' ? fmtPct(s.rate) : statusText(s)}</span></li>`).join('')
+      : '<li class="meta" aria-disabled="true">No R1/R2 university matches.</li>';
+    results.hidden = false;
+  }
+  function choose(id) {
+    results.hidden = true; q.value = byId.get(id).n;
+    const s = byId.get(id);
+    const f = states.find((x) => stateAbbr[x.id] === s.st);
+    if (f && currentState !== f.id) zoomToState(f);
+    select(id);
+  }
+  q.addEventListener('input', runSearch);
+  q.addEventListener('keydown', (e) => {
+    if (results.hidden || !hits.length) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      cursor = (cursor + (e.key === 'ArrowDown' ? 1 : hits.length - 1)) % hits.length;
+      results.querySelectorAll('li').forEach((li, i) => li.setAttribute('aria-selected', i === cursor));
+    } else if (e.key === 'Enter' && cursor >= 0) { e.preventDefault(); choose(hits[cursor].id); }
+    else if (e.key === 'Escape') results.hidden = true;
+  });
+  results.addEventListener('mousedown', (e) => { const li = e.target.closest('li[data-id]'); if (li) { e.preventDefault(); choose(li.dataset.id); } });
+  q.addEventListener('blur', () => setTimeout(() => (results.hidden = true), 100));
+
+  // ── table ───────────────────────────────────────────────────────────────
+  $('#table').innerHTML = '<thead><tr><th>University</th><th>State</th><th>Class</th><th>Rate</th><th>In effect</th><th>Agreement signed</th><th>Source</th></tr></thead><tbody>' +
+    schools.slice().sort((a, b) => a.n.localeCompare(b.n)).map((s) => `<tr><td>${esc(s.n)}</td><td>${s.st}</td><td>${s.k}</td>
+      <td class="num">${s.s === 'found' ? fmtPct(s.rate) + (s.cmp ? '' : '*') : statusText(s)}</td>
+      <td>${s.s === 'found' ? fmtMonth(s.from) + ' – ' + (s.to ? fmtMonth(s.to) : 'until amended') : ''}</td>
+      <td>${s.s === 'found' ? fmtDate(s.ad) : ''}</td>
+      <td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">link</a>` : ''}</td></tr>`).join('') + '</tbody>';
+
+  // ── theme + boot ────────────────────────────────────────────────────────
+  function paint() { setColor(); paintDots(); paintLegend(); drawHist(); if (selected) renderCard(byId.get(selected)); }
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paint);
+  paint();
+  const fromHash = () => { const id = location.hash.slice(1); if (byId.has(id)) select(id, { fromHash: true }); };
+  addEventListener('hashchange', fromHash);
+  fromHash();
+})();
+</script>
+</body>
+</html>
