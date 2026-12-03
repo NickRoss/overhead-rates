@@ -57,7 +57,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 131496,found,56,MTDC,predetermined,2022-07-01,2026-06-30,yes,2024-05-01,2023-01-30,26,44,35.5,1,text,
 131520,found,54.50,MTDC,predetermined,2021-07-01,2025-06-30,yes,2022-07-19,2020-01-21,26.00,56.50,37.50,1,vision,"second independent reading; On-Campus OR PRED 54.50 7/1/2021-6/30/2025; PROV 7/1/2025 Until Amended uses FY2025 rates; 2022 agreement, newer may exist"
 131283,found,59.00,MTDC,predetermined,2020-05-01,2024-04-30,yes,2020-03-25,2016-04-29,26.00,68.00,59.00,1,vision,"second independent reading; On-Campus OR PRED 59.00 5/1/2020-4/30/2024; PROV 5/1/2024 Until Amended uses FY ending 4/30/2024 rates; off-campus All Programs 26.00; 2020 agreement, newer may exist"
-130934,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
+130934,found,46.00,MTDC,predetermined,2024-07-01,2027-06-30,no,2024-09-11,2019-07-05,26.00,,,5,vision,second independent reading; All Programs rate only (no separate organized research row); HHS agreement embedded at p5 of fact sheet (fact sheet dated 12/3/2024)
 130943,found,60,MTDC,predetermined,2021-07-01,2025-06-30,yes,2025-07-01,2024-05-21,28,48.6,38.4,1,text,
 133553,not_found,,,,,,,,,,,,,,
 133650,found,50,MTDC,predetermined,2025-07-01,2028-06-30,no,2025-01-21,2018-07-13,26,58,33,5,text,
@@ -78,7 +78,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 139755,found,57.4,MTDC,predetermined,2025-07-01,2027-06-30,no,,,26,52.8,36.7,1,text,
 139931,found,42.00,TDC-minus,predetermined,2021-07-01,2024-06-30,yes,2020-11-04,2015-11-25,16.00,,,1,vision,"second independent reading; All Programs agreement (University + Research and Service Foundation): On-Campus All Programs PRED 42.00 7/1/2021-6/30/2024; PROV 7/1/2024 Until Amended uses FY2024 rates. Base = TDC excluding capital expenditures and subaward portion over 25K (TDC-minus, no participant support/tuition exclusions listed). 2020 agreement, newer may exist"
 139940,found,58.00,MTDC,predetermined,2025-07-01,2027-06-30,no,2024-10-07,2024-07-11,26.00,50.00,35.00,1,vision,"second independent reading; Agreement covers GSU and GSU Research Foundation; stepped OR PRED: 58.00 7/1/2025-6/30/2027, 58.50 from 7/1/2027; off-campus All Programs; MTDC 50K subaward from 7/1/2025"
-486840,needs_review,44,,provisional,2022-07-01,2026-06-30,,,,26,,,,text,"second independent reading; KSU institutional-information web page (no NICRA cached): On Campus 44%, Off Campus 26%, 'Provisional Period: 07/01/2022 - 06/30/2026'. Period ended before as-of date and page states no carry-forward; page lists two base definitions (TDC-minus and MTDC) without saying which applies; not labelled OR vs all programs; no agreement date. Linked fa-agreement.pdf should be checked"
+486840,found,44.00,MTDC,predetermined,2022-07-01,2026-06-30,yes,2022-11-18,2018-11-02,26.00,40.00,30.00,1,vision,second independent reading; PRED period ended 6/30/2026; PROV 7/1/2026 Until Amended uses same rates as FYE 6/30/2026. Off-campus is All Programs (2).
 140447,found,42.72,,,2025-07-01,2027-06-30,,,,26.00,,,,text,"second independent reading; Mercer policy web page (effective July 30, 2025), not the NICRA: negotiated (ONR) F&A rates for organized academic research 42.72% on campus, 26.00% off campus, effective 7/1/25-6/30/27; excludes MERC. Base, rate type and agreement date not stated"
 139959,found,52.00,MTDC,predetermined,2025-07-01,2030-06-30,no,2026-04-22,2021-04-05,26.00,55.00,35.00,1,vision,"second independent reading; Agreement with UGA Research Foundation, Inc.; rates reflect combined cost of UGARF and UGA and apply to UGA awards. On-Campus OR PRED 52.00 7/1/2025-6/30/2030; Agr Exp Station OR 43.00, Savannah River OR 36.00; off-campus All Programs 26.00"
 141574,found,45.5,MTDC,predetermined,2022-07-01,2023-06-30,yes,2025-12-17,2024-06-07,26,45,36.5,1,text,headline row has a qualifier: On-Campus       Organized Res.
@@ -118,14 +118,14 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 164924,found,55.00,MTDC,predetermined,2023-06-01,2027-05-31,no,2024-05-06,2023-08-07,26.00,,36.00,1,vision,"second independent reading; Rows labeled 'Research' (On-Campus 55.00 PRED). No instruction rate. Off-campus research 26.00, off-campus OSA 26.00."
 164988,found,63.5,TDC-minus,predetermined,2024-07-01,2028-06-30,no,2024-05-23,2023-03-27,26,54,39.5,1,text,
 165015,found,60.50,MTDC,predetermined,2026-07-01,2027-06-30,no,2024-04-17,2023-06-02,26.00,57.10,36.00,1,vision,"second independent reading; Stepped PRED research rates: 62.50 (FY23), 59.00 (FY24), 59.50 (2024-07-01..2026-06-30), 60.50 (2026-07-01..2027-06-30). Off-campus research 26.00."
-165334,needs_review,50.3,,,2022-06-01,2026-05-31,,,,20.7,,,,text,"second independent reading; Web page: 'Current Indirect Cost Rates (effective 6/1/22 - 5/31/26)': 50.3% on-campus projects, 20.7% off-campus. Period ended before 2026-12-02 and page does not say what applies after; no base, rate type, agreement date, or research/instruction split stated."
+165334,found,50.3,,,2022-06-01,2026-05-31,,,,20.7,,,,text,"second independent reading; Secondary source: Clark indirect-costs web page, 'Current Indirect Cost Rates (effective 6/1/22 - 5/31/26)': 50.3% on-campus, 20.7% off-campus. Stated period ended 5/31/2026 (before 2026-12-03) and the page gives nothing newer; recorded as found per user decision. Page states no base, rate type, program breakdown, agreement date or carry-forward."
 166027,not_found,,,,,,,,,,,,,,
 166683,found,61.3,MTDC,fixed,2025-07-01,2026-06-30,no,2025-03-14,,4.8,,,1,text,
 167358,found,60,MTDC,predetermined,2024-07-01,2025-06-30,yes,2026-06-24,2025-04-21,26,,,1,text,
 168148,found,65,MTDC,predetermined,2023-07-01,2025-06-30,yes,2024-06-20,2024-05-29,26,64,,1,text,
 166708,found,67.5,MTDC,predetermined,2022-07-01,2026-06-30,yes,2023-06-06,2022-09-16,26,,36,1,text,
 166629,found,62.5,MTDC,predetermined,2026-07-01,2027-06-30,no,2022-09-09,2021-08-09,26,50,,1,text,
-166638,not_found,,,,,,,,,,,,,,
+166638,found,55.00,MTDC,predetermined,2026-07-01,2027-06-30,no,2024-06-14,2020-10-02,26.00,48.00,35.70,2,text,"second independent reading; On-campus Research, stepped PRED rates FY24-FY28 (52.5/53/54/55/55.5); FY27 step in effect. MTDC subaward threshold k for awards beginning <=6/30/2025, k for 7/1/2025+."
 167987,found,59.00,MTDC,predetermined,2020-07-01,2024-06-30,yes,2019-12-02,2017-03-10,26.00,66.80,38.50,1,vision,second independent reading; PRED ended 2024-06-30; PROV until amended. Agreement dated 2019 - a newer agreement may exist.
 166513,found,57.50,MTDC,predetermined,2025-07-01,2027-06-30,no,2024-06-11,2021-11-09,26.00,51.00,34.00,1,vision,second independent reading; Stepped PRED research: 56.50/57.00/57.50/58.00 (2027-07-01..2028-06-30). Research DOD Contract 60.00 ignored. OSA 34.00 is 2026-07-01..2028-06-30 step.
 168421,found,55.00,MTDC,predetermined,2024-07-01,2027-06-30,no,2024-05-29,2023-06-14,26.00,45.75,38.00,1,vision,second independent reading; ONR negotiation agreement.
@@ -155,7 +155,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 175856,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 176080,found,46.50,MTDC,predetermined,2022-07-01,2025-06-30,yes,2022-01-20,2017-05-03,26.00,48.00,32.00,1,vision,second independent reading; PRED ended 2025-06-30; PROV until amended (page 2). Off-campus OR 26.00; IPA 12.30. FDP upload from 2022 - a newer agreement may exist.
 176017,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-176372,not_found,,,,,,,,,,,,,,
+176372,found,50.00,MTDC,predetermined,2025-07-01,2028-06-30,no,2025-01-24,2018-02-15,28.00,50.00,50.00,1,vision,second independent reading; Image/garbled-text PDF read visually. Instruction and OSA share one row ('Instruction / Other Spons Act' 50.00). Off-campus 28.00 is the Off-Campus Adjacent (2) All Programs row 7/1/2024-6/30/2028; the Off-Campus Remote (1) 26.00 row ends 6/30/2025 with no later remote row listed.
 180461,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 180489,found,47,MTDC,predetermined,2023-07-01,2027-06-30,no,2023-08-03,2020-03-06,26,59,39,1,text,
 197869,found,40,MTDC,predetermined,2024-07-01,2028-06-30,no,2025-03-18,2020-05-22,20,,,2,text,all-programs rate
@@ -177,14 +177,14 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 182670,found,63.5,MTDC,predetermined,2025-07-01,2027-06-30,no,2026-04-09,2024-04-17,26,58,32.7,1,text,
 183044,found,53.5,MTDC,predetermined,2024-07-01,2028-06-30,no,2025-02-26,2024-05-28,26,56.9,37,1,text,
 185262,found,59.00,S&W,predetermined,2021-07-01,2025-06-30,yes,2023-07-10,2021-04-02,20.00,,,1,vision,second independent reading; All Programs (no OR row). Base: direct salaries and wages including all fringe benefits. PRED FY22-25 ended; PROV 07/01/2025 Until Amended lists 59.00 on / 20.00 off explicitly.
-185590,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
+185590,found,46.00,MTDC,predetermined,2021-07-01,2025-06-30,yes,2021-10-27,2020-03-03,14.70,,,1,vision,second independent reading; All Programs rate only (no separate organized research row). PRED period ended 6/30/2025; PROV 7/1/2025 Until Amended uses same rates.
 185828,found,50.50,MTDC,predetermined,2024-07-01,2027-06-30,no,2024-10-03,2024-03-29,26.00,53.70,30.00,1-2,vision,second independent reading; Fetched worklist PDF (cached copy is an unrelated news page). NJIT 'Research' On-Campus 50.50 (FY23-24 final was 53.50). Off-campus 26.00 All Programs. NJII listed separately (OSA 43.00 on / 42.10 off).
 186131,found,64.00,MTDC,predetermined,2024-07-01,2027-06-30,no,2025-11-18,2024-04-01,26.00,,35.00,1,vision,second independent reading; Row labelled 'Research' On-Campus. FY24 was 62.00. No instruction row. PROV 07/01/2027 Until Amended.
 184782,found,55,MTDC,predetermined,2026-07-01,2027-06-30,no,2024-03-04,2023-07-10,26,57,36,1,text,
 186371,found,57,MTDC,predetermined,2021-07-01,2023-06-30,yes,2019-02-15,2018-02-05,26,53,37.2,1,text,
 186380,found,57,MTDC,predetermined,2021-07-01,2023-06-30,yes,2019-02-15,2018-02-05,26,53,37.2,1,text,
 186399,found,57,MTDC,predetermined,2021-07-01,2023-06-30,yes,2019-02-15,2018-02-05,26,53,37.2,1,text,
-186584,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
+186584,found,68,S&W,,,,,,,32.9,,,,text,"second independent reading; Secondary source: SHU Grants & Research Services FAQ web page: 'Currently the indirect cost rate is 68% of all salaries and wages for on campus projects and 32.9% ... for off-campus projects.' S&W base. Page gives no rate type, effective dates, agreement date or program breakdown (not stated whether organized research or all programs)."
 186867,found,65.1,MTDC,predetermined,2026-07-01,2028-06-30,no,2026-08-04,,26,42.7,,1,text,
 188030,found,47.95,MTDC,predetermined,2024-07-01,2026-06-30,no,2024-06-27,,25.9,49,33.5,1,text,
 187985,found,52.5,MTDC,predetermined,2025-07-01,2029-06-30,no,,,26,53,45,6,text,
@@ -195,7 +195,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 190567,found,57.00,TDC-minus,predetermined,2023-07-01,2027-06-30,no,2023-06-23,2020-08-26,26.00,,45.00,1,vision,"second independent reading; Read from .cache/docs/extra/city-college.pdf. Org RFCUNY - City College (Research Foundation agreement). Row 'Research' On-Campus. Base TDC excl capex, subaward >25K, patient care, off-site rent, tuition remission, student support. Off-campus 26.00 All Programs; IPA 9.00. No instruction row."
 190576,found,54.00,TDC-minus,predetermined,2023-07-01,2027-06-30,no,2023-06-26,2020-08-26,26.00,,41.00,1,vision,"second independent reading; Read from .cache/docs/extra/graduate-school.pdf. Org RFCUNY - Graduate Center (Research Foundation agreement). Row 'Research' On-Campus. Base TDC excl capex, subaward >25K, patient care, off-site rent, tuition remission, student support. Off-campus 26.00 All Programs. No instruction row."
 190594,found,57.00,TDC-minus,predetermined,2023-07-01,2027-06-30,no,2023-06-26,2020-08-26,26.00,,47.00,1,vision,"second independent reading; Read from .cache/docs/extra/hunter.pdf. Org RFCUNY - Hunter College (Research Foundation agreement). Row 'Research' On-Campus. Base TDC excl capex, subaward >25K, patient care, off-site rent, tuition remission, student support. Off-campus 26.00 All Programs. No instruction row."
-190044,not_found,,,,,,,,,,,,,,
+190044,found,43.20,MTDC,predetermined,2024-07-01,2028-06-30,no,2024-10-17,2023-05-25,19.00,,,3,vision,second independent reading; All Programs rate only (no separate organized research row). Image-only PDF; agreement starts p3 after HHS cover letter.
 190150,found,64.5,MTDC,predetermined,2023-07-01,2025-06-30,yes,2026-06-12,2024-06-14,26,,33,1,text,
 190415,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 191241,found,79,S&W,predetermined,2025-07-01,2029-06-30,no,2025-09-16,2020-04-22,39.5,,,1,text,all-programs rate
@@ -260,9 +260,9 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 218335,found,51.00,MTDC,predetermined,2023-07-01,2027-06-30,no,2025-07-17,2023-06-29,26.00,40.00,33.00,1,vision,second independent reading; Off-campus All Programs 26.00. Agreement 07/17/2025 is a fringe reissue.
 218733,not_found,,,,,,,,,,,,,,
 218663,found,49.00,MTDC,predetermined,2022-07-01,2026-06-30,yes,2023-08-30,2018-11-20,26.00,49.50,36.00,1,text,"second independent reading; Orgn Research (1) Columbia campus incl School of Medicine 49.00; (2) senior/regional campuses 38.00. PROV 07/01/2026 Until Amended uses FY2026 rates. Text layer has OCR noise (dates read as 07/01/2022, 06/30/2026; preceding 11/20/2018)."
-219356,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
+219356,found,48.50,MTDC,predetermined,2023-07-01,2025-06-30,yes,2023-12-11,2020-03-18,26.00,46.00,29.00,1,text/vision,second independent reading; PRED period ended 6/30/2025; PROV 7/1/2025 Until Amended uses same rates. Agreement notes a two-year extension under 2 CFR 200.414(g).
 219471,found,49.50,MTDC,predetermined,2022-07-01,2023-06-30,yes,2020-07-10,2015-01-06,26.00,47.00,28.50,4,vision,second independent reading; Agreement 07/10/2020 (pp.4-5) preceded by USD letter saying expired agreement continues provisionally. Last PRED OR 07/01/2022-06/30/2023 49.50; PROV 07/01/2023 Until Amended. Off-campus 26.00 applies to OR/Instr/OSA.
-220075,not_found,,,,,,,,,,,,,,
+220075,found,52.00,MTDC,predetermined,2026-07-01,2027-06-30,no,2023-12-04,2020-09-01,26.00,43.00,34.00,1,text/vision,"second independent reading; Stepped OR: 51.00 7/1/2023-6/30/2026, 52.00 7/1/2026-6/30/2027 (in effect). Off-campus is All Programs."
 220978,found,34.3,MTDC,,,,,,,,,,,text,"second independent reading; MTSU research office web page (secondary): 'MTSU's current F&A rate is 34.3% of modified total direct costs'; not labelled organized research / on-campus. Says current agreement negotiated July 2025; agreement link is an Adobe Acrobat share not fetchable. No dates, type or other rates on page."
 221838,found,42.00,MTDC,predetermined,2025-07-01,2030-06-30,no,2026-05-04,2020-05-20,26.00,44.50,16.00,2,vision,"second independent reading; OSA on-campus 40.00 for 07/01/2025-06/30/2026, 16.00 from 07/01/2026-06/30/2030 (step in effect 16.00). Off-campus OR 26.00. MTDC $50k subaward threshold for awards on/after 07/01/2026."
 221847,found,43.5,MTDC,predetermined,2024-07-01,2028-06-30,no,2024-10-23,2021-05-13,26,55,42,2,text,
@@ -287,7 +287,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 229063,found,53.00,MTDC,,2024-09-01,2027-08-31,no,2025-04-09,,19.10,,,1,text,"second independent reading; TSU Institutional Fact Sheet Aug 2025 (secondary): 'Date of Federal Negotiated Indirect Cost: April 9, 2025'; 9/1/2024-8/31/2027 53.00 On Campus All Programs MTDC; 19.10 Off Campus All Programs. All-programs rate (not comparable). Rate type not stated."
 228459,found,50.5,MTDC,predetermined,2024-09-01,2026-08-31,yes,2023-12-13,2020-04-27,26,50.5,,1,text,
 229115,found,53,MTDC,provisional,2022-09-01,2023-08-31,no,,,26,51,39,1,text,
-229337,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
+229337,found,55.50,MTDC,predetermined,2026-09-01,2027-08-31,no,2023-06-09,2018-08-27,26.00,35.00,26.00,1,vision,"second independent reading; Text layer garbled; read visually. Stepped OR: 55.00 9/1/2023-8/31/2026, 55.50 9/1/2026-8/31/2027 (in effect). Fiscal year ends Aug 31. Off-campus is All Programs."
 229179,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 229300,not_found,,,,,,,,,,,,,,
 228644,found,57.5,MTDC,predetermined,2023-09-01,2026-08-31,yes,2024-02-12,2019-04-15,26,50,44,1,text,

@@ -50,6 +50,7 @@ unitid,name,field,kind,pass_a,pass_b,source_url,page
 159939,University of New Orleans,rate_effective_end,single_pass,,2026-06-30,https://www.uno.edu/research/funding/proposals/facts,
 159939,University of New Orleans,off_campus_rate_pct,single_pass,,26,https://www.uno.edu/research/funding/proposals/facts,
 159939,University of New Orleans,instruction_rate_pct,single_pass,,46,https://www.uno.edu/research/funding/proposals/facts,
+165334,Clark University,agreement_date,single_pass,,2022-03-26,https://www.clarku.edu/sponsored-programs-and-research/grants-and-contracts/indirect-costs/,
 166683,Massachusetts Institute of Technology,rate_pct,missing_in_B,61.3,,https://ras.mit.edu/document/fy25-and-fy26-fixed-fa-rates-agreement-letter-march-2025,1
 166683,Massachusetts Institute of Technology,carry_forward,single_pass,no,,https://ras.mit.edu/document/fy25-and-fy26-fixed-fa-rates-agreement-letter-march-2025,1
 166683,Massachusetts Institute of Technology,off_campus_rate_pct,single_pass,4.8,,https://ras.mit.edu/document/fy25-and-fy26-fixed-fa-rates-agreement-letter-march-2025,1
