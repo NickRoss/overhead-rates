@@ -391,7 +391,8 @@ const STATES = /*__STATES__*/;
         <span class="lbl">on-campus research rate${s.basis ? `<br><span style="color:var(--text-muted)">of ${esc(s.basis)}</span>` : ''}</span></div>
       ${p != null ? `<div class="pct"><div class="bar"><i style="width:${p}%;background:${color(s.rate)}"></i></div>
         <div class="txt">Higher than ${p}% of ${rates.length} comparable schools</div></div>` : ''}
-      ${!s.cmp ? `<div class="note">Not directly comparable${s.note ? ': ' + esc(s.note) : ''}.</div>` : ''}
+      ${!s.cmp ? `<div class="note">Not directly comparable${s.note ? ': ' + esc(s.note.replace(/\.$/, '')) : ''}.</div>`
+        : s.note ? `<div class="note">Note: ${esc(s.note)}</div>` : ''}
       <div class="dates">
         <span class="badge ${f.cls}">${f.label}</span>
         <div class="row"><span class="k">In effect</span><span class="v">${fmtMonth(s.from)} – ${s.to ? fmtMonth(s.to) : 'until amended'}</span></div>
