@@ -15,15 +15,16 @@ Rules
   * Where both passes read a field and the values differ -> the school is needs_review, the field is
     left blank in rates.csv, and both values go to disagreements.csv (kind=mismatch).
   * rate_pct read by B but not by A on a text document A should have parsed -> needs_review
-    (kind=missing_in_A). On an image-only PDF (extraction_method=vision) or a web page A cannot
-    parse, A is impossible: the row stays `found`, kind=single_reading, and it is listed in
-    single_reading.csv.
+    (kind=missing_in_A). On an image-only PDF (extraction_method=vision), a web page or a secondary
+    data sheet the parser abstains; such rows are listed in single_reading.csv and held at
+    needs_review (review_reason "single reading") until a second independent reading is added to
+    data/manual/pass_a_vision.csv (FA_ALLOW_SINGLE=1 publishes them anyway).
   * Other fields read by only one pass are published from that pass (kind=single_pass).
   * pass B may itself set needs_review (ambiguous / stale / conflicting sources).
 
 Safe to re-run at any time; writes are atomic.
 """
-import random
+import os, random, re
 from common import AS_OF, DATA, WORK, read_csv, schools, write_csv
 
 COMPARE = ["rate_pct", "rate_basis", "rate_type", "rate_effective_start", "rate_effective_end", "carry_forward",
@@ -34,7 +35,11 @@ OUT = ["unitid", "status", "rate_pct", "rate_basis", "rate_type", "rate_effectiv
        "instruction_rate_pct", "other_sponsored_rate_pct", "comparable", "comparability_note", "source_url",
        "source_type", "extraction_method", "retrieved_date", "notes",
        # extras (after the spec columns)
-       "name", "state", "carnegie", "control", "page", "page_url", "organization_on_agreement"]
+       "name", "state", "carnegie", "control", "page", "page_url", "organization_on_agreement", "review_reason"]
+# A found rate needs two independent readings (CLAUDE.md rule 2). Rows that rest on one reading
+# (pass A cannot parse image-only PDFs / web pages) are held at needs_review until a second, independent
+# reading is recorded in data/manual/pass_a_vision.csv. Set FA_ALLOW_SINGLE=1 to publish them anyway.
+ALLOW_SINGLE = os.environ.get("FA_ALLOW_SINGLE") == "1"
 
 
 def norm(field, v):
@@ -77,9 +82,15 @@ def main():
             continue
         method_b = rb.get("extraction_method") or "text"
         a_read = bool(ra.get("rate_pct"))
-        row["extraction_method"] = method_b if not a_read or method_b == "text" else f"text/{method_b}"
+        method_a = ra.get("extraction_method") if a_read else ""
+        row["extraction_method"] = "/".join(dict.fromkeys(m for m in (method_a, method_b) if m))
         review = bstat == "needs_review"
-        a_impossible = method_b == "vision" or (sr.get("doc_kind") == "html" and not a_read)
+        reasons = ["flagged by pass B"] if review else []
+        # pass A only parses NICRA rate tables; on image-only PDFs, web pages and secondary data
+        # sheets (no rate table) it abstains, and the row rests on the single pass-B reading
+        a_impossible = method_b == "vision" or (not a_read and (
+            sr.get("doc_kind") in ("html", "", None) or re.match(r"no (rate table|text layer)", ra.get("notes", ""))
+            or rb.get("source_type") == "web_page"))
         for f in COMPARE:
             va, vb = norm(f, ra.get(f)), norm(f, rb.get(f))
             if va == vb:
@@ -99,15 +110,22 @@ def main():
                 row[f] = (rb.get(f) or ra.get(f) or "").strip()
             if kind == "mismatch":
                 row[f] = ""
+            if kind in ("mismatch", "missing_in_A", "missing_in_B"):
+                reasons.append(f"{f} {kind}")
             if kind != "single_reading" and not (kind == "single_pass" and not a_read):
                 dis.append({"unitid": u, "name": s["name"], "field": f, "kind": kind, "pass_a": ra.get(f, ""),
                             "pass_b": rb.get(f, ""), "source_url": row["source_url"], "page": row["page"]})
-        if not row["rate_pct"] and not review:
+        if not row["rate_pct"]:
             review = True
-        row["status"] = "needs_review" if review else "found"
-        if row["status"] == "found" and not a_read:
+            reasons.append("no rate")
+        if not review and not a_read:
             single.append({k: row[k] for k in ("unitid", "name", "state", "rate_pct", "source_url", "page",
                                                "extraction_method")})
+            if not ALLOW_SINGLE:
+                review = True
+                reasons.append("single reading (awaiting second independent reading)")
+        row["status"] = "needs_review" if review else "found"
+        row["review_reason"] = "; ".join(dict.fromkeys(reasons))
         rows.append(row)
     write_csv(DATA / "rates.csv", rows, OUT)
     write_csv(DATA / "review" / "disagreements.csv", dis,

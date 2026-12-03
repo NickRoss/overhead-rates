@@ -9,6 +9,11 @@ Usage:
   python3 scripts/pass_b.py set <unitid> key=value [key=value ...]
   python3 scripts/pass_b.py show <unitid>
   python3 scripts/pass_b.py todo [STATE ...]      # schools with no pass-B row yet
+  python3 scripts/pass_b.py second <unitid> key=value ...
+      record a SECOND independent reading (stands in for pass A where the parser cannot read the
+      document: image-only PDFs, web pages, data sheets) in data/manual/pass_a_vision.csv.
+      The second reader must not look at pass_b.csv / rates.csv for that school.
+  python3 scripts/pass_b.py second-todo            # rows in data/review/single_reading.csv still lacking one
 
 Defaults filled on `set`: source_url / page_url / source_type from data/work/sources.csv,
 retrieved_date = AS_OF, extraction_method = text.
@@ -66,6 +71,32 @@ def main(argv):
         rows[u] = row
         write_csv(PATH, sorted(rows.values(), key=lambda r: r["unitid"]), FIELDS)
         print(f"{u}: {row['status']} {row['rate_pct']}")
+    elif cmd == "second":
+        p2 = DATA / "manual" / "pass_a_vision.csv"
+        f2 = ["unitid", "status", "rate_pct", "rate_basis", "rate_type", "rate_effective_start",
+              "rate_effective_end", "carry_forward", "agreement_date", "superseded_agreement_date",
+              "off_campus_rate_pct", "instruction_rate_pct", "other_sponsored_rate_pct", "page",
+              "extraction_method", "notes"]
+        rows2 = {r["unitid"]: r for r in read_csv(p2)} if p2.exists() else {}
+        u = argv[1]
+        row = rows2.get(u) or {k: "" for k in f2}
+        row["unitid"] = u
+        for kv in argv[2:]:
+            k, v = kv.split("=", 1)
+            if k not in f2:
+                sys.exit(f"unknown field {k}")
+            row[k] = v
+        row["extraction_method"] = row["extraction_method"] or "vision"
+        rows2[u] = row
+        write_csv(p2, sorted(rows2.values(), key=lambda r: r["unitid"]), f2)
+        print(f"{u}: second reading {row['rate_pct']}")
+    elif cmd == "second-todo":
+        p2 = DATA / "manual" / "pass_a_vision.csv"
+        done = {r["unitid"] for r in read_csv(p2)} if p2.exists() else set()
+        sr = DATA / "review" / "single_reading.csv"
+        for r in (read_csv(sr) if sr.exists() else []):
+            if r["unitid"] not in done:
+                print(r["unitid"], r["state"], r["name"], r["source_url"], "page", r["page"])
     elif cmd == "show":
         print(rows.get(argv[1]))
     elif cmd == "todo":

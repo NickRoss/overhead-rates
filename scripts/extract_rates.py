@@ -37,6 +37,7 @@ def clean(t):
     t = t.replace("–", "-").replace("—", "-").replace("\xa0", " ")
     # OCR spaced digits: "0 2 / 0 2 / 2 0 2 3" -> "02/02/2023"
     t = re.sub(r"(?<!\d)(\d) (\d) ?/ ?(\d) (\d) ?/ ?(\d) (\d) (\d) (\d)(?!\d)", r"\1\2/\3\4/\5\6\7\8", t)
+    t = re.sub(r"(?<=\d) \.(?=\d{2}\b)", ".", t)  # "44 .50" -> "44.50"
     return t
 
 
@@ -54,6 +55,8 @@ def iso(s):
         if not m or m.group(1).lower() not in MONTHS:
             return ""
         mo, d, y = MONTHS[m.group(1).lower()], int(m.group(2)), int(m.group(3))
+    if not 1990 <= y <= 2100:  # OCR noise such as "0202"
+        return ""
     try:
         return date(y, mo, d).isoformat()
     except ValueError:
@@ -64,7 +67,9 @@ def header_dates(raw):
     """agreement date and preceding-agreement date from the NICRA header."""
     t = re.sub(r"\s+", " ", raw[:6000])
     ad = ""
-    for pat in (r"\bDATE\s*:\s*(" + D + ")", r"Agreement Date\s*:?\s*([A-Z][a-z]+\.? \d{1,2}, ?\d{4}|" + D + ")",
+    t = re.sub(r"\[?\s*Supersedes[^\]]{0,80}\]?", " ", t)  # ONR "[Supersedes Agreement Dated: ...]"
+    for pat in (r"Agreement Dated\s*:\s*([A-Z][a-z]+\.? \d{1,2}, ?\d{4}|" + D + ")",
+                r"\bDATE\s*:\s*(" + D + ")", r"Agreement Date\s*:?\s*([A-Z][a-z]+\.? \d{1,2}, ?\d{4}|" + D + ")",
                 r"\bDate\s*:\s*([A-Z][a-z]+\.? \d{1,2}, ?\d{4})"):
         m = re.search(pat, t, re.I)
         if m:
@@ -139,16 +144,18 @@ def classify(r):
     off = re.search(r"\boff[\s-]*campus\b|\boff[\s-]*site\b", lab, re.I)
     lab = re.sub(r"\borg(?:anized)?\.?\s*res(?:earch|\.|\b)", "organized research", lab, flags=re.I)
     if re.search(r"organized\s+research|\bresearch\b", lab, re.I) and not re.search(r"instruction", lab, re.I) \
-            or re.search(r"all\s+programs", lab, re.I):
-        kind = "research" if not re.search(r"all\s+programs", lab, re.I) or re.search(r"research", lab, re.I) \
+            or re.search(r"all\s+prog(?:rams|\.)", lab, re.I):
+        kind = "research" if not re.search(r"all\s+prog(?:rams|\.)", lab, re.I) or re.search(r"research", lab, re.I) \
             else "allprog"
+    elif re.search(r"instruction", lab, re.I) and re.search(r"research", lab, re.I):
+        kind = "allprog"
     elif re.search(r"instruction", lab, re.I):
         kind = "instruction"
     elif re.search(r"other\s+sponsored", lab, re.I):
         kind = "osa"
     else:
         kind = "other"
-    if re.search(r"organized research.*instruction|instruction.*organized research|all programs", lab, re.I) \
+    if re.search(r"research.*instruction|instruction.*research|all\s+prog(?:rams|\.)", lab, re.I) \
             and kind == "research":
         kind = "allprog"
     where = "on" if on else ("off" if off else "")
@@ -157,11 +164,13 @@ def classify(r):
 
 def is_clean_label(r):
     """True when the row is the plain institution-wide rate (no DoD / VA / sub-unit qualifier)."""
-    lab = re.sub(r"\(\s*[A-Z1-9]\s*\)|\*", "", r["label"])
+    lab = re.sub(r"\(\s*[A-Za-z1-9]\s*\)|\*|%", "", r["label"])
+    lab = re.sub(r"\bexc(?:ept|l)?\.?\s*DO[DO]\b\.?\s*\w*\.?", "", lab, flags=re.I)
     lab = re.sub(r"\b(on|off)[\s-]*(campus|site)\b", "", lab, flags=re.I)
-    lab = re.sub(r"organized research|other sponsored activities|all programs|instruction|research|"
+    lab = re.sub(r"organized research|other sponsored (?:activities|activity|programs)|\bOSP\b|\bOSA\b|/|all prog(?:rams|\.)?|instruction|research|"
                  r"and|,|\s|\.|\d$|^\d", " ", lab, flags=re.I)
-    return not re.search(r"\bDO[DO]\b|defense|\bVA\b|VA@|CMHC|contract", r["label"], re.I) and \
+    plain = re.sub(r"\bexc(?:ept|l)?\.?\s*DO[DO]\b\.?\s*\w*\.?", "", r["label"], flags=re.I)
+    return not re.search(r"\bDO[DO]\b|defense|\bVA\b|VA@|CMHC|contract", plain, re.I) and \
         len(lab.strip()) < 3
 
 
@@ -193,19 +202,20 @@ def pick(rows, where, kinds, as_of=AS_OF):
 
 
 def basis(text):
-    m = re.search(r"\*?\s*BASE[S]?\b(.{0,1500})", text, re.S)
-    seg = re.sub(r"\s+", " ", m.group(1)).lower() if m else ""
-    if not seg:
-        return ""
-    first = {}
-    for key, pat in (("MTDC", r"modified total direct cost"), ("S&W", r"salaries and wages|direct salaries"),
-                     ("TDC-minus", r"total direct costs?,? (excluding|less|exclusive)")):
-        mm = re.search(pat, seg)
-        if mm:
-            first[key] = mm.start()
-    if not first:
-        return ""
-    return min(first, key=first.get)
+    """Distribution base of the F&A rates: the first BASE paragraph that is not the fringe-benefit base."""
+    t = re.sub(r"\s+", " ", text)
+    for m in re.finditer(r"\bBASES?\b", t):
+        before = t[max(0, m.start() - 60):m.start()].lower()
+        if "fringe" in before or "description of" in before:
+            continue
+        seg = t[m.end():m.end() + 600].lower()
+        if re.search(r"modified total direct cost", seg[:450]):
+            return "MTDC"
+        if re.search(r"total direct costs?,? (excluding|less|exclusive)", seg[:300]):
+            return "TDC-minus"
+        if re.search(r"^\W{0,10}(direct )?salaries and wages", seg):
+            return "S&W"
+    return ""
 
 
 def extract_pdf(path):
@@ -259,7 +269,11 @@ def extract_html(path):
 
 def single_rate(t):
     t = re.sub(r"\s+", " ", t)
-    hits = re.findall(r"(?:on[\s-]*campus|organized research|research)[^%]{0,80}?(\d{2}(?:\.\d{1,2})?)\s*%", t, re.I)
+    # only a percentage directly labelled as the on-campus (organized) research rate
+    hits = [m.group(1) for m in re.finditer(
+        r"(?:organized research|on[\s-]*campus research|research[\s(-]{0,3}on[\s-]*campus)"
+        r"[^%\d]{0,25}?(\d{2}(?:\.\d{1,2})?)\s*%", t, re.I)
+        if not re.search(r"(other than|except|excluding)\s*$", t[max(0, m.start() - 15):m.start()], re.I)]
     vals = sorted(set(_num(v) for v in hits))
     if len(vals) == 1:
         return {"rate_pct": vals[0]}, "single on-campus research % on page"
@@ -279,7 +293,8 @@ def main():
         row["unitid"] = u
         if u in vision:
             row.update({k: v for k, v in vision[u].items() if k in FIELDS})
-            row["extraction_method"] = "vision"
+            row["extraction_method"] = vision[u].get("extraction_method") or "vision"
+            row["notes"] = ("second independent reading; " + vision[u].get("notes", "")).strip("; ")
         elif s["doc_kind"] == "pdf":
             vals, note = extract_pdf(DOCS / s["doc_path"])
             row.update(vals)

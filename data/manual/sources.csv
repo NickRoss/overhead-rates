@@ -48,30 +48,30 @@ unitid,url,doc,status,note
 139931,https://www.georgiasouthern.edu/research/faculty-support/proposal-prep/prepare-proposal/budget/facilities-administrative-costs,,,F&A costs page (links rate agreement)
 486840,https://www.kennesaw.edu/offices-services/research/resources/sponsored-programs-administration/pre-award-submission-planning/docs/fa-agreement.pdf,pdf,,"linked ""Download Agreement"" from KSU institutional information page"
 140447,https://policies.mercer.edu/facilities-and-administrative-cost-for-grants/,page,,policy page lists negotiated rates (secondary)
-142276,https://anthro.isu.edu/media/libraries/research/osp-acct/Idaho-State-University-Facilities-and-Administrative-Rate-Agreement.pdf,pdf,,web search; linked from ISU Office for Research
+142276,https://www.isu.edu/media/libraries/research/osp-acct/Idaho-State-University-Facilities-and-Administrative-Rate-Agreement.pdf,pdf,,linked from https://www.isu.edu/research/osp/financial-rates/
 144740,https://offices.depaul.edu/research-services/about/Documents/Rate%20Agreement%20-%202024-04-18T075925.466.pdf,pdf,,web search
 145725,https://www.iit.edu/gca/rates,,,GCA indirect cost rates page
 145813,https://research.illinoisstate.edu/downloads/rate_agreement_thru_6.30.2026.pdf,pdf,,web search; see also https://research.illinoisstate.edu/proposals/data
-146719,https://www.luc.edu/spa/rates-university/,,,SPA rates page
+146719,https://www.luc.edu/media/lucedu/sponsoredprogramaccounting/pdfs/rates/LUC%20Final%20FY%202026%20FB%20Rate%20Agreement%20Executed%20-%2012.17.2025.pdf,pdf,,SPA rates page
 147703,https://www.niu.edu/spa/resources/information/index.shtml,,,SPA frequently requested information (links NICRA)
 148511,https://www.rushu.rush.edu/sites/default/files/2025-06/Current%20RUMC%20Federal%20F%26A%20and%20Fringe%20Benefit%20Rate%20Agreement%20%28sign%20dated%206-10-2025%29.PDF,pdf,,Rush University Medical Center agreement (hospital agreement)
 149222,https://ospa.siu.edu/apply/indirect-costs.php,,,OSPA indirect costs page (links NICRA)
 151111,https://research.iu.edu/doc/funding-proposals/proposals/iu-facilities-and-administrative-rate-agreement-fy20-27.pdf,pdf,,university-wide Indiana University agreement
 157085,https://ufs.uky.edu/sites/default/files/FY24%2007-05-24%20Rate%20Agreement.pdf,pdf,,web search; UK + UK Research Foundation
-159373,https://lsuhsc.edu/administration/accounting/cost_expfedspon.aspx,,,Accounting Services page (links agreement); FY2022 agreement at https://www.lsuhsc.edu/administration/accounting/docs/F&A%20and%20FB%20Rate%20Agreement%20SIGNED%20FY2022.pdf
-159391,https://lsu.edu/administration/ofa/oas/spa/farateschedules.php,,,F&A rate schedules page
-159647,https://www.latech.edu/research-innovation-enterprise/office-of-sponsored-projects/proposal-submission/,page,,OSP proposal submission page
+159373,https://www.lsuhsc.edu/administration/accounting/Rate%20Agreement%202026%20Signed.pdf,pdf,,"""Agreement Dated July 14, 2025"" (newest) on https://www.lsuhsc.edu/administration/accounting/fa_fringe.aspx"
+159391,https://www.lsu.edu/oas/spa/farateschedules/agreementdate1.9.24.pdf,pdf,,"""LSU Rate Agreement (04/18/2024)"" on https://www.lsu.edu/osp/proposals/current_rates.php"
+159647,https://www.latech.edu/documents/research/federally-negotiated-indirect-cost-rate-agreement.pdf,pdf,,linked from https://www.latech.edu/research/faculty-research/institutional-information-for-proposal-applications.php
 160621,https://www.subr.edu/assets/subr/OSP/ProposalPreparation3-2024.pdf,pdf,,OSP proposal preparation sheet (secondary)
-160755,https://research.tulane.edu/node/2870,,,research office proposal info
+160755,https://research.tulane.edu/tuscc-proposal-preparation-information-sheet,page,,Uptown campus proposal preparation information sheet (HSC sheet lists same agreement)
 160658,https://vpresearch.louisiana.edu/sites/research/files/2025_FandA%20Rate%20Agreement-%20University_of_Louisiana_Lafayette.05-29-25.pdf,pdf,,web search
 159939,https://www.uno.edu/research/funding/proposals/facts,page,,institutional facts page
 164988,https://www.bu.edu/research/files/2024/06/BU-Rate-Agreement-dated-2024-05-23-Signed.pdf,pdf,,web search; index https://www.bu.edu/research/information-for/tools-resources/institutional-numbers-and-rates/
 165334,https://www.clarku.edu/sponsored-programs-and-research/grants-and-contracts/indirect-costs/,page,,Clark University (MA) indirect costs page; not Clark Atlanta
 168148,https://access.tufts.edu/sites/default/files/Rate%20Agreement%20FY2025.pdf,pdf,,web search; index https://viceprovost.tufts.edu/policies-forms-guides/facilities-administration-fa-and-fringe-rates
-166708,https://www.umassmed.edu/GCA/Institutional-fact-sheet/,,,institutional fact sheet (links agreement)
+166708,https://www.umassmed.edu/globalassets/gca/umass_medical.7073.fb_ra.2024.pdf,pdf,,HHS rate agreement hosted under umassmed.edu GCA (web search)
 167987,https://www.umassd.edu/research/research-administration/institutional-facts--rates/,,,institutional facts & rates page (links F&A agreement)
-163453,https://www.morgan.edu/office-of-research-administration/pre-award/budget-development,,,ORA budget development page
-161457,https://une.edu/pdfs/osp-commonly-used-information-external-applications-funding,,,OSP commonly used information sheet (secondary)
+163453,https://www.morgan.edu/office-of-research-administration/pre-award/fanda-cost-rates,,,ORA F&A cost rates page (links current agreement)
+161457,https://www.une.edu/pdfs/une-indirect-cost-rate-idc-agreement-2022,pdf,,OSP commonly used information sheet (secondary)
 106245,https://ualr.edu/orsp/wp-content/uploads/sites/194/2023/07/University-of-Arkansas-Little-Rock.6993.RA_.21_fx.pdf,pdf,,linked from https://ualr.edu/orsp/?p=101; ORSP frequently requested information (secondary; two UALR pages disagree)
 105330,https://in.nau.edu/osp/getting-started/proposal-submission-timelines/fa-rate-agreement/,,,OSP F&A rate agreement page
 169798,https://www.emich.edu/research/grant-life-cycle/budgets/indirect-costs.php,,,ORDA indirect costs page
@@ -134,9 +134,15 @@ unitid,url,doc,status,note
 230764,https://osp.utah.edu/resources/quick-reference/fa-rates.php,page,,Utah OSP F&A rates page; agreement https://osp.utah.edu/_pdf/f_a_rate_agreement_2022.pdf
 231970,https://www.evms.edu/research/research_administration/grants_accounting/,,,EVMS grants accounting (F&A agreement section)
 232265,https://home.hamptonu.edu/research/wp-content/uploads/sites/57/2024/02/Fingertip-Facts-HU-VPR_OSP-_-1_2024.pdf,pdf,,Hampton fingertip facts (secondary)
-232982,https://researchfoundation.odu.edu/wp-content/uploads/2024/06/ODU-FY25-Pred-FA-Extension-Rate-Agrmt_FULLY-EXECUTED.pdf,pdf,,ODU/ODURF ONR agreement (FY25 extension)
+232982,https://ww1.odu.edu/facultystaff/research/continued-faculty-research/faculty-funding-awards,page,,ODU faculty funding page listing current F&A rates
 234155,https://www.vsu.edu/research/proposal-development-and-submission/vsu-quick-facts.php,page,,VSU quick facts
 231624,https://www.wm.edu/offices/sponsoredprograms/proposaldevelopment/,page,,W&M OSP proposal development page
 237525,https://www.marshall.edu/murc/facilities-and-administration-fringe-benefits-rates/,page,,Marshall MURC F&A rates page
 106397,https://osp.uark.edu/farates.php,page,,OSP F&A rates page (FDP upload is a fringe memo)
 131469,https://controller.gwu.edu/sites/g/files/zaxdzs4701/files/2026-11/GW%20signed%20FY27%20F%26A%20rate%20agreement%20dated%20-Signed_10-26-2026.pdf,pdf,,linked from https://comptroller.gwu.edu/fa-rate (Controller indirect cost rate page)
+145637,https://sponsoredprograms.illinois.edu/research-topics/rates-fa-fringe-tuition-remission,page,,Sponsored Programs rates page (FDP upload is the FY2025 ONR agreement)
+141574,https://research.hawaii.edu/files/ors/UH_Rate_Agreement_01-15-26.pdf,pdf,,"""Official Rate Agreement"" on https://research.hawaii.edu/ors/resources/rates/ (FDP link page picked an old memo)"
+145600,https://www.obfs.uillinois.edu/common/pages/DisplayFile.aspx?itemId=2122727,pdf,,Negotiated rate agreement (July 2023 - June 2027) linked from https://research.uic.edu/sponsoredprograms/standard-institutional-information/
+163259,https://www.umaryland.edu/media/umb/af/spac/cost-and-compliance/8-Univ-of-MD-Signed-Agreement-2026.pdf,pdf,,"""FY26 Signed Rate Agreement"" on https://www.umaryland.edu/spac/cost/cost-rate-agreements--facilities-and-administrative/"
+166638,https://password.umb.edu/media/umassboston/editor-uploads/research/research-amp-sponsored-programs/NICRA-UMass-Boston-FY24-FY28.pdf,pdf,,NICRA via alternate umb.edu host (www host 404s)
+223223,https://www.bcm.edu/research/baylor-research/sponsored-programs/baylor-facilities-and-administrative-indirect-costs,page,,BCM F&A page (rates + DHHS agreement date); previously cached docs were the CNRC/Texas Childrens agreements

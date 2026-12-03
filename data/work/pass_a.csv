@@ -6,7 +6,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 100706,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 102094,found,56,,predetermined,2024-10-01,2029-09-30,no,2025-05-15,2020-10-02,26,51,37,1,text,headline row has a qualifier: On-Campus        Organized Research-Medicine
 106458,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
-106397,not_found,,,,,,,,,,,,,text,"web page: 8 distinct research % values (32, 33, 37, 38, 42, 47)"
+106397,found,50,,,,,,,,,,,,text,single on-campus research % on page
 106245,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 106263,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 104151,found,57,MTDC,predetermined,2020-07-01,2023-06-30,yes,2022-06-02,2021-04-20,26,48,44.4,1,text,
@@ -14,27 +14,27 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 104179,found,55.5,MTDC,predetermined,2026-07-01,2027-06-30,no,2025-03-11,2024-05-21,26,40,38,3,text,
 109785,found,38.5,MTDC,predetermined,2024-07-01,2028-06-30,no,2024-08-20,2021-06-11,18,,,1,text,all-programs rate
 110404,found,70,MTDC,predetermined,2026-10-01,2027-09-30,no,2026-04-29,,23.8,,,1,text,headline row has a qualifier: Organized Research (a)                            On-Campus (except JPL)
-110529,found,49,MTDC,predetermined,2026-07-01,2027-06-30,no,2025-09-04,2020-05-18,,50,34,1,text,
+110529,found,49,MTDC,predetermined,2026-07-01,2027-06-30,no,2025-09-04,2020-05-18,26,50,34,1,text,
 110556,found,41.3,MTDC,predetermined,2025-07-01,2028-06-30,no,2025-08-04,2018-08-08,19,,,1,text,all-programs rate
 110565,found,42,MTDC,predetermined,2020-07-01,2025-06-30,yes,2022-03-18,2017-06-13,26,47,35.5,2,text,
 110583,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 110592,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-110617,found,15.5,,,,,,,,,,,,text,no rate table; single on-campus research % on page
-111948,found,38.5,,,,,,,,,,,,text,single on-campus research % on page
+110617,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
+111948,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 112251,found,45.46,MTDC,predetermined,2020-07-01,2024-06-30,yes,2020-06-22,2017-04-18,25.6,,,1,text,all-programs rate
 117636,not_found,,,,,,,,,,,,,,
 117946,found,43.9,MTDC,predetermined,2021-06-01,2025-05-31,yes,2021-05-24,2017-09-18,19.2,,,1,text,all-programs rate
-121150,found,64,,,,,,,,,,,,text,no rate table; single on-campus research % on page
+121150,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 122409,found,50.5,MTDC,predetermined,2018-07-01,2023-06-30,yes,2020-08-06,2018-08-28,26,59,,1,text,headline row has a qualifier: On-Campus       (A) Org. Research
 122597,not_found,,,,,,,,,,,,,,
 122755,found,46.5,MTDC,predetermined,2021-07-01,2024-06-30,yes,2024-07-15,2023-05-05,26,55.2,44.6,1,text,
-243744,found,55.6,,predetermined,2026-09-01,2027-08-31,no,2026-08-11,,29,36,37.8,1,text,headline row has a qualifier: (a) Organized Research                            On Campus
+243744,found,55.6,MTDC,predetermined,2026-09-01,2027-08-31,no,2026-08-11,,29,36,37.8,1,text,
 110635,found,60.5,MTDC,predetermined,2022-07-01,2024-06-30,yes,2026-05-27,2024-04-10,26,48,,1,text,headline row has a qualifier: On-Campus      Org Res (1)
 110644,found,61,MTDC,predetermined,2024-07-01,2028-06-30,no,2026-05-21,2024-04-23,26,50,,1,text,headline row has a qualifier: On-Campus       Organized Res.
 110653,found,57,MTDC,predetermined,2021-07-01,2023-06-30,yes,2024-06-27,2024-05-29,26,47.5,43.5,1,text,
 110662,found,57.5,MTDC,predetermined,2024-07-01,2025-06-30,yes,2026-04-24,2024-04-22,26,42,39,1,text,
 445188,found,58.5,MTDC,predetermined,2024-07-01,2025-06-30,yes,2022-12-05,2020-04-07,26,,,1,text,
-110671,not_found,,,,,,,,,,,,,text,"no rate table; web page: 5 distinct research % values (26, 32, 45, 55.5, 57.5)"
+110671,not_found,,,,,,,,,,,,,text,"no rate table; web page: 3 distinct research % values (26, 55.5, 57.5)"
 110680,found,60,MTDC,predetermined,2026-07-01,2027-06-30,no,2024-06-06,2018-05-23,26,52.2,48.5,1,text,
 110699,found,64,MTDC,predetermined,2024-07-01,2026-06-30,yes,2024-06-24,2024-02-27,26,42,,1,text,headline row has a qualifier: On-Campus       Org. Research
 110705,found,56.5,MTDC,predetermined,2025-07-01,2026-06-30,yes,2024-12-23,2024-06-13,26,52.7,51.3,1,text,
@@ -42,12 +42,12 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 122436,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 122612,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 123961,found,66,MTDC,predetermined,2024-07-01,2026-06-30,yes,2024-05-29,2023-02-08,26,,,1,text,
-126775,found,51.5,MTDC,predetermined,2025-07-01,2027-06-30,no,2024-07-16,,26,51,,1,text,headline row has a qualifier: (a)                Organized Research    On Campus
+126775,found,51.5,MTDC,predetermined,2025-07-01,2027-06-30,no,2024-07-16,,26,51,,1,text,
 126818,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-126614,found,57.5,TDC-minus,predetermined,2025-07-01,2028-06-30,no,2025-09-30,2024-07-23,,48,33.5,3,text,
+126614,found,57.5,TDC-minus,predetermined,2025-07-01,2028-06-30,no,2025-09-30,2024-07-23,26,48,33.5,3,text,
 126580,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 126562,found,56,MTDC,predetermined,2023-07-01,2026-06-30,yes,2023-05-11,2016-03-08,26,42,30,1,text,
-127060,found,51.5,MTDC,predetermined,2024-07-01,2028-06-30,no,2024-09-03,,26,42.6,31.4,1,text,headline row has a qualifier: (a)              Organized Research             On Campus
+127060,found,51.5,MTDC,predetermined,2024-07-01,2028-06-30,no,2024-09-03,,26,42.6,31.4,1,text,
 127741,found,39,MTDC,predetermined,2025-07-01,2028-06-30,no,2025-06-25,2025-06-20,16,,,1,text,all-programs rate
 130493,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 129020,found,62.5,MTDC,predetermined,2025-07-01,2027-06-30,no,2024-09-27,2023-06-16,26,57,37,1,text,
@@ -57,11 +57,11 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 131496,found,56,MTDC,predetermined,2022-07-01,2026-06-30,yes,2024-05-01,2023-01-30,26,44,35.5,1,text,
 131520,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 131283,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-130934,found,46,,,,,,,,,,,,text,no rate table; single on-campus research % on page
+130934,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 130943,found,60,MTDC,predetermined,2021-07-01,2025-06-30,yes,2025-07-01,2024-05-21,28,48.6,38.4,1,text,
 133553,not_found,,,,,,,,,,,,,,
 133650,found,50,MTDC,predetermined,2025-07-01,2028-06-30,no,2025-01-21,2018-07-13,26,58,33,5,text,
-133669,found,52.5,MTDC,predetermined,2022-07-01,2024-06-30,yes,2023-05-25,2022-06-21,,49,31,1,text,
+133669,found,52.5,MTDC,predetermined,2022-07-01,2024-06-30,yes,2023-05-25,2022-06-21,26,49,31,1,text,
 133881,not_found,,,,,,,,,,,,,,
 133951,found,47.5,MTDC,predetermined,2022-07-01,2024-06-30,yes,2024-07-02,2023-12-05,26,48,35,1,text,
 134097,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
@@ -73,31 +73,31 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 137351,found,50,MTDC,predetermined,2025-07-01,2028-06-30,no,2025-05-01,2024-06-28,26,46,34.5,1,text,
 138354,found,40.5,MTDC,predetermined,2022-07-01,2026-06-30,yes,2022-08-01,2018-03-29,17,,,1,text,all-programs rate
 482149,found,54,MTDC,predetermined,2021-07-01,2025-06-30,yes,2020-11-24,2017-12-05,26,38,31,1,text,
-138947,not_found,,,,,,,,,,,,,text,"web page: 2 distinct research % values (26, 55.5)"
+138947,found,55.5,,,,,,,,,,,,text,single on-campus research % on page
 139658,found,56.5,MTDC,predetermined,2021-09-01,2023-08-31,yes,2026-03-25,2024-08-16,28.2,56,40.5,3,text,
-139755,found,57.4,MTDC,predetermined,2025-07-01,2027-06-30,no,,,26,52.8,36.7,1,text,headline row has a qualifier: (a)      Organized Research (1)       On Campus
+139755,found,57.4,MTDC,predetermined,2025-07-01,2027-06-30,no,,,26,52.8,36.7,1,text,
 139931,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 139940,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 486840,not_found,,,,,,,,,,,,,,
-140447,not_found,,,,,,,,,,,,,text,"web page: 4 distinct research % values (25, 26, 42.72, 80.2)"
+140447,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 139959,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-141574,not_found,,,,,,,,,,,,,text,"no rate table; web page: 3 distinct research % values (24, 26, 41.5)"
+141574,found,45.5,MTDC,predetermined,2022-07-01,2023-06-30,yes,2025-12-17,2024-06-07,26,45,36.5,1,text,headline row has a qualifier: On-Campus       Organized Res.
 153603,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-153658,found,55.5,S&W,predetermined,2022-07-01,2026-06-30,yes,,2024-05-16,,46,27,3,text,
+153658,found,55.5,,predetermined,2022-07-01,2026-06-30,yes,,2024-05-16,,46,27,3,text,
 142115,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
-142276,not_found,,,,,,,,,,,,,,
+142276,found,44,MTDC,predetermined,2024-07-01,2026-06-30,yes,2026-04-14,2023-04-14,26,41,34.5,1,text,
 142285,found,50,MTDC,predetermined,2022-07-01,2024-06-30,yes,2026-04-21,2024-07-05,26,59.7,,1,text,
 144740,found,49,MTDC,predetermined,2023-07-01,2027-06-30,no,2024-04-16,2018-12-18,26,52,49,1,text,
 145725,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 145813,found,48,MTDC,predetermined,2024-07-01,2026-06-30,yes,2024-10-11,2022-06-06,26,40,35,1,text,
-146719,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
+146719,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 147703,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 147767,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 148511,found,57,MTDC,predetermined,2025-07-01,2029-06-30,no,2025-05-23,2024-06-24,26,,32,1,text,
 149222,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 144050,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-145600,not_found,,,,,,,,,,,,,,
-145637,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
+145600,found,60.33,MTDC,predetermined,2024-07-01,2027-06-30,no,2023-12-11,,26,39.67,37.27,1,text,
+145637,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 150136,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 151351,found,58.5,MTDC,predetermined,2023-07-01,2027-06-30,no,2023-02-02,,26,46.5,32,1,text,
 151111,found,58.5,MTDC,predetermined,2023-07-01,2027-06-30,no,2023-02-02,,26,46.5,32,1,text,
@@ -105,41 +105,41 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 152080,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 155399,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 155317,found,54.5,,predetermined,2024-07-01,2028-06-30,no,2025-05-01,2021-08-17,26,51,29,1,text,
-156125,not_found,,,,,,,,,,,,,text,"web page: 9 distinct research % values (26, 35, 38, 40, 43.1, 48)"
+156125,not_found,,,,,,,,,,,,,text,"web page: 3 distinct research % values (35, 40, 48)"
 157085,found,54,MTDC,predetermined,2024-07-01,2027-06-30,no,2024-06-20,2024-04-20,26,48,34,1,text,
 157289,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
-159373,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
-159391,not_found,,,,,,,,,,,,,,
-159647,not_found,,,,,,,,,,,,,,
-160621,not_found,,,,,,,,,,,,,text,"no rate table; web page: 3 distinct research % values (26, 37.12, 43)"
-160755,not_found,,,,,,,,,,,,,text,"web page: 5 distinct research % values (19.9, 26, 36.2, 53, 75)"
+159373,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
+159391,found,50,,predetermined,2022-07-01,2025-06-30,yes,2024-01-09,2022-06-06,26,49,35,3,text,
+159647,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
+160621,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
+160755,found,53,,,,,,,,,,,,text,single on-campus research % on page
 160658,found,48,MTDC,predetermined,2023-07-01,2025-06-30,yes,2025-05-14,2024-06-28,26,45,40,3,text,
-159939,not_found,,,,,,,,,,,,,text,"web page: 2 distinct research % values (46, 49)"
+159939,found,49,,,,,,,,,,,,text,single on-campus research % on page
 164924,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 164988,found,63.5,TDC-minus,predetermined,2024-07-01,2028-06-30,no,2024-05-23,2023-03-27,26,54,39.5,1,text,
 165015,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-165334,found,20.7,,,,,,,,,,,,text,single on-campus research % on page
+165334,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 166027,not_found,,,,,,,,,,,,,,
-166683,found,61.3,MTDC,fixed,2025-07-01,2026-06-30,no,2025-03-14,,4.8,,,1,text,headline row has a qualifier: (a)      Organized Research (1)       On Campus
+166683,found,61.3,MTDC,fixed,2025-07-01,2026-06-30,no,2025-03-14,,4.8,,,1,text,
 167358,found,60,MTDC,predetermined,2024-07-01,2025-06-30,yes,2026-06-24,2025-04-21,26,,,1,text,
 168148,found,65,MTDC,predetermined,2023-07-01,2025-06-30,yes,2024-06-20,2024-05-29,26,64,,1,text,
-166708,not_found,,,,,,,,,,,,,,
+166708,found,67.5,MTDC,predetermined,2022-07-01,2026-06-30,yes,2023-06-06,2022-09-16,26,,36,1,text,
 166629,found,62.5,MTDC,predetermined,2026-07-01,2027-06-30,no,2022-09-09,2021-08-09,26,50,,1,text,
 166638,not_found,,,,,,,,,,,,,,
 167987,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 166513,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 168421,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 162928,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-163453,found,53,,,,,,,,,,,,text,single on-campus research % on page
-163259,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
+163453,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
+163259,found,55.5,MTDC,predetermined,2023-07-01,2027-06-30,no,2025-09-18,2024-05-13,26,50.5,38,1,text,
 163268,found,55,MTDC,predetermined,2023-07-01,2025-06-30,yes,2021-12-02,2016-09-30,,52,29,1,text,
 163286,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 161253,found,47.7,MTDC,predetermined,2023-07-01,2025-06-30,yes,2023-08-16,2022-09-09,26,53,32,1,text,
-161457,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
+161457,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 169248,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 169798,not_found,,,,,,,,,,,,,,
 171100,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
-171128,found,47.7,MTDC,predetermined,2025-07-01,2028-06-30,no,2025-06-23,,26,48.85,31.9,1,text,headline row has a qualifier: (a)  Organized Research (1)                        On Campus
+171128,found,47.7,MTDC,predetermined,2025-07-01,2028-06-30,no,2026-04-13,,26,48.85,31.9,1,text,
 171571,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 170976,found,56,,predetermined,2024-07-01,2029-06-30,no,2025-05-22,2020-05-14,26,54,31,1,text,
 171137,not_found,,,,,,,,,,,,,,
@@ -156,7 +156,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 176080,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 176017,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 176372,not_found,,,,,,,,,,,,,,
-180461,found,45,,,,,,,,,,,,text,no rate table; single on-campus research % on page
+180461,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 180489,found,47,MTDC,predetermined,2023-07-01,2027-06-30,no,2023-08-03,2020-03-06,26,59,39,1,text,
 197869,found,40,MTDC,predetermined,2024-07-01,2028-06-30,no,2025-03-18,2020-05-22,20,,,2,text,all-programs rate
 198419,found,61.5,MTDC,predetermined,2024-07-01,2028-06-30,no,2026-06-17,2025-06-26,28,61.5,33,1,text,
@@ -167,8 +167,8 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 199120,found,55.5,MTDC,predetermined,2020-07-01,2024-06-30,yes,2021-09-16,2016-11-23,28,50,36,1,text,
 199139,found,54,MTDC,predetermined,2025-07-01,2029-06-30,no,2026-06-18,2025-06-27,26,52,37,1,text,
 199148,not_found,,,,,,,,,,,,,,
-199847,not_found,,,,,,,,,,,,,text,"web page: 2 distinct research % values (20, 29)"
-200332,found,47,,,,,,,,,,,,text,single on-campus research % on page
+199847,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
+200332,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 200280,found,41,MTDC,predetermined,2023-07-01,2027-06-30,no,2024-07-23,2023-08-01,26,43,,1,text,headline row has a qualifier: On-Campus      (A) Org. Res.
 181002,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 181428,found,53.5,MTDC,predetermined,2024-07-01,2026-06-30,yes,2026-03-20,2024-05-09,26,38.5,40,1,text,
@@ -178,15 +178,15 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 183044,found,53.5,MTDC,predetermined,2024-07-01,2028-06-30,no,2025-02-26,2024-05-28,26,56.9,37,1,text,
 185262,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 185590,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
-185828,found,15,,,,,,,,,,,,text,single on-campus research % on page
+185828,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 186131,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 184782,found,55,MTDC,predetermined,2026-07-01,2027-06-30,no,2024-03-04,2023-07-10,26,57,36,1,text,
 186371,found,57,MTDC,predetermined,2021-07-01,2023-06-30,yes,2019-02-15,2018-02-05,26,53,37.2,1,text,
 186380,found,57,MTDC,predetermined,2021-07-01,2023-06-30,yes,2019-02-15,2018-02-05,26,53,37.2,1,text,
 186399,found,57,MTDC,predetermined,2021-07-01,2023-06-30,yes,2019-02-15,2018-02-05,26,53,37.2,1,text,
 186584,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
-186867,found,65.1,MTDC,predetermined,2026-07-01,2028-06-30,no,2026-08-04,,26,42.7,,1,text,headline row has a qualifier: (a)     Organized Research (1)           On Campus
-188030,found,44,MTDC,predetermined,2024-07-01,2026-06-30,no,2024-06-27,,26,49,33.5,1,text,headline row has a qualifier: (a)    Agriculture Research (1)         On Campus
+186867,found,65.1,MTDC,predetermined,2026-07-01,2028-06-30,no,2026-08-04,,26,42.7,,1,text,
+188030,found,47.95,MTDC,predetermined,2024-07-01,2026-06-30,no,2024-06-27,,25.9,49,33.5,1,text,
 187985,found,52.5,MTDC,predetermined,2025-07-01,2029-06-30,no,,,26,53,45,6,text,
 182281,found,51.5,MTDC,predetermined,2025-07-01,2026-06-30,yes,2024-06-28,2023-08-29,26,49,36.5,1,text,
 182290,found,47,MTDC,predetermined,2023-07-01,2024-06-30,yes,2025-09-08,2024-06-13,26,47,31,1,text,
@@ -199,33 +199,33 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 190150,found,64.5,MTDC,predetermined,2023-07-01,2025-06-30,yes,2026-06-12,2024-06-14,26,,33,1,text,
 190415,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 191241,found,79,S&W,predetermined,2025-07-01,2029-06-30,no,2025-09-16,2020-04-22,39.5,,,1,text,all-programs rate
-191649,found,50.3,,,,,,,,,,,,text,no rate table; single on-campus research % on page
+191649,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 193405,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 192448,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 193900,found,62.5,MTDC,predetermined,2025-09-01,2030-08-31,no,2026-06-04,2023-10-27,26,57,38,3,text,
-194824,not_found,,,,,,,,,,,,,text,"web page: 2 distinct research % values (42, 65.5)"
+194824,found,65.5,,,,,,,,,,,,text,single on-campus research % on page
 195003,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-196103,found,58,MTDC,predetermined,2023-07-01,2028-06-30,no,2024-04-15,2023-08-09,28,51,41,1,text,
-196097,found,58.5,TDC-minus,predetermined,2025-07-01,2027-06-30,no,2025-02-13,2024-04-15,29,52,43,1,text,
+196103,found,58,MTDC,predetermined,2023-07-01,2028-06-30,no,2024-04-15,2023-08-09,26,51,41,1,text,
+196097,found,58.5,TDC-minus,predetermined,2025-07-01,2027-06-30,no,2025-02-13,2024-04-15,26,52,43,1,text,
 196413,found,49.5,MTDC,predetermined,2024-07-01,2025-06-30,yes,2024-06-04,2023-03-14,26,,35,1,text,
 196468,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 193654,found,52,MTDC,predetermined,2024-07-01,2026-06-30,yes,2022-12-13,,19,,,1,text,all-programs rate
 195049,found,69.5,MTDC,predetermined,2024-07-01,2027-06-30,no,2025-02-13,2024-02-15,26,,44,1,text,
 196060,found,56.5,MTDC,predetermined,2023-07-01,2024-06-30,yes,2024-04-15,2023-04-27,26,55,33,1,text,
-196088,found,60.1,TDC-minus,predetermined,2025-07-01,2029-06-30,no,2024-09-04,2024-04-15,29,55.5,42,1,text,
+196088,found,60.1,TDC-minus,predetermined,2025-07-01,2029-06-30,no,2024-09-04,2024-04-15,26,55.5,42,1,text,
 195030,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-196307,found,63,MTDC,predetermined,2023-07-01,2028-06-30,no,2024-04-15,2023-08-10,29,55,34,1,text,
+196307,found,63,MTDC,predetermined,2023-07-01,2028-06-30,no,2024-04-15,2023-08-10,26,55,34,1,text,
 190424,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 197708,found,50,TDC-minus,predetermined,2022-07-01,2026-06-30,yes,2024-03-28,2022-04-19,16.2,,,1,text,all-programs rate
 200697,not_found,,,,,,,,,,,,,,
-201441,found,16,,,,,,,,,,,,text,single on-campus research % on page
+201441,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 201645,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 202134,found,49.9,MTDC,predetermined,2024-07-01,2027-06-30,no,2025-04-23,2020-01-17,16.2,,,1,text,all-programs rate
 203517,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
-204024,found,44,MTDC,predetermined,2019-07-01,2023-06-30,yes,2018-08-15,2014-09-03,26,44,39,3,text,
+204024,found,44.5,MTDC,predetermined,2019-07-01,2023-06-30,yes,2018-08-15,2014-09-03,26,44,39,3,text,
 204796,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 204857,found,53,MTDC,predetermined,2025-07-01,2027-06-30,no,2024-09-16,2019-01-16,26,51,,1,text,
-200800,not_found,,,,,,,,,,,,,text,"web page: 2 distinct research % values (10, 26)"
+200800,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 201885,found,62,MTDC,predetermined,2024-07-01,2028-06-30,no,2025-09-17,2024-04-18,26,57,31,1,text,
 202480,not_found,,,,,,,,,,,,,,
 206084,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
@@ -234,7 +234,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 207388,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 207342,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 207500,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-207971,found,42,,,,,,,,,,,,text,single on-campus research % on page
+207971,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 209490,found,56,,predetermined,2024-07-01,2026-06-30,yes,2023-10-16,2018-12-10,26,40,32,2,text,
 209542,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 209807,found,49.5,MTDC,predetermined,2025-07-01,2026-06-30,yes,2022-06-22,2017-04-03,26,50,33.5,1,text,
@@ -251,7 +251,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 215062,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 215293,found,59,MTDC,predetermined,2023-07-01,2025-06-30,yes,2024-06-05,2023-05-10,26,44,31,1,text,
 216597,found,54,S&W,predetermined,2023-06-01,2025-05-31,yes,2023-02-08,2019-09-03,,,,2,text,all-programs rate
-216764,found,55,,,,,,,,,,,,text,single on-campus research % on page
+216764,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 243197,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 243221,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 217156,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
@@ -263,22 +263,22 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 219356,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 219471,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 220075,not_found,,,,,,,,,,,,,,
-220978,found,34.3,,,,,,,,,,,,text,single on-campus research % on page
+220978,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 221838,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 221847,found,43.5,MTDC,predetermined,2024-07-01,2028-06-30,no,2024-10-23,2021-05-13,26,55,42,2,text,
 487010,found,54,MTDC,predetermined,2021-07-01,2023-06-30,yes,2021-03-18,2015-01-13,26,47.5,43,1,text,
 221759,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 220862,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-221999,not_found,,,,,,,,,,,,,text,"web page: 9 distinct research % values (26, 27.8, 28.5, 30.3, 38.6, 42.2)"
+221999,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 222178,not_found,,,,,,,,,,,,,,
-223223,found,44,MTDC,predetermined,2021-10-01,2025-09-30,no,2022-03-09,2018-04-05,,,23,1,text,
+223223,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 223232,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 224554,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 226091,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 227526,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 227757,not_found,,,,,,,,,,,,,,
 227881,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-228246,not_found,,,,,,,,,,,,,text,"web page: 2 distinct research % values (48.5, 49.5)"
+228246,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 228529,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 224147,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 228723,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
@@ -286,12 +286,12 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 228875,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 229063,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 228459,found,50.5,MTDC,predetermined,2024-09-01,2026-08-31,yes,2023-12-13,2020-04-27,26,50.5,,1,text,
-229115,found,53,MTDC,provisional,2022-09-01,2023-08-31,no,,,26,51,39,1,text,headline row has a qualifier: (a) Organized Research                   On-Campus
+229115,found,53,MTDC,provisional,2022-09-01,2023-08-31,no,,,26,51,39,1,text,
 229337,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
-229179,not_found,,,,,,,,,,,,,text,"web page: 2 distinct research % values (, 42.7)"
+229179,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 229300,not_found,,,,,,,,,,,,,,
 228644,found,57.5,MTDC,predetermined,2023-09-01,2026-08-31,yes,2024-02-12,2019-04-15,26,50,44,1,text,
-228653,not_found,,,,,,,,,,,,,text,"web page: 2 distinct research % values (36.5, 61.5)"
+228653,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 227368,found,50,MTDC,predetermined,2024-09-01,2028-08-31,no,2025-05-19,2021-03-19,26,50,45,1,text,
 228769,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 228778,found,60,MTDC,predetermined,2026-09-01,2027-08-31,no,2025-09-09,2024-06-03,26,50,40,1,text,headline row has a qualifier: On Campus      Org. Research (1)
@@ -303,25 +303,25 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 227216,found,50.5,MTDC,predetermined,2025-09-01,2029-08-31,no,2026-04-05,2020-06-29,26,48,33.5,1,text,
 228635,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 230038,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-230764,not_found,,,,,,,,,,,,,text,"web page: 2 distinct research % values (51, 54)"
+230764,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 230728,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 231970,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
-232186,found,59.1,MTDC,predetermined,2023-07-01,2026-06-30,no,2023-06-28,,26,55.5,41.8,1,text,headline row has a qualifier: On Campus                   (a)    Organized Research (1)
-232265,found,26,,,,,,,,,,,,text,no rate table; single on-campus research % on page
+232186,found,59.1,MTDC,predetermined,2023-07-01,2026-06-30,no,2023-06-28,,26,55.5,41.8,1,text,
+232265,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 232423,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-232982,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
+232982,found,60,,,,,,,,,,,,text,single on-campus research % on page
 234076,not_found,,,,,,,,,,,,,,
 234030,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-233921,found,61,MTDC,predetermined,2024-07-01,2027-06-30,no,2024-06-27,,27,53,40,1,text,headline row has a qualifier: (a)       Organized Research (1)       On Campus
-234155,found,44,,,,,,,,,,,,text,single on-campus research % on page
-231624,found,56.25,,,,,,,,,,,,text,single on-campus research % on page
+233921,found,61,MTDC,predetermined,2024-07-01,2027-06-30,no,2024-06-27,,27,53,40,1,text,
+234155,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
+231624,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 231174,found,53.5,MTDC,predetermined,2025-07-01,2026-06-30,yes,2025-03-04,2024-05-01,27.5,65,,1,text,
 236948,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 236939,found,53,MTDC,predetermined,2019-07-01,2023-06-30,yes,2019-08-20,2017-10-03,26,57.5,36,1,text,
 239105,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
 239169,found,56,MTDC,predetermined,2025-07-01,2029-06-30,no,2025-11-26,2025-07-16,26,43,43,1,text,
-240444,found,55.5,MTDC,predetermined,2023-07-01,2026-06-30,yes,0202-01-17,2023-11-21,,53,,1,text,
+240444,found,55.5,MTDC,predetermined,2023-07-01,2026-06-30,yes,2025-01-17,2023-11-21,,53,,1,text,
 240453,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
-237525,not_found,,,,,,,,,,,,,text,"web page: 6 distinct research % values (30, 39, 47.5, 48, 48.8, 54)"
+237525,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 238032,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 240727,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)

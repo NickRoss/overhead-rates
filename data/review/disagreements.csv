@@ -1,37 +1,72 @@
 unitid,name,field,kind,pass_a,pass_b,source_url,page
 102094,University of South Alabama,rate_pct,missing_in_B,56,,https://www.southalabama.edu/departments/financialaffairs/grantsandcontracts/resources/fandaagreement.pdf,1
 102094,University of South Alabama,rate_basis,single_pass,,MTDC,https://www.southalabama.edu/departments/financialaffairs/grantsandcontracts/resources/fandaagreement.pdf,1
+106397,University of Arkansas,rate_effective_start,single_pass,,2021-07-01,https://osp.uark.edu/farates.php,
+106397,University of Arkansas,rate_effective_end,single_pass,,2025-06-30,https://osp.uark.edu/farates.php,
+106397,University of Arkansas,carry_forward,single_pass,,yes,https://osp.uark.edu/farates.php,
+106397,University of Arkansas,off_campus_rate_pct,single_pass,,26,https://osp.uark.edu/farates.php,
+106397,University of Arkansas,instruction_rate_pct,single_pass,,49,https://osp.uark.edu/farates.php,
+106397,University of Arkansas,other_sponsored_rate_pct,single_pass,,38,https://osp.uark.edu/farates.php,
 110404,California Institute of Technology,superseded_agreement_date,single_pass,,2025-08-29,https://researchadministration.caltech.edu/documents/35410/FY2027_FA_Rate_Agreement.pdf,1
-110529,California State Polytechnic University-Pomona,off_campus_rate_pct,single_pass,,26,https://www.cpp.edu/research/sponsored-program/docs/idc-rate-agreement-9-4-2025.pdf,1
-110617,California State University-Sacramento,rate_pct,mismatch,15.5,43.5,https://www.csus.edu/experience/innovation-creativity/oried/documents/institutional-data-for-proposals_aug2026-7-v7.pdf,2
-110617,California State University-Sacramento,rate_basis,single_pass,,MTDC,https://www.csus.edu/experience/innovation-creativity/oried/documents/institutional-data-for-proposals_aug2026-7-v7.pdf,2
-110617,California State University-Sacramento,agreement_date,single_pass,,2025-09-16,https://www.csus.edu/experience/innovation-creativity/oried/documents/institutional-data-for-proposals_aug2026-7-v7.pdf,2
-110617,California State University-Sacramento,off_campus_rate_pct,single_pass,,21,https://www.csus.edu/experience/innovation-creativity/oried/documents/institutional-data-for-proposals_aug2026-7-v7.pdf,2
-111948,Chapman University,rate_basis,single_pass,,MTDC,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
-111948,Chapman University,rate_effective_start,single_pass,,2023-06-01,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
-111948,Chapman University,rate_effective_end,single_pass,,2026-05-31,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
-111948,Chapman University,carry_forward,single_pass,,yes,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
-111948,Chapman University,agreement_date,single_pass,,2024-03-15,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
-111948,Chapman University,off_campus_rate_pct,single_pass,,13.5,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
-121150,Pepperdine University,rate_basis,single_pass,,S&W,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
-121150,Pepperdine University,rate_effective_start,single_pass,,2021-08-01,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
-121150,Pepperdine University,rate_effective_end,single_pass,,2025-07-31,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
-121150,Pepperdine University,carry_forward,single_pass,,yes,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
-121150,Pepperdine University,agreement_date,single_pass,,2024-07-01,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
-121150,Pepperdine University,off_campus_rate_pct,single_pass,,22,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
 122409,San Diego State University,other_sponsored_rate_pct,single_pass,,34,https://www.foundation.sdsu.edu/pdf/srd_fa_rate_cost_agreement.pdf,1-2
-243744,Stanford University,rate_basis,single_pass,,MTDC,https://drive.google.com/file/d/1BfwCJhPhzlKbqeRiFb652_v9f-1vw67H/view,1
 110635,University of California-Berkeley,other_sponsored_rate_pct,single_pass,,40,https://cfo.berkeley.edu/sites/default/files/20260610_executed_director_signed_ra_-_rate_agreement_5.pdf,1
 110644,University of California-Davis,other_sponsored_rate_pct,single_pass,,42.5,https://research.ucdavis.edu/wp-content/uploads/FA-Rate-Agreement.pdf,1
-110671,University of California-Riverside,rate_pct,missing_in_A,,57.5,https://research.ucr.edu/sites/default/files/2023-07/implementation-of-new-fa-rate-agreement_final.pdf,1
 110699,University of California-San Francisco,other_sponsored_rate_pct,single_pass,,39.5,https://fdpclearinghouse.org/file/get?id=5194,1-2
 123961,University of Southern California,other_sponsored_rate_pct,single_pass,,30.5,https://fdpclearinghouse.org/file/get?id=4390,1
-126614,University of Colorado Boulder,off_campus_rate_pct,single_pass,,26,https://www.colorado.edu/controller/media/640,3
 127060,University of Denver,superseded_agreement_date,single_pass,,2024-06-05,https://du.edu/sites/default/files/2024-09/DNVU%20FY25-28%20Pred%20FA%20Agmt.pdf,1
-133669,Florida Atlantic University,off_campus_rate_pct,single_pass,,26,https://fdpclearinghouse.org/file/get?id=3368,1
-133881,Florida Institute of Technology,rate_pct,missing_in_A,,44.87,https://www.fit.edu/policies/research-and-sponsored-programs/policies/indirect-costs-for-sponsored-and-private-projects/,
 136215,Nova Southeastern University,off_campus_rate_pct,single_pass,,26,https://fdpclearinghouse.org/file/get?id=1676,1-2
 137351,University of South Florida,off_campus_rate_pct,single_pass,26,,https://www.usf.edu/research-innovation/research-support/sponsored-research/documents/indirect-rates.pdf,1
+138947,Clark Atlanta University,rate_type,single_pass,,predetermined,https://www.cau.edu/research-innovation/research-sponsored-programs,
+138947,Clark Atlanta University,rate_effective_start,single_pass,,2025-07-01,https://www.cau.edu/research-innovation/research-sponsored-programs,
+138947,Clark Atlanta University,agreement_date,single_pass,,2025-12-28,https://www.cau.edu/research-innovation/research-sponsored-programs,
+138947,Clark Atlanta University,off_campus_rate_pct,single_pass,,26,https://www.cau.edu/research-innovation/research-sponsored-programs,
+138947,Clark Atlanta University,instruction_rate_pct,single_pass,,73,https://www.cau.edu/research-innovation/research-sponsored-programs,
 139658,Emory University,off_campus_rate_pct,single_pass,28.2,,https://osp.emory.edu/_includes/documents/emory_fy26_federal_fringe_benefit_rate_agreement.pdf,3
 139755,Georgia Institute of Technology-Main Campus,agreement_date,single_pass,,2024-04-02,https://grants.gatech.edu/sites/default/files/inline-files/GTRC%20FY26-27%20Predetermined%20FA%20Rate%20Agrmt.pdf,1
-486840,Kennesaw State University,rate_pct,missing_in_A,,44,,
+153658,University of Iowa,rate_basis,single_pass,,MTDC,https://fa.fo.uiowa.edu/sites/fa.fo.uiowa.edu/files/2025-06/FY26FringeRateAgreement.pdf,3
+153658,University of Iowa,agreement_date,single_pass,,2025-06-10,https://fa.fo.uiowa.edu/sites/fa.fo.uiowa.edu/files/2025-06/FY26FringeRateAgreement.pdf,3
+153658,University of Iowa,off_campus_rate_pct,single_pass,,26,https://fa.fo.uiowa.edu/sites/fa.fo.uiowa.edu/files/2025-06/FY26FringeRateAgreement.pdf,3
+142285,University of Idaho,other_sponsored_rate_pct,single_pass,,38,https://content-hub.uidaho.edu/api/public/content/015597383dac40219f3c7f32223b7445?v=6bc964f2,1
+148511,Rush University,rate_basis,single_pass,MTDC,,https://www.rushu.rush.edu/sites/default/files/2025-06/Current%20RUMC%20Federal%20F%26A%20and%20Fringe%20Benefit%20Rate%20Agreement%20%28sign%20dated%206-10-2025%29.PDF,1
+145600,University of Illinois Chicago,superseded_agreement_date,single_pass,,2023-06-06,https://www.obfs.uillinois.edu/common/pages/DisplayFile.aspx?itemId=2122727,1
+151351,Indiana University-Bloomington,superseded_agreement_date,single_pass,,2019-05-20,https://research.iu.edu/doc/funding-proposals/proposals/iu-facilities-and-administrative-rate-agreement-fy20-27.pdf,1
+151111,Indiana University-Indianapolis,superseded_agreement_date,single_pass,,2019-05-20,https://research.iu.edu/doc/funding-proposals/proposals/iu-facilities-and-administrative-rate-agreement-fy20-27.pdf,1
+155317,University of Kansas,rate_basis,single_pass,,MTDC,https://financial-reporting-services.ku.edu/sites/financialreportingservices/files/images/FY23%20Rate%20Agreement.pdf,1
+159391,Louisiana State University and Agricultural & Mechanical College,rate_basis,single_pass,,MTDC,https://www.lsu.edu/oas/spa/farateschedules/agreementdate1.9.24.pdf,3
+160755,Tulane University of Louisiana,rate_effective_start,single_pass,,2025-07-01,https://research.tulane.edu/tuscc-proposal-preparation-information-sheet,
+160755,Tulane University of Louisiana,rate_effective_end,single_pass,,2029-06-30,https://research.tulane.edu/tuscc-proposal-preparation-information-sheet,
+160755,Tulane University of Louisiana,carry_forward,single_pass,,no,https://research.tulane.edu/tuscc-proposal-preparation-information-sheet,
+160755,Tulane University of Louisiana,agreement_date,single_pass,,2025-09-24,https://research.tulane.edu/tuscc-proposal-preparation-information-sheet,
+160755,Tulane University of Louisiana,off_campus_rate_pct,single_pass,,26,https://research.tulane.edu/tuscc-proposal-preparation-information-sheet,
+160755,Tulane University of Louisiana,other_sponsored_rate_pct,single_pass,,36.2,https://research.tulane.edu/tuscc-proposal-preparation-information-sheet,
+159939,University of New Orleans,rate_effective_start,single_pass,,2021-07-01,https://www.uno.edu/research/funding/proposals/facts,
+159939,University of New Orleans,rate_effective_end,single_pass,,2026-06-30,https://www.uno.edu/research/funding/proposals/facts,
+159939,University of New Orleans,off_campus_rate_pct,single_pass,,26,https://www.uno.edu/research/funding/proposals/facts,
+159939,University of New Orleans,instruction_rate_pct,single_pass,,46,https://www.uno.edu/research/funding/proposals/facts,
+166683,Massachusetts Institute of Technology,rate_pct,missing_in_B,61.3,,https://ras.mit.edu/document/fy25-and-fy26-fixed-fa-rates-agreement-letter-march-2025,1
+166683,Massachusetts Institute of Technology,carry_forward,single_pass,no,,https://ras.mit.edu/document/fy25-and-fy26-fixed-fa-rates-agreement-letter-march-2025,1
+166683,Massachusetts Institute of Technology,off_campus_rate_pct,single_pass,4.8,,https://ras.mit.edu/document/fy25-and-fy26-fixed-fa-rates-agreement-letter-march-2025,1
+168148,Tufts University,rate_pct,mismatch,65,58,https://access.tufts.edu/sites/default/files/Rate%20Agreement%20FY2025.pdf,1
+168148,Tufts University,rate_effective_start,mismatch,2023-07-01,2024-07-01,https://access.tufts.edu/sites/default/files/Rate%20Agreement%20FY2025.pdf,1
+168148,Tufts University,instruction_rate_pct,mismatch,64,60,https://access.tufts.edu/sites/default/files/Rate%20Agreement%20FY2025.pdf,1
+168148,Tufts University,other_sponsored_rate_pct,single_pass,,37,https://access.tufts.edu/sites/default/files/Rate%20Agreement%20FY2025.pdf,1
+163268,University of Maryland-Baltimore County,off_campus_rate_pct,single_pass,,26,https://umbc.app.box.com/embed/s/hluuuv4m61hhr592a0unaij4h9dahzq6,1
+171128,Michigan Technological University,superseded_agreement_date,single_pass,,2025-06-23,https://www.mtu.edu/fso/reports/rates/pdfs/fanda-fy26-fy28-predetermined.pdf,1
+170976,University of Michigan-Ann Arbor,rate_basis,single_pass,,MTDC,https://finance.umich.edu/sites/default/files/2025-06/F%26A%20Rate%20Agreement_Executed%20May%202025.pdf,1
+198464,East Carolina University,rate_basis,single_pass,,MTDC,https://rede.ecu.edu/ora/330-03-fa-rate-agreement/,3
+200280,University of North Dakota,other_sponsored_rate_pct,single_pass,,35,https://fdpclearinghouse.org/file/get?id=3884,1
+187985,University of New Mexico-Main Campus,agreement_date,single_pass,,2025-12-19,https://osp.unm.edu/resources/unmrateagreement.pdf,6
+187985,University of New Mexico-Main Campus,superseded_agreement_date,single_pass,,2024-05-09,https://osp.unm.edu/resources/unmrateagreement.pdf,6
+194824,Rensselaer Polytechnic Institute,rate_basis,single_pass,,MTDC,https://raf.rpi.edu/resources-forms,
+194824,Rensselaer Polytechnic Institute,off_campus_rate_pct,single_pass,,26,https://raf.rpi.edu/resources-forms,
+194824,Rensselaer Polytechnic Institute,other_sponsored_rate_pct,single_pass,,42,https://raf.rpi.edu/resources-forms,
+196413,Syracuse University,instruction_rate_pct,single_pass,,34,https://fdpclearinghouse.org/file/get?id=3821,1
+193654,The New School,superseded_agreement_date,single_pass,,2019-10-16,https://fdpclearinghouse.org/file/get?id=4757,1
+204857,Ohio University-Main Campus,other_sponsored_rate_pct,single_pass,,41,https://fdpclearinghouse.org/file/get?id=4125,1
+229115,Texas Tech University,agreement_date,single_pass,,2022-08-24,https://www.depts.ttu.edu/research/ors/downloads/preaward/Provisional_IndirectCostRateAgreement_FY23.pdf,1
+229115,Texas Tech University,superseded_agreement_date,single_pass,,2019-05-20,https://www.depts.ttu.edu/research/ors/downloads/preaward/Provisional_IndirectCostRateAgreement_FY23.pdf,1
+232982,Old Dominion University,off_campus_rate_pct,single_pass,,26,https://ww1.odu.edu/facultystaff/research/continued-faculty-research/faculty-funding-awards,
+232982,Old Dominion University,instruction_rate_pct,single_pass,,46.7,https://ww1.odu.edu/facultystaff/research/continued-faculty-research/faculty-funding-awards,
+233921,Virginia Polytechnic Institute and State University,off_campus_rate_pct,mismatch,27,26,https://www.research.vt.edu/content/dam/osp_vt_edu/rates/vapi-fy25-27-predetermined-fa-agreement.pdf,1
+231174,University of Vermont,off_campus_rate_pct,mismatch,27.5,26,https://fdpclearinghouse.org/file/get?id=4432,1
+240444,University of Wisconsin-Madison,off_campus_rate_pct,single_pass,,26,https://rsp.wisc.edu/rates/files/rates.pdf,1
