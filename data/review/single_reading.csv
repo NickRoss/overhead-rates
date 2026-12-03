@@ -1,20 +1,4 @@
 unitid,name,state,rate_pct,source_url,page,extraction_method
-102614,University of Alaska Fairbanks,AK,55,https://www.alaska.edu/cost-analysis/downloads/Negotiated/FY27_Prov_FnA_Agrmt.pdf,1,vision
-100858,Auburn University,AL,54,https://cws.auburn.edu/shared/files?id=159&filename=AU%20FY%202023%20Rate%20Agreement.pdf,1,vision
-100751,The University of Alabama,AL,51,https://fdpclearinghouse.org/file/get?id=4587,1,vision
-100706,University of Alabama in Huntsville,AL,48,https://fdpclearinghouse.org/file/get?id=3166,1-2,vision
-106458,Arkansas State University,AR,41.3,https://kb.astate.edu/books/research-development/page/facilities-and-administration-negotiated-cost-rate,,text
-106245,University of Arkansas at Little Rock,AR,46,https://ualr.edu/orsp/wp-content/uploads/sites/194/2023/07/University-of-Arkansas-Little-Rock.6993.RA_.21_fx.pdf,1,vision
-106263,University of Arkansas for Medical Sciences,AR,53,https://fdpclearinghouse.org/file/get?id=2475,1,vision
-105330,Northern Arizona University,AZ,52.5,https://in.nau.edu/research/wp-content/uploads/sites/349/2026/07/2023-Negotiated-FA-Agreement.pdf,1,vision
-110583,California State University-Long Beach,CA,50.5,https://www.csulb.edu/sites/default/files/2024/documents/DHHS%20F%26A%20Rate%20Agreement%202024.pdf,3,vision
-110592,California State University-Los Angeles,CA,50,https://fdpclearinghouse.org/file/get?id=4722,1,vision
-110617,California State University-Sacramento,CA,43.5,https://www.csus.edu/experience/innovation-creativity/oried/documents/institutional-data-for-proposals_aug2026-7-v7.pdf,2,vision
-111948,Chapman University,CA,38.5,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,,text
-121150,Pepperdine University,CA,64,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2,text
-110671,University of California-Riverside,CA,57.5,https://research.ucr.edu/sites/default/files/2023-07/implementation-of-new-fa-rate-agreement_final.pdf,1,text
-126818,Colorado State University-Fort Collins,CO,54,https://busfin.colostate.edu/Forms/CostAcctg/FY25_Rate_Agreement.pdf,1,vision
-126580,University of Colorado Colorado Springs,CO,49,https://vcaf.uccs.edu/sites/default/files/2024-09/U7-7027-23%20U%20CO%20-%20Colorado%20Springs%20RA-signed.pdf,1,vision
 131469,George Washington University,DC,61.5,https://controller.gwu.edu/sites/g/files/zaxdzs4701/files/2026-11/GW%20signed%20FY27%20F%26A%20rate%20agreement%20dated%20-Signed_10-26-2026.pdf,1,vision
 131520,Howard University,DC,54.5,https://research.howard.edu/sites/research.howard.edu/files/2025-01/Rate%20Agreement-2022%204.pdf,1,vision
 131283,The Catholic University of America,DC,59,https://fdpclearinghouse.org/file/get?id=1682,1,vision
@@ -29,23 +13,6 @@ unitid,name,state,rate_pct,source_url,page,extraction_method
 139959,University of Georgia,GA,52,https://fdpclearinghouse.org/file/get?id=4958,1,vision
 153603,Iowa State University,IA,55,https://iastate.box.com/s/9kv6m4b5dh2b0qj9zyeb2ivjx5e6b7i9,1,vision
 142115,Boise State University,ID,41.5,https://www.boisestate.edu/research-osp/wp-content/uploads/sites/233/2024/06/Facilities-and-Administrative-Costs-Rate-Agreement-2024.pdf,1,vision
-145725,Illinois Institute of Technology,IL,55,https://www.iit.edu/sites/default/files/2025-05/rate-agreement-2025.pdf,1,vision
-146719,Loyola University Chicago,IL,45.5,https://www.luc.edu/media/lucedu/sponsoredprogramaccounting/pdfs/rates/LUC%20Final%20FY%202026%20FB%20Rate%20Agreement%20Executed%20-%2012.17.2025.pdf,1,vision
-147703,Northern Illinois University,IL,52,https://www.niu.edu/spa/_pdf/rate-agreement.pdf,1,vision
-147767,Northwestern University,IL,60,https://sponsoredresearch.northwestern.edu/docs/fa-and-fringe-rate-agreement_2026-10-07.pdf,1,vision
-149222,Southern Illinois University-Carbondale,IL,48.5,https://ospa.siu.edu/_common/documents/nicra-2020-2025.pdf,1,vision
-144050,University of Chicago,IL,64,https://uchicago.box.com/s/3e3wo4eo500op00crs4ebfi4fkezcyo4,1,vision
-145637,University of Illinois Urbana-Champaign,IL,59.5,https://sponsoredprograms.illinois.edu/research-topics/rates-fa-fringe-tuition-remission,,text
-152080,University of Notre Dame,IN,58,https://controller.nd.edu/assets/622972/fringe_rate_agreement_fy26_fy29_signed_070925.pdf,1,vision
-155399,Kansas State University,KS,53,https://fdpclearinghouse.org/file/get?id=4458,1,vision
-156125,Wichita State University,KS,40,https://wichita.edu/research/Basic/general_FAQ_agreement.php,,text
-157289,University of Louisville,KY,57,https://louisville.app.box.com/s/ask8z9t18s6t108kblmsfwtreqcy0r7z,1,vision
-159373,Louisiana State University Health Sciences Center-New Orleans,LA,50,https://www.lsuhsc.edu/administration/accounting/Rate%20Agreement%202026%20Signed.pdf,3,vision
-159647,Louisiana Tech University,LA,46,https://www.latech.edu/documents/research/federally-negotiated-indirect-cost-rate-agreement.pdf,1,vision
-160621,Southern University and A & M College,LA,43,https://www.subr.edu/assets/subr/OSP/ProposalPreparation3-2024.pdf,,text
-164924,Boston College,MA,55,https://fdpclearinghouse.org/file/get?id=5135,1,vision
-165015,Brandeis University,MA,60.5,https://www.brandeis.edu/ora/pre-award-services/pdfs/brandeis-rate-agreement_04.17.2024.pdf,1,vision
-165334,Clark University,MA,50.3,https://www.clarku.edu/sponsored-programs-and-research/grants-and-contracts/indirect-costs/,,text
 167987,University of Massachusetts-Dartmouth,MA,59,https://www.umassd.edu/media/umassdartmouth/research/office-of-research-administration/FA2020.pdf,1,vision
 166513,University of Massachusetts-Lowell,MA,57.5,https://fdpclearinghouse.org/file/get?id=4402,1,vision
 168421,Worcester Polytechnic Institute,MA,55,https://www.wpi.edu/sites/default/files/2024-06/WPI-FY24-27-FA-Rate-Agmt-Signed.pdf,1,vision
@@ -63,31 +30,13 @@ unitid,name,state,rate_pct,source_url,page,extraction_method
 178402,University of Missouri-Kansas City,MO,57.5,https://www.umsystem.edu/sites/default/files/media/documents/general/indirectrateagreement_fy25-28_aod.pdf,1,text
 178420,University of Missouri-St Louis,MO,57.5,https://www.umsystem.edu/sites/default/files/media/documents/general/indirectrateagreement_fy25-28_aod.pdf,1,text
 176080,Mississippi State University,MS,46.5,https://fdpclearinghouse.org/file/get?id=3903,1,vision
-199193,North Carolina State University at Raleigh,NC,52,https://drive.google.com/file/d/1oaZkB_LVJxRcoby_Qt0SV7ZaNmrC5jmn/view,1,vision
-199218,University of North Carolina Wilmington,NC,51,https://fdpclearinghouse.org/file/get?id=4865,1,vision
 199148,University of North Carolina at Greensboro,NC,47,https://scholar.uncg.edu/wp-content/uploads/2024/09/UNCG-Rate-Agreement-3-26-2024.pdf,1,vision
 200332,North Dakota State University-Main Campus,ND,47,https://kb.ndsu.edu/146928,,text
-181002,Creighton University,NE,47,https://www.creighton.edu/sites/default/files/CreightonNICRAFY2027.pdf,3,vision
-181394,University of Nebraska at Omaha,NE,48.5,https://fdpclearinghouse.org/file/get?id=2144,1,vision
-185262,Kean University,NJ,59,https://fdpclearinghouse.org/file/get?id=3745,1,vision
 185828,New Jersey Institute of Technology,NJ,50.5,https://research.njit.edu/sites/research/files/Rates%20FY24%20signed.pdf,1,vision
-186131,Princeton University,NJ,64,https://fdpclearinghouse.org/file/get?id=4794,1,vision
 190567,CUNY City College,NY,57,https://www.rfcuny.org/RfWebsite/media/3hklz2xq/city-college-f-a-rate-agreement-fy24-fy27.pdf,1,vision
 190576,CUNY Graduate School and University Center,NY,54,https://www.rfcuny.org/RfWebsite/media/kq2hcvyq/graduate-school-f-a-rate-agreement-fy24-fy27.pdf,1,vision
 190594,CUNY Hunter College,NY,57,https://www.rfcuny.org/RfWebsite/media/srzpg1w0/hunter-f-a-rate-agreement-fy24-fy27.pdf,1,vision
-191649,Hofstra University,NY,50.3,https://www.hofstra.edu/research-sponsored-programs/proposal-preparation.html,1,text
-193405,Icahn School of Medicine at Mount Sinai,NY,68,https://fdpclearinghouse.org/file/get?id=5258,1,vision
-195003,Rochester Institute of Technology,NY,49.5,https://fdpclearinghouse.org/file/get?id=4991,1-2,vision
-195030,University of Rochester,NY,51,http://rochester.edu/orpa/_assets/pdf/prop_FA_FB_RateAgreement.pdf,1-2,vision
-190424,Weill Medical College of Cornell University,NY,69.5,https://fdpclearinghouse.org/file/get?id=5103,1-2,vision
 201441,Bowling Green State University-Main Campus,OH,45,https://www.bgsu.edu/research/faculty-resources/proposal-preparation-and-submission/prepare-proposal/university-information/institutional-proposal-info.html,,text
-201645,Case Western Reserve University,OH,57,https://case.edu/controller/sites/default/files/2025-08/F%26A%20Fringe%20Rate%20Agreement%20FY26%20%2808-21-25%29.pdf,2,vision
-203517,Kent State University at Kent,OH,52,https://fdpclearinghouse.org/file/get?id=3252,2,vision
-204796,Ohio State University-Main Campus,OH,57.5,https://research.osu.edu/sites/default/files/2025-05/FY2026%20Fringe%20Benefit%20Rate%20Agreements_Ohio_State_University_signed.pdf,3,vision
-206084,University of Toledo,OH,53,https://www.utoledo.edu/research/pdfs/UToledo_MC_Rate_Agreement.pdf,1,vision
-207315,Oklahoma State University Center for Health Sciences,OK,41.3,https://fdpclearinghouse.org/file/get?id=4797,1,vision
-207388,Oklahoma State University-Main Campus,OK,49.6,https://fdpclearinghouse.org/file/get?id=4797,1,vision
-207342,University of Oklahoma-Health Sciences Center,OK,43,https://fdpclearinghouse.org/file/get?id=4478,2,vision
 207500,University of Oklahoma-Norman Campus,OK,55,https://www.ou.edu/content/dam/research-norman/docs/grants/SignedRateAgreement.pdf,1,vision
 209542,Oregon State University,OR,49.5,https://research.oregonstate.edu/sites/research.oregonstate.edu/files/2026-03/Signed%20rate%20agreement%20March%202026.pdf,2-3,vision
 211440,Carnegie Mellon University,PA,54.8,https://www.cmu.edu/finance/spa-cost/rates/files/crng-fy27-fixed-fa-rate-agreement_redacted.pdf,1,vision
@@ -98,43 +47,32 @@ unitid,name,state,rate_pct,source_url,page,extraction_method
 215062,University of Pennsylvania,PA,62.5,https://fdpclearinghouse.org/file/get?id=4488,1,vision
 216764,West Chester University of Pennsylvania,PA,42,https://www.wcupa.edu/_admin/research/documents/wcu-new-idc-rate10-31-24.pdf,1,text
 243197,University of Puerto Rico-Mayaguez,PR,50,https://uprm.edu/cid/wp-content/uploads/sites/423/2023/01/F_A-Agreement-UPR-Mayaguez-9_28_2021.pdf,1,vision
-217156,Brown University,RI,59.5,https://controller.brown.edu/sites/default/files/Brown%20Univesity%20Fringe%20FY26%20Rate%20Agreement_1.pdf,1,text
 217484,University of Rhode Island,RI,57.5,https://fdpclearinghouse.org/file/get?id=3112,9,vision
 217882,Clemson University,SC,55,https://media.clemson.edu/cfo/controller/pf-2025.pdf,1,vision
 218335,Medical University of South Carolina,SC,51,https://fdpclearinghouse.org/file/get?id=4489,1,vision
-218663,University of South Carolina-Columbia,SC,49,https://sc.edu/about/offices_and_divisions/sponsored_awards_management/documents/idc_rate_table_8_23.pdf,1,text
 219471,University of South Dakota,SD,49.5,https://fdpclearinghouse.org/file/get?id=4635,4,vision
-220978,Middle Tennessee State University,TN,34.3,https://research.mtsu.edu/indirects/,,text
 221838,Tennessee State University,TN,42,https://fdpclearinghouse.org/file/get?id=5098,2,vision
 221759,The University of Tennessee-Knoxville,TN,53.5,https://research.utk.edu/wp-content/uploads/2026/08/UTK-IDC-and-Fringe-12-19-2024.pdf,1,vision
 220862,University of Memphis,TN,46,https://www.memphis.edu/research/researchers/proposal/fy27_fringeagreement_universityofmemphis.pdf,1,vision
-221999,Vanderbilt University,TN,58.5,https://finance.vanderbilt.edu/2024/12/18/fa-rate-07-01-18-06-30-26/,,text
-223223,Baylor College of Medicine,TX,60,https://www.bcm.edu/research/baylor-research/sponsored-programs/baylor-facilities-and-administrative-indirect-costs,1,text
 224554,East Texas A&M University,TX,39,https://hub.tamus.edu/assets/files/budgets-acct/pdf/2023TAMUCRateAgreement.pdf,1,vision
 226091,Lamar University,TX,35,https://fdpclearinghouse.org/file/get?id=3485,1,vision
 227526,Prairie View A & M University,TX,52,https://hub.tamus.edu/assets/files/budgets-acct/pdf/FA_Rates_PVAMU_2025-2028.pdf,1,vision
 227757,Rice University,TX,56.5,https://rice.app.box.com/index.php?rm=box_download_shared_file&vanity_name=DHHSFARateAgreementpublic&file_id=f_449662146252,1,vision
 227881,Sam Houston State University,TX,38,https://fdpclearinghouse.org/file/get?id=3513,1,vision
-228246,Southern Methodist University,TX,49,https://www.smu.edu/provost/research/sponsoredprojects/proposal_development/budgets/facilitiesadministrative,,text
 228529,Tarleton State University,TX,36,https://hub.tamus.edu/assets/files/budgets-acct/pdf/2023TarletonRateAgreement.pdf,1,vision
 224147,Texas A & M University-Corpus Christi,TX,42,https://hub.tamus.edu/assets/files/budgets-acct/pdf/FA_Rates_TAMUCC-FY2023.pdf,1,vision
 228723,Texas A&M University-College Station,TX,54,https://fdpclearinghouse.org/file/get?id=3016,1-2,vision
-228875,Texas Christian University,TX,55,https://www.tcu.edu/research/sponsored-programs/grant-proposal-information.php,,text
 229063,Texas Southern University,TX,53,https://tsu.edu/about/administration/division-of-research-and-innovation/pdf/Cayuse%20Institutional%20Fact%20Sheet%20August%202025.pdf,1,text
-228653,The University of Texas Medical Branch at Galveston,TX,61.5,https://research.utmb.edu/research-at-utmb/facilities-administrative-(f-a)-costs,,text
 228769,The University of Texas at Arlington,TX,56,https://resources.uta.edu/research/_documents/gcs_documents/policies-procedures/fa-rate-agreement.pdf,1,vision
 228796,The University of Texas at El Paso,TX,53.5,https://fdpclearinghouse.org/file/get?id=1753,1,vision
 228802,The University of Texas at Tyler,TX,47,https://fdpclearinghouse.org/file/get?id=3202,1,vision
 228635,University of Texas Southwestern Medical Center,TX,66,https://fdpclearinghouse.org/file/get?id=4456,1,vision
 230038,Brigham Young University,UT,51.5,https://fdpclearinghouse.org/file/get?id=4938,1,vision
-230764,University of Utah,UT,54,https://osp.utah.edu/_pdf/f_a_rate_agreement_2022.pdf,1,text
 232423,James Madison University,VA,52,https://www.jmu.edu/research/_assets/_files/jmu_final_rate_agreement.pdf,1,vision
 234076,University of Virginia-Main Campus,VA,61.5,https://uvafinance.virginia.edu/sites/uvafinance/files/2025-05/UVA%20Rate%20Agreement.pdf,1,text
 234030,Virginia Commonwealth University,VA,55.25,https://fdpclearinghouse.org/file/get?id=4851,1,vision
 231624,William & Mary,VA,56.25,https://www.wm.edu/offices/sponsoredprograms/_documents/onr-negotiated-rate-agreement.pdf,1,vision
-236948,University of Washington-Seattle Campus,WA,55.5,https://finance.uw.edu/maa/files/fa/06-26-2024.pdf,1,text
 239105,Marquette University,WI,54.5,https://fdpclearinghouse.org/file/get?id=4396,1,vision
 240453,University of Wisconsin-Milwaukee,WI,54,https://uwm.edu/research-administration/wp-content/uploads/sites/577/IDC-rate-agreement-static.pdf,1,vision
-237525,Marshall University,WV,47.5,https://www.marshall.edu/murc/facilities-and-administration-fringe-benefits-rates/,,text
 238032,West Virginia University,WV,53,https://osp.research.wvu.edu/files/d/fe05199b-c470-451c-8b2f-b0b72d843ca8/wvu-wvurc-rate-agreement-fy-2026-1.pdf,1,vision
 240727,University of Wyoming,WY,44.5,https://www.uwyo.edu/research/_files/support_and_resources/proposal_development/proposal_tool_kit/fringe_benefits/_docs/fy25-fringe-rate-agreement.pdf,1,vision
