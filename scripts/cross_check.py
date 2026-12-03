@@ -118,6 +118,15 @@ def main():
         if not row["rate_pct"]:
             review = True
             reasons.append("no rate")
+        # The second reader can flag a row too (e.g. the period has ended with no
+        # carry-forward stated); that holds it just like a pass-B flag.
+        if ra.get("status") == "needs_review":
+            review = True
+            reasons.append("flagged by second reader")
+        # Every published rate must link to its source.
+        if not row["source_url"]:
+            review = True
+            reasons.append("no source URL")
         if not review and not a_read:
             single.append({k: row[k] for k in ("unitid", "name", "state", "rate_pct", "source_url", "page",
                                                "extraction_method")})
