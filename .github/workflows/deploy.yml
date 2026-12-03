@@ -17,7 +17,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
       # No install step: the webapp has no dependencies. D3, topojson-client
       # and the US map are vendored in webapp/src/vendor/ and inlined.
@@ -33,3 +33,5 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy
+          # The action's default Wrangler (3.x) can't deploy an assets-only site.
+          wranglerVersion: "4.86.0"
