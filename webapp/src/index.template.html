@@ -88,7 +88,12 @@ button.chip:hover { background: var(--land); }
 
 /* Card */
 .card { padding: 18px 18px 16px; min-height: 200px; }
+.card { position: relative; }
 .card .empty { color: var(--text-muted); }
+.card .close { position: absolute; top: 10px; right: 10px; width: 32px; height: 32px; border-radius: 50%; cursor: pointer;
+  border: 1px solid var(--border); background: var(--surface); color: var(--text-secondary); font-size: 1rem; line-height: 1; }
+.card .close:hover { background: var(--land); color: var(--text-primary); }
+.card h2 { padding-right: 40px; }
 .card h2 { font-size: 1.2rem; margin: 0; line-height: 1.25; }
 .card .sub { color: var(--text-muted); font-size: .88rem; margin-top: 2px; }
 .tag { display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .02em; padding: 1px 7px; border-radius: 999px;
@@ -329,7 +334,7 @@ const STATES = /*__STATES__*/;
     currentState = null;
     svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity);
     $('#reset').hidden = true;
-    if (!activeBin) hideList();
+    if (activeBin == null) hideList();
   }
   $('#reset').addEventListener('click', resetZoom);
 
@@ -355,6 +360,7 @@ const STATES = /*__STATES__*/;
 
   // ── card ────────────────────────────────────────────────────────────────
   let selected = null;
+  const EMPTY_CARD = $('#card').innerHTML;
   function select(id, { fromHash = false } = {}) {
     const s = byId.get(id);
     if (!s) return;
@@ -364,9 +370,23 @@ const STATES = /*__STATES__*/;
     if (!fromHash) history.replaceState(null, '', '#' + id);
     if (innerWidth <= 900) $('#card').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
+  // Leave the school view: drop the selection, the #id, the search text and the
+  // zoom. An active histogram bin stays highlighted.
+  function clearSelection() {
+    selected = null;
+    dots.classed('selected', false);
+    $('#card').innerHTML = EMPTY_CARD;
+    history.replaceState(null, '', location.pathname + location.search);
+    q.value = '';
+    resetZoom();
+  }
+  addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && selected && document.activeElement !== q) clearSelection();
+  });
 
   function renderCard(s) {
-    const head = `<h2>${esc(s.n)}</h2>
+    const head = `<button class="close" id="close" aria-label="Close and show all schools" title="Close (Esc)">✕</button>
+      <h2>${esc(s.n)}</h2>
       <div class="sub"><span class="tag">${s.k}</span><span class="tag">${ctlLabel(s.ctl)}</span>${esc(s.c)}, ${esc(s.st)}</div>`;
     if (s.s !== 'found') {
       const msg = {
@@ -406,6 +426,7 @@ const STATES = /*__STATES__*/;
     wireCopy();
   }
   function wireCopy() {
+    $('#close').addEventListener('click', clearSelection);
     const b = $('#copy');
     b.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(location.href); b.textContent = 'Copied'; }
@@ -467,8 +488,11 @@ const STATES = /*__STATES__*/;
     activeBin = activeBin === b.x0 ? null : b.x0;
     const inBin = (s) => s.s === 'found' && s.cmp && s.rate >= b.x0 && (s.rate < b.x1 || (b.x1 >= extent[1] && s.rate <= b.x1));
     dots.classed('faded', (d) => activeBin != null && !inBin(d.s));
-    if (activeBin != null) showList(`${b.x0}%–${b.x1}%`, schools.filter(inBin));
-    else if (!currentState) hideList();
+    if (activeBin != null) {
+      // Matching schools are spread across the country: zoom out to show them.
+      if (currentState) resetZoom();
+      showList(`${b.x0}%–${b.x1}%`, schools.filter(inBin));
+    } else if (!currentState) hideList();
     drawHist();
   }
 
@@ -488,12 +512,16 @@ const STATES = /*__STATES__*/;
       : '<li class="meta" aria-disabled="true">No R1/R2 university matches.</li>';
     results.hidden = false;
   }
-  function choose(id) {
-    results.hidden = true; q.value = byId.get(id).n;
+  // Focus a school: zoom to its state and open its card.
+  function focusSchool(id, opts) {
     const s = byId.get(id);
     const f = states.find((x) => stateAbbr[x.id] === s.st);
     if (f && currentState !== f.id) zoomToState(f);
-    select(id);
+    select(id, opts);
+  }
+  function choose(id) {
+    results.hidden = true; q.value = byId.get(id).n;
+    focusSchool(id);
   }
   q.addEventListener('input', runSearch);
   q.addEventListener('keydown', (e) => {
@@ -520,7 +548,11 @@ const STATES = /*__STATES__*/;
   function paint() { setColor(); paintDots(); paintLegend(); drawHist(); if (selected) renderCard(byId.get(selected)); }
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paint);
   paint();
-  const fromHash = () => { const id = location.hash.slice(1); if (byId.has(id)) select(id, { fromHash: true }); };
+  const fromHash = () => {
+    const id = location.hash.slice(1);
+    if (byId.has(id)) focusSchool(id, { fromHash: true });
+    else if (!id && selected) clearSelection();
+  };
   addEventListener('hashchange', fromHash);
   fromHash();
 })();
