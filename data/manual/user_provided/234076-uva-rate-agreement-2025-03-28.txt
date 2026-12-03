@@ -1,0 +1,15 @@
+Source: https://osp.research.virginia.edu/media/816
+Provided by the user on 2026-12-03, copied from the agreement opened in their browser (the site blocks automated access).
+Excerpt, page 1 (HHS Colleges and Universities Rate Agreement, University of Virginia, EIN 54-6001796):
+Date: 03/28/2025. FILING REF.: The preceding agreement was dated 06/03/2024
+FINAL 07/01/2023 06/30/2024 61.50 On-Campus Organized Research
+PRED. 07/01/2024 06/30/2029 61.50 On-Campus Organized Research
+FINAL 07/01/2023 06/30/2024 56.00 On-Campus Instruction
+PRED. 07/01/2024 06/30/2029 56.00 On-Campus Instruction
+PRED. 07/01/2024 06/30/2025 38.00 On-Campus Other Sponsored Activities
+PRED. 07/01/2025 06/30/2029 39.00 On-Campus Other Sponsored Activities
+PRED. 07/01/2024 06/30/2029 26.00 Off-Campus All Programs
+PRED. 07/01/2025 06/30/2029 15.00 All IPA
+PROV. 07/01/2029 Until Amended -- use same rates and conditions as FYE June 30, 2029
+Base: MTDC (first $25,000 of each subaward through 6/30/2026; $50,000 from 7/1/2026).
+Page 5, DoD contracts (no 26% administrative cap): PRED 07/01/25-06/30/29 64.5% On-Campus Organized Research; 29.0% Off-Campus.

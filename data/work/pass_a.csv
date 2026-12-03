@@ -310,7 +310,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 232265,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 232423,found,52.00,MTDC,predetermined,2025-07-01,2027-06-30,no,2024-09-30,2019-02-04,26.00,55.00,33.00,1,vision,second independent reading; Off-campus OR 26.00. OSA on-campus 33.00 for 07/01/2025-06/30/2027.
 232982,found,60,,,,,,,,,,,,text,single on-campus research % on page
-234076,needs_review,,,,,,,,,,,,,vision,second independent reading; Second reader could not open the document: source_url returns 403 (Cloudflare challenge) via urllib/curl and WebFetch; no cached copy in .cache/docs or .cache/docs/extra. Needs a browser download for an independent reading.
+234076,found,61.5,MTDC,predetermined,2024-07-01,2029-06-30,no,2025-03-28,2024-06-03,26,56,39,1,user-provided,second independent reading; User copied the agreement from https://osp.research.virginia.edu/media/816 in a browser (site blocks scripts); excerpt in data/manual/user_provided/. DoD contracts (uncapped): 64.5% on-campus OR.
 234030,found,55.25,MTDC,predetermined,2024-07-01,2029-06-30,no,2026-03-10,2025-05-27,26.00,50.00,35.60,1,vision,second independent reading; MTDC $50k subaward threshold for awards on/after 07/01/2025. Off-Campus All Programs 26.00.
 233921,found,61,MTDC,predetermined,2024-07-01,2027-06-30,no,2024-06-27,,27,53,40,1,text,
 234155,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
