@@ -42,7 +42,7 @@ unitid,url,doc,status,note
 126580,https://vcaf.uccs.edu/units/controllers-office/fa-rate,,,Controller F&A rate page (links agreement)
 127741,https://www.unco.edu/research/sponsored-programs/proposal-development-submission/indirect-costs/,,,OSP F&A page (rate table + agreement link)
 131520,https://research.howard.edu/sites/research.howard.edu/files/2025-01/Rate%20Agreement-2022%204.pdf,pdf,,linked from research FAQ https://research.howard.edu/research-administration/policies-and-resources/frequently-asked-questions
-133881,https://fit.edu/media/site-specific/wwwfitedu/crm/documents/risk-management/NICRA-DHHS-2022-Florida_Institute_of_Technology.3034.RA.21_(1)-Signed-FA-rate-agreement.pdf,pdf,,web search
+133881,https://web.archive.org/web/20250524024246id_/https://www.fit.edu/media/site-specific/wwwfitedu/crm/documents/risk-management/NICRA-DHHS-2022-Florida_Institute_of_Technology.3034.RA.21_(1)-Signed-FA-rate-agreement.pdf,pdf,,DHHS agreement 02/01/2022 (live fit.edu PDF returns 404; Wayback snapshot 2025-05-24)
 133650,https://www.famu.edu/administration/government-relations/executive-order-updates/pdf/Memorandum%20FAMU%20Facilities%20and%20Administrative%20Rates%20-%20Effective%20July%201%202025.pdf,pdf,,FAMU memo on F&A rates (secondary)
 138354,https://uwf.edu/media/university-of-west-florida/academic-affairs/departments/research-administration-and-engagement/pdf/FA-Rate-Agreement.pdf,pdf,,web search
 139931,https://www.georgiasouthern.edu/research/faculty-support/proposal-prep/prepare-proposal/budget/facilities-administrative-costs,,,F&A costs page (links rate agreement)
@@ -109,7 +109,7 @@ unitid,url,doc,status,note
 200697,,,not_found,AFIT is a federal institution; no negotiated F&A rate agreement found (searched 2026-12-02)
 201441,https://www.bgsu.edu/research/faculty-resources/proposal-preparation-and-submission/prepare-proposal/university-information/institutional-proposal-info.html,page,,BGSU institutional proposal info
 204024,https://miamioh.edu/_files/documents/research/rate-agreement-document_508.pdf,pdf,,Miami University rate agreement (from budget resources page)
-200800,https://www.uakron.edu/dotAsset/2202399.doc,page,,Akron F&A/IDC rates sheet (undated .doc; secondary)
+200800,https://www.uakron.edu/research/ora/pre-award-administration/budget.dot,page,,ORA Proposal & Award Budget Info page: F&A rate agreement 7/1/2024-6/30/2028 (extension of 2019-2024 rates)
 202480,,,not_found,Dayton: policies cite the federally negotiated rate (ONR) but no number published (searched 2026-12-02)
 207315,https://medicine.okstate.edu/postaward/rates.html,,,OSU-CHS post-award rates page
 207971,https://utulsa.edu/research/office-research/pre-award-services/institutional-information/,page,,Tulsa institutional information
@@ -117,7 +117,7 @@ unitid,url,doc,status,note
 215770,,,not_found,Saint Joseph's: no rate agreement or rate page found (searched 2026-12-02)
 216764,https://www.wcupa.edu/_admin/research/faculty-resources.aspx,page,,WCU faculty grant resources
 243197,https://uprm.edu/cid/wp-content/uploads/sites/423/2023/01/F_A-Agreement-UPR-Mayaguez-9_28_2021.pdf,pdf,,UPR Mayaguez agreement 9/28/2021
-243221,https://upr.edu/ac/vicepresidencias/vicepresidencia-de-investigacion-y-tecnologia/office-for-research-compliance-and-integrity/resources/indirect-cost/,,,UPR central indirect cost page (campus agreements)
+243221,https://www.upr.edu/ac/wp-content/uploads/sites/1/2019/03/INDIRECT-COST-RATE-AGREEMENT-RIO-PIEDRAS-CAMPUS.pdf,pdf,,Rio Piedras agreement (EIN 66-0433760) from UPR central indirect cost page; page link-following picked the Mayaguez PDF. No newer Rio Piedras agreement found 2026-12-03
 218733,,,not_found,SC State: no rate agreement or rate page found (searched 2026-12-02)
 219356,https://www.sdstate.edu/division-research-economic-development/institutional-information,,,SDSU institutional information
 220978,https://research.mtsu.edu/indirects/,page,,MTSU F&A page
@@ -133,7 +133,7 @@ unitid,url,doc,status,note
 229179,https://twu.edu/research/budget-grant-management/indirect-costs-also-known-as-facility-and-administrative-costs/,page,,TWU indirect costs page
 230764,https://osp.utah.edu/resources/quick-reference/fa-rates.php,page,,Utah OSP F&A rates page; agreement https://osp.utah.edu/_pdf/f_a_rate_agreement_2022.pdf
 231970,https://www.evms.edu/research/research_administration/grants_accounting/,,,EVMS grants accounting (F&A agreement section)
-232265,https://home.hamptonu.edu/research/wp-content/uploads/sites/57/2024/02/Fingertip-Facts-HU-VPR_OSP-_-1_2024.pdf,pdf,,Hampton fingertip facts (secondary)
+232265,https://home.hamptonu.edu/research/wp-content/uploads/sites/57/2026/05/Fingertip-Facts-_OSP-5_2026.pdf,pdf,,Hampton OSP Fingertip Facts May 2026 (secondary; replaces 1/2024 sheet)
 232982,https://ww1.odu.edu/facultystaff/research/continued-faculty-research/faculty-funding-awards,page,,ODU faculty funding page listing current F&A rates
 234155,https://www.vsu.edu/research/proposal-development-and-submission/vsu-quick-facts.php,page,,VSU quick facts
 231624,https://www.wm.edu/offices/sponsoredprograms/proposaldevelopment/,page,,W&M OSP proposal development page
@@ -148,3 +148,6 @@ unitid,url,doc,status,note
 223223,https://www.bcm.edu/research/baylor-research/sponsored-programs/baylor-facilities-and-administrative-indirect-costs,page,,BCM F&A page (rates + DHHS agreement date); previously cached docs were the CNRC/Texas Childrens agreements
 232186,https://osp.gmu.edu/wp-content/uploads/GMU-Office-of-Navy-Research-FY27-28-Pred-FA-Agmt-FINAL-SIGNED-8-29-25.pdf,pdf,,ONR FY27-28 PRED F&A agreement signed 8/29/25 (osp.gmu.edu); supersedes FDP FY24-26 upload
 230728,https://www.usu.edu/controllers/files/reports/fy-25-29-hhs-nonprofit-rate-agreement-signed-041026.pdf,pdf,,"""Current Federally Negotiated Rate Agreement"" linked from https://research.usu.edu/spo/develop-proposal/fa-rates"
+229115,https://www.depts.ttu.edu/research/ors/assets/pdf/TTU_FA_Predetermined_Rate_Agreement_Extension_FY27-28_FINAL_April_2026.pdf,pdf,,"""Rate agreement extension"" FY27-28 linked from https://www.depts.ttu.edu/research/ors/institutional-information.php"
+176017,https://research.olemiss.edu/sites/default/files/UM%20NICRA%20030425.pdf,pdf,,UM NICRA dated 3/4/25 on research.olemiss.edu (pre-award page: effective 3/4/25 through 6/30/29); supersedes 2016 agreement
+104151,https://researchadmin.asu.edu/wp-content/uploads/sites/40/2023/06/F-and-A-Rate-Agreement.pdf,pdf,,"""current F&A Rate Agreement"" linked from https://researchadmin.asu.edu/resources/key-regulations (resolves 2026-12-03)"

@@ -9,7 +9,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 106397,found,50,,,,,,,,,,,,text,single on-campus research % on page
 106245,found,46.00,MTDC,predetermined,2026-07-01,2027-06-30,no,2023-06-07,2018-06-04,26.00,44.50,38.50,1,vision,second independent reading; Stepped OR PRED; FY27 step 46.00 On Campus; off-campus All Programs 26.00
 106263,found,53.00,MTDC,predetermined,2022-07-01,2026-06-30,yes,2022-06-03,2017-09-26,26.00,47.50,28.50,1,vision,second independent reading; On Campus OR PRED 53.00 through 6/30/2026; PROV 7/1/2026 Until Amended uses FY2026 rates; off-campus All Programs; text layer garbled so read visually
-104151,found,57,MTDC,predetermined,2020-07-01,2023-06-30,yes,2022-06-02,2021-04-20,26,48,44.4,1,text,
+104151,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 105330,found,52.50,MTDC,predetermined,2023-07-01,2027-06-30,no,2023-06-29,2017-03-16,26.00,51.20,29.40,1,vision,second independent reading; On-Campus OR PRED 52.50 7/1/2023-6/30/2027
 104179,found,55.5,MTDC,predetermined,2026-07-01,2027-06-30,no,2025-03-11,2024-05-21,26,40,38,3,text,
 109785,found,38.5,MTDC,predetermined,2024-07-01,2028-06-30,no,2024-08-20,2021-06-11,18,,,1,text,all-programs rate
@@ -62,7 +62,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 133553,not_found,,,,,,,,,,,,,,
 133650,found,50,MTDC,predetermined,2025-07-01,2028-06-30,no,2025-01-21,2018-07-13,26,58,33,5,text,
 133669,found,52.5,MTDC,predetermined,2022-07-01,2024-06-30,yes,2023-05-25,2022-06-21,26,49,31,1,text,
-133881,not_found,,,,,,,,,,,,,,
+133881,found,44.87,MTDC,predetermined,2022-05-01,2026-06-30,yes,2022-02-01,2019-04-02,28.45,,,1,text,all-programs rate
 133951,found,47.5,MTDC,predetermined,2022-07-01,2024-06-30,yes,2024-07-02,2023-12-05,26,48,35,1,text,
 134097,found,54.00,MTDC,predetermined,2023-07-01,2025-06-30,yes,2024-06-27,2024-01-25,26.00,50.00,45.00,2,vision,second independent reading; On-Campus OR (1) PRED 54.00 7/1/2023-6/30/2025; PROV 7/1/2025 Until Amended uses FY2025 rates; separate NHMFL (2) 58.50 on-campus; footnotes (1)/(2) not defined on pages read; PDF page 2 = agreement page 1 (after HHS cover letter)
 136215,found,54,MTDC,predetermined,2021-07-01,2024-06-30,yes,2021-03-10,2020-10-09,,48,30,1,text,
@@ -154,7 +154,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 179867,found,55.5,MTDC,predetermined,2023-07-01,2025-06-30,yes,2025-09-18,2024-06-07,26,36,36,1,text,
 175856,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 176080,found,46.50,MTDC,predetermined,2022-07-01,2025-06-30,yes,2022-01-20,2017-05-03,26.00,48.00,32.00,1,vision,second independent reading; PRED ended 2025-06-30; PROV until amended (page 2). Off-campus OR 26.00; IPA 12.30. FDP upload from 2022 - a newer agreement may exist.
-176017,not_found,,,,,,,,,,,,,text,no text layer (image-only PDF)
+176017,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 176372,found,50.00,MTDC,predetermined,2025-07-01,2028-06-30,no,2025-01-24,2018-02-15,28.00,50.00,50.00,1,vision,second independent reading; Image/garbled-text PDF read visually. Instruction and OSA share one row ('Instruction / Other Spons Act' 50.00). Off-campus 28.00 is the Off-Campus Adjacent (2) All Programs row 7/1/2024-6/30/2028; the Off-Campus Remote (1) 26.00 row ends 6/30/2025 with no later remote row listed.
 180461,not_found,,,,,,,,,,,,,text,no rate table; web page: 0 distinct research % values ()
 180489,found,47,MTDC,predetermined,2023-07-01,2027-06-30,no,2023-08-03,2020-03-06,26,59,39,1,text,
@@ -286,7 +286,7 @@ unitid,status,rate_pct,rate_basis,rate_type,rate_effective_start,rate_effective_
 228875,found,55,S&W,,,,,,,25,,,,text,"second independent reading; TCU web page (secondary): 'On-Site Rate - 55% of salaries (including graduate stipends and student wages) exclusive of fringe'; off campus 25% of salaries. 'Effective date of indirect cost rate agreement - 11/15/2023' (unclear whether agreement date or rate start, left blank). Not labelled organized research; likely all programs. S&W base -> not comparable."
 229063,found,53.00,MTDC,,2024-09-01,2027-08-31,no,2025-04-09,,19.10,,,1,text,"second independent reading; TSU Institutional Fact Sheet Aug 2025 (secondary): 'Date of Federal Negotiated Indirect Cost: April 9, 2025'; 9/1/2024-8/31/2027 53.00 On Campus All Programs MTDC; 19.10 Off Campus All Programs. All-programs rate (not comparable). Rate type not stated."
 228459,found,50.5,MTDC,predetermined,2024-09-01,2026-08-31,yes,2023-12-13,2020-04-27,26,50.5,,1,text,
-229115,found,53,MTDC,provisional,2022-09-01,2023-08-31,no,,,26,51,39,1,text,
+229115,found,65,MTDC,predetermined,2026-09-01,2028-08-31,no,,,26,53,42,1,text,
 229337,found,55.50,MTDC,predetermined,2026-09-01,2027-08-31,no,2023-06-09,2018-08-27,26.00,35.00,26.00,1,vision,"second independent reading; Text layer garbled; read visually. Stepped OR: 55.00 9/1/2023-8/31/2026, 55.50 9/1/2026-8/31/2027 (in effect). Fiscal year ends Aug 31. Off-campus is All Programs."
 229179,not_found,,,,,,,,,,,,,text,web page: 0 distinct research % values ()
 229300,not_found,,,,,,,,,,,,,,
