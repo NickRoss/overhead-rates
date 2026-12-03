@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Indirect Cost Rates</title>
+<title>Federal Grants University Overhead Rates</title>
 <meta name="description" content="The negotiated federal indirect cost (F&amp;A) rate for every R1 and R2 university, with the date and a link to the source agreement.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
@@ -44,8 +44,16 @@ html, body { margin: 0; background: var(--bg); color: var(--text-primary); }
 body { font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 a { color: var(--accent); }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 16px 64px; }
-header h1 { font-size: clamp(1.6rem, 3.5vw, 2.3rem); line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.01em; }
-header p { margin: 0; color: var(--text-secondary); max-width: 62ch; }
+.brand { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; color: inherit; text-decoration: none; }
+.brand svg { width: 44px; height: 44px; flex: none; border-radius: 10px; }
+.brand:hover svg { filter: brightness(1.15); }
+header h1 { font-size: clamp(1.45rem, 3.2vw, 2.1rem); line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
+header p { margin: 0 0 10px; color: var(--text-secondary); max-width: 66ch; }
+.summary { border-collapse: collapse; font-size: .88rem; width: auto; margin: 4px 0 2px; }
+.summary th, .summary td { padding: 4px 14px 4px 0; border-bottom: 1px solid var(--border); text-align: left; }
+.summary td.num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.summary .who { display: block; font-weight: 400; font-size: .75rem; color: var(--text-muted); white-space: normal; max-width: 22ch; }
+.summary-note { font-size: .78rem; color: var(--text-muted); margin: 0; }
 .coverage { margin-top: 10px; font-size: .9rem; color: var(--text-muted); }
 
 .search { position: relative; margin: 22px 0 16px; max-width: 560px; }
@@ -157,8 +165,13 @@ footer h3 { color: var(--text-secondary); font-size: .95rem; margin: 18px 0 4px;
 <body>
 <div class="wrap">
   <header>
-    <h1>What overhead does your university charge on federal grants?</h1>
-    <p>Each research university negotiates an indirect cost (F&amp;A) rate with the federal government. Search for a school or click the map to see its rate, the dates it covers, and the agreement it comes from.</p>
+    <a class="brand" href="/" title="Back to the full map">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0b3a75"/><text x="16" y="22" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">%</text></svg>
+      <h1>Federal Grants University Overhead Rates</h1>
+    </a>
+    <p>Each research university negotiates an indirect cost (F&amp;A) rate with the federal government. Search for a school or click the map to see its rate, the dates it covers, and the agreement it comes from. This was generated with AI assistance for writing code and finding links.</p>
+    <div class="tablewrap"><table class="summary" id="summary"></table></div>
+    <p class="summary-note">On-campus research rates; comparable, sourced rates only.</p>
     <div class="coverage" id="coverage"></div>
   </header>
 
@@ -257,8 +270,29 @@ const STATES = /*__STATES__*/;
   };
   const dotFill = (s) => (s.s === 'found' ? color(s.rate) : css('--nodata'));
 
+  // ── summary table (R1 / R2 / all) ───────────────────────────────────────
+  {
+    const tiers = [['R1 schools', (s) => s.k === 'R1'], ['R2 schools', (s) => s.k === 'R2'], ['All', () => true]];
+    const who = (list, v) => {
+      const names = list.filter((s) => s.rate === v).map((s) => s.n);
+      return `<span class="who">${esc(names.slice(0, 2).join(', '))}${names.length > 2 ? ` +${names.length - 2} more` : ''}</span>`;
+    };
+    const rowsHtml = tiers.map(([label, f]) => {
+      const list = comparable.filter(f);
+      if (!list.length) return '';
+      const v = list.map((s) => s.rate);
+      const lo = d3.min(v), hi = d3.max(v);
+      return `<tr><th scope="row">${label} <span class="who">${list.length} schools</span></th>
+        <td class="num">${fmtPct(lo)}${who(list, lo)}</td><td class="num">${fmtPct(hi)}${who(list, hi)}</td>
+        <td class="num">${d3.mean(v).toFixed(1)}%</td><td class="num">${fmtPct(d3.median(v))}</td></tr>`;
+    }).join('');
+    $('#summary').innerHTML = rowsHtml
+      ? `<thead><tr><th></th><th>Lowest</th><th>Highest</th><th>Mean</th><th>Median</th></tr></thead><tbody>${rowsHtml}</tbody>` : '';
+  }
+
   // ── coverage line ───────────────────────────────────────────────────────
-  const parts = [`<b>${T.found}</b> of ${T.all} R1/R2 universities have a sourced rate`];
+  // The school list is the 2025 Carnegie research designations (R1/R2).
+  const parts = [`<b>${T.found}</b> of ${T.all} <a href="https://carnegieclassifications.acenet.edu/resource/2025-rad-public-data-file/" target="_blank" rel="noopener" title="2025 Carnegie Classifications: research designations (R1/R2)">R1/R2 universities have a sourced rate</a>`];
   if (T.notFound) parts.push(`${T.notFound} not found`);
   if (T.review) parts.push(`${T.review} under review`);
   if (T.pending) parts.push(`${T.pending} still being collected`);
