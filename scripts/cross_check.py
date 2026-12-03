@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+"""Cross-check pass A (data/work/pass_a.csv) against pass B (data/manual/pass_b.csv) and
+build the final outputs:
+
+  data/rates.csv                    one row per school (all 326; unprocessed = pending)
+  data/review/disagreements.csv     every compared field where A and B differ
+  data/review/sample30.csv          fixed-seed random sample of 30 found schools to spot-check
+  data/review/single_reading.csv    found rows where pass A could not read the document at all
+                                    (image-only PDF / web page without a parseable rate), so the
+                                    published values rest on one reading (pass B)
+
+Rules
+  * A school with no pass-B row is `pending` (not yet reviewed).
+  * pass B status not_found -> not_found (source_url / notes say what was searched).
+  * Where both passes read a field and the values differ -> the school is needs_review, the field is
+    left blank in rates.csv, and both values go to disagreements.csv (kind=mismatch).
+  * rate_pct read by B but not by A on a text document A should have parsed -> needs_review
+    (kind=missing_in_A). On an image-only PDF (extraction_method=vision) or a web page A cannot
+    parse, A is impossible: the row stays `found`, kind=single_reading, and it is listed in
+    single_reading.csv.
+  * Other fields read by only one pass are published from that pass (kind=single_pass).
+  * pass B may itself set needs_review (ambiguous / stale / conflicting sources).
+
+Safe to re-run at any time; writes are atomic.
+"""
+import random
+from common import AS_OF, DATA, WORK, read_csv, schools, write_csv
+
+COMPARE = ["rate_pct", "rate_basis", "rate_type", "rate_effective_start", "rate_effective_end", "carry_forward",
+           "agreement_date", "superseded_agreement_date", "off_campus_rate_pct", "instruction_rate_pct",
+           "other_sponsored_rate_pct"]
+OUT = ["unitid", "status", "rate_pct", "rate_basis", "rate_type", "rate_effective_start", "rate_effective_end",
+       "carry_forward", "agreement_date", "superseded_agreement_date", "off_campus_rate_pct",
+       "instruction_rate_pct", "other_sponsored_rate_pct", "comparable", "comparability_note", "source_url",
+       "source_type", "extraction_method", "retrieved_date", "notes",
+       # extras (after the spec columns)
+       "name", "state", "carnegie", "control", "page", "page_url", "organization_on_agreement"]
+
+
+def norm(field, v):
+    v = (v or "").strip()
+    if field.endswith("_pct") and v:
+        try:
+            return f"{float(v.rstrip('%')):.2f}"
+        except ValueError:
+            return v
+    return v.lower()
+
+
+def load(path):
+    return {r["unitid"]: r for r in read_csv(path)} if path.exists() else {}
+
+
+def main():
+    a = load(WORK / "pass_a.csv")
+    b = load(DATA / "manual" / "pass_b.csv")
+    src = load(WORK / "sources.csv")
+    rows, dis, single = [], [], []
+    for s in schools():
+        u = s["unitid"]
+        ra, rb, sr = a.get(u, {}), b.get(u), src.get(u, {})
+        row = {k: "" for k in OUT}
+        row.update({k: s[k] for k in ("unitid", "name", "state", "carnegie", "control")})
+        if rb is None:
+            row["status"] = "pending"
+            rows.append(row)
+            continue
+        row["retrieved_date"] = rb.get("retrieved_date") or AS_OF
+        for k in ("source_url", "page_url", "source_type", "comparable", "comparability_note",
+                  "organization_on_agreement", "page", "notes"):
+            row[k] = (rb.get(k) or "").strip()
+        bstat = rb.get("status", "")
+        if bstat == "not_found":
+            row["status"] = "not_found"
+            row["notes"] = row["notes"] or "no rate agreement or official rate page found"
+            rows.append(row)
+            continue
+        method_b = rb.get("extraction_method") or "text"
+        a_read = bool(ra.get("rate_pct"))
+        row["extraction_method"] = method_b if not a_read or method_b == "text" else f"text/{method_b}"
+        review = bstat == "needs_review"
+        a_impossible = method_b == "vision" or (sr.get("doc_kind") == "html" and not a_read)
+        for f in COMPARE:
+            va, vb = norm(f, ra.get(f)), norm(f, rb.get(f))
+            if va == vb:
+                row[f] = (rb.get(f) or "").strip()
+                continue
+            if va and vb:
+                kind, review = "mismatch", True
+            elif f == "rate_pct" and vb and not a_impossible:
+                kind, review = "missing_in_A", True
+            elif f == "rate_pct" and va and not vb:
+                kind, review = "missing_in_B", True
+            elif f == "rate_pct":
+                kind = "single_reading"
+                row[f] = (rb.get(f) or "").strip()
+            else:
+                kind = "single_pass"
+                row[f] = (rb.get(f) or ra.get(f) or "").strip()
+            if kind == "mismatch":
+                row[f] = ""
+            if kind != "single_reading" and not (kind == "single_pass" and not a_read):
+                dis.append({"unitid": u, "name": s["name"], "field": f, "kind": kind, "pass_a": ra.get(f, ""),
+                            "pass_b": rb.get(f, ""), "source_url": row["source_url"], "page": row["page"]})
+        if not row["rate_pct"] and not review:
+            review = True
+        row["status"] = "needs_review" if review else "found"
+        if row["status"] == "found" and not a_read:
+            single.append({k: row[k] for k in ("unitid", "name", "state", "rate_pct", "source_url", "page",
+                                               "extraction_method")})
+        rows.append(row)
+    write_csv(DATA / "rates.csv", rows, OUT)
+    write_csv(DATA / "review" / "disagreements.csv", dis,
+              ["unitid", "name", "field", "kind", "pass_a", "pass_b", "source_url", "page"])
+    write_csv(DATA / "review" / "single_reading.csv", single,
+              ["unitid", "name", "state", "rate_pct", "source_url", "page", "extraction_method"])
+    found = sorted([r for r in rows if r["status"] == "found"], key=lambda r: r["unitid"])
+    rng = random.Random(20261202)
+    sample = rng.sample(found, min(30, len(found)))
+    sample.sort(key=lambda r: (r["state"], r["name"]))
+    sfields = ["unitid", "name", "state", "carnegie", "rate_pct", "rate_basis", "rate_type", "rate_effective_start",
+               "rate_effective_end", "carry_forward", "agreement_date", "comparable", "source_url", "page",
+               "extraction_method", "checked_ok", "checker_note"]
+    write_csv(DATA / "review" / "sample30.csv", sample, sfields)
+    cnt = {}
+    for r in rows:
+        cnt[(r["status"], r["carnegie"])] = cnt.get((r["status"], r["carnegie"]), 0) + 1
+    print("status by tier:", dict(sorted(cnt.items())))
+    real = [d for d in dis if d["kind"] not in ("single_pass",)]
+    print(f"disagreements: {len(real)} fields in {len({d['unitid'] for d in real})} schools "
+          f"(+{len(dis) - len(real)} single-pass fields); single-reading found rows: {len(single)}")
+
+
+if __name__ == "__main__":
+    main()

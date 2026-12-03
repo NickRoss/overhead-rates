@@ -1,0 +1,37 @@
+unitid,name,field,kind,pass_a,pass_b,source_url,page
+102094,University of South Alabama,rate_pct,missing_in_B,56,,https://www.southalabama.edu/departments/financialaffairs/grantsandcontracts/resources/fandaagreement.pdf,1
+102094,University of South Alabama,rate_basis,single_pass,,MTDC,https://www.southalabama.edu/departments/financialaffairs/grantsandcontracts/resources/fandaagreement.pdf,1
+110404,California Institute of Technology,superseded_agreement_date,single_pass,,2025-08-29,https://researchadministration.caltech.edu/documents/35410/FY2027_FA_Rate_Agreement.pdf,1
+110529,California State Polytechnic University-Pomona,off_campus_rate_pct,single_pass,,26,https://www.cpp.edu/research/sponsored-program/docs/idc-rate-agreement-9-4-2025.pdf,1
+110617,California State University-Sacramento,rate_pct,mismatch,15.5,43.5,https://www.csus.edu/experience/innovation-creativity/oried/documents/institutional-data-for-proposals_aug2026-7-v7.pdf,2
+110617,California State University-Sacramento,rate_basis,single_pass,,MTDC,https://www.csus.edu/experience/innovation-creativity/oried/documents/institutional-data-for-proposals_aug2026-7-v7.pdf,2
+110617,California State University-Sacramento,agreement_date,single_pass,,2025-09-16,https://www.csus.edu/experience/innovation-creativity/oried/documents/institutional-data-for-proposals_aug2026-7-v7.pdf,2
+110617,California State University-Sacramento,off_campus_rate_pct,single_pass,,21,https://www.csus.edu/experience/innovation-creativity/oried/documents/institutional-data-for-proposals_aug2026-7-v7.pdf,2
+111948,Chapman University,rate_basis,single_pass,,MTDC,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
+111948,Chapman University,rate_effective_start,single_pass,,2023-06-01,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
+111948,Chapman University,rate_effective_end,single_pass,,2026-05-31,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
+111948,Chapman University,carry_forward,single_pass,,yes,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
+111948,Chapman University,agreement_date,single_pass,,2024-03-15,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
+111948,Chapman University,off_campus_rate_pct,single_pass,,13.5,https://www.chapman.edu/research/sponsored-projects-services/pre-award/proposal-preparation/institutional-information.aspx,
+121150,Pepperdine University,rate_basis,single_pass,,S&W,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
+121150,Pepperdine University,rate_effective_start,single_pass,,2021-08-01,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
+121150,Pepperdine University,rate_effective_end,single_pass,,2025-07-31,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
+121150,Pepperdine University,carry_forward,single_pass,,yes,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
+121150,Pepperdine University,agreement_date,single_pass,,2024-07-01,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
+121150,Pepperdine University,off_campus_rate_pct,single_pass,,22,https://www.pepperdine.edu/academics/grant-funding/content/institutionaldataaug2025updated.pdf,2
+122409,San Diego State University,other_sponsored_rate_pct,single_pass,,34,https://www.foundation.sdsu.edu/pdf/srd_fa_rate_cost_agreement.pdf,1-2
+243744,Stanford University,rate_basis,single_pass,,MTDC,https://drive.google.com/file/d/1BfwCJhPhzlKbqeRiFb652_v9f-1vw67H/view,1
+110635,University of California-Berkeley,other_sponsored_rate_pct,single_pass,,40,https://cfo.berkeley.edu/sites/default/files/20260610_executed_director_signed_ra_-_rate_agreement_5.pdf,1
+110644,University of California-Davis,other_sponsored_rate_pct,single_pass,,42.5,https://research.ucdavis.edu/wp-content/uploads/FA-Rate-Agreement.pdf,1
+110671,University of California-Riverside,rate_pct,missing_in_A,,57.5,https://research.ucr.edu/sites/default/files/2023-07/implementation-of-new-fa-rate-agreement_final.pdf,1
+110699,University of California-San Francisco,other_sponsored_rate_pct,single_pass,,39.5,https://fdpclearinghouse.org/file/get?id=5194,1-2
+123961,University of Southern California,other_sponsored_rate_pct,single_pass,,30.5,https://fdpclearinghouse.org/file/get?id=4390,1
+126614,University of Colorado Boulder,off_campus_rate_pct,single_pass,,26,https://www.colorado.edu/controller/media/640,3
+127060,University of Denver,superseded_agreement_date,single_pass,,2024-06-05,https://du.edu/sites/default/files/2024-09/DNVU%20FY25-28%20Pred%20FA%20Agmt.pdf,1
+133669,Florida Atlantic University,off_campus_rate_pct,single_pass,,26,https://fdpclearinghouse.org/file/get?id=3368,1
+133881,Florida Institute of Technology,rate_pct,missing_in_A,,44.87,https://www.fit.edu/policies/research-and-sponsored-programs/policies/indirect-costs-for-sponsored-and-private-projects/,
+136215,Nova Southeastern University,off_campus_rate_pct,single_pass,,26,https://fdpclearinghouse.org/file/get?id=1676,1-2
+137351,University of South Florida,off_campus_rate_pct,single_pass,26,,https://www.usf.edu/research-innovation/research-support/sponsored-research/documents/indirect-rates.pdf,1
+139658,Emory University,off_campus_rate_pct,single_pass,28.2,,https://osp.emory.edu/_includes/documents/emory_fy26_federal_fringe_benefit_rate_agreement.pdf,3
+139755,Georgia Institute of Technology-Main Campus,agreement_date,single_pass,,2024-04-02,https://grants.gatech.edu/sites/default/files/inline-files/GTRC%20FY26-27%20Predetermined%20FA%20Rate%20Agrmt.pdf,1
+486840,Kennesaw State University,rate_pct,missing_in_A,,44,,
