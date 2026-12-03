@@ -13,6 +13,7 @@ unitid,name,field,kind,pass_a,pass_b,source_url,page
 110644,University of California-Davis,other_sponsored_rate_pct,single_pass,,42.5,https://research.ucdavis.edu/wp-content/uploads/FA-Rate-Agreement.pdf,1
 110671,University of California-Riverside,superseded_agreement_date,single_pass,2018-03-14,,https://research.ucr.edu/sites/default/files/2023-07/implementation-of-new-fa-rate-agreement_final.pdf,1
 110699,University of California-San Francisco,other_sponsored_rate_pct,single_pass,,39.5,https://fdpclearinghouse.org/file/get?id=5194,1-2
+122436,University of San Diego,carry_forward,single_pass,,no,https://www.sandiego.edu/osp/proposal-development/frequently-requested-data.php,
 123961,University of Southern California,other_sponsored_rate_pct,single_pass,,30.5,https://fdpclearinghouse.org/file/get?id=4390,1
 127060,University of Denver,superseded_agreement_date,single_pass,,2024-06-05,https://du.edu/sites/default/files/2024-09/DNVU%20FY25-28%20Pred%20FA%20Agmt.pdf,1
 136215,Nova Southeastern University,off_campus_rate_pct,single_pass,,26,https://fdpclearinghouse.org/file/get?id=1676,1-2
@@ -73,9 +74,12 @@ unitid,name,field,kind,pass_a,pass_b,source_url,page
 194824,Rensselaer Polytechnic Institute,off_campus_rate_pct,single_pass,,26,https://raf.rpi.edu/resources-forms,
 194824,Rensselaer Polytechnic Institute,other_sponsored_rate_pct,single_pass,,42,https://raf.rpi.edu/resources-forms,
 196413,Syracuse University,instruction_rate_pct,single_pass,,34,https://fdpclearinghouse.org/file/get?id=3821,1
+196468,Teachers College at Columbia University,carry_forward,single_pass,,no,https://www.tc.columbia.edu/office-of-sponsored-programs/pre-award/proposal-preparation/institutional-information-for-proposal-preparation/,
 193654,The New School,superseded_agreement_date,single_pass,,2019-10-16,https://fdpclearinghouse.org/file/get?id=4757,1
 201441,Bowling Green State University-Main Campus,carry_forward,single_pass,,no,https://www.bgsu.edu/research/faculty-resources/proposal-preparation-and-submission/prepare-proposal/university-information/institutional-proposal-info.html,
 204857,Ohio University-Main Campus,other_sponsored_rate_pct,single_pass,,41,https://fdpclearinghouse.org/file/get?id=4125,1
+200800,University of Akron Main Campus,rate_basis,single_pass,,MTDC,https://www.uakron.edu/research/ora/pre-award-administration/budget.dot,
+200800,University of Akron Main Campus,carry_forward,single_pass,,no,https://www.uakron.edu/research/ora/pre-award-administration/budget.dot,
 221999,Vanderbilt University,rate_effective_start,single_pass,,2021-07-01,https://finance.vanderbilt.edu/2024/12/18/fa-rate-07-01-18-06-30-26/,
 221999,Vanderbilt University,off_campus_rate_pct,single_pass,,26,https://finance.vanderbilt.edu/2024/12/18/fa-rate-07-01-18-06-30-26/,
 229115,Texas Tech University,agreement_date,single_pass,,2026-03-25,https://www.depts.ttu.edu/research/ors/assets/pdf/TTU_FA_Predetermined_Rate_Agreement_Extension_FY27-28_FINAL_April_2026.pdf,1
