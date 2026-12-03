@@ -55,6 +55,9 @@ header p { margin: 0 0 10px; color: var(--text-secondary); max-width: 66ch; }
 .summary .who { display: block; font-weight: 400; font-size: .75rem; color: var(--text-muted); white-space: normal; max-width: 22ch; }
 .summary-note { font-size: .78rem; color: var(--text-muted); margin: 0; }
 .coverage { margin-top: 10px; font-size: .9rem; color: var(--text-muted); }
+.statlink { all: unset; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.statlink:hover, .statlink:focus-visible { color: var(--text-primary); }
+.statlink:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .search { position: relative; margin: 22px 0 16px; max-width: 560px; }
 .search input { width: 100%; font: inherit; padding: 12px 14px; border-radius: 10px;
@@ -293,10 +296,20 @@ const STATES = /*__STATES__*/;
   // ── coverage line ───────────────────────────────────────────────────────
   // The school list is the 2025 Carnegie research designations (R1/R2).
   const parts = [`<b>${T.found}</b> of ${T.all} <a href="https://carnegieclassifications.acenet.edu/resource/2025-rad-public-data-file/" target="_blank" rel="noopener" title="2025 Carnegie Classifications: research designations (R1/R2)">R1/R2 universities have a sourced rate</a>`];
-  if (T.notFound) parts.push(`${T.notFound} not found`);
-  if (T.review) parts.push(`${T.review} under review`);
-  if (T.pending) parts.push(`${T.pending} still being collected`);
+  // Each non-found count names its schools on hover and lists them on click.
+  const byStatus = (st) => schools.filter((s) => s.s === st).sort((a, b) => a.n.localeCompare(b.n));
+  const statLink = (st, n, label) => `<button class="statlink" data-status="${st}"
+    title="${esc(byStatus(st).map((s) => s.n).join('\n'))}">${n} ${label}</button>`;
+  if (T.notFound) parts.push(statLink('not_found', T.notFound, 'not found'));
+  if (T.review) parts.push(statLink('needs_review', T.review, 'under review'));
+  if (T.pending) parts.push(statLink('pending', T.pending, 'still being collected'));
   $('#coverage').innerHTML = parts.join(' · ');
+  $('#coverage').addEventListener('click', (e) => {
+    const b = e.target.closest('.statlink');
+    if (!b) return;
+    showList({ not_found: 'Not found', needs_review: 'Under review', pending: 'Still being collected' }[b.dataset.status], byStatus(b.dataset.status));
+    $('#listPanel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
   $('#generated').textContent = `Built ${DATA.generated}.`;
 
   // ── map ─────────────────────────────────────────────────────────────────
